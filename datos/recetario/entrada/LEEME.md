@@ -10,4 +10,6 @@ Al hacer el commit, GitHub:
 2. estima el precio por ración y recalcula macros, alérgenos y etiquetas;
 3. borra el Excel de esta carpeta, guarda la copia al día en `datos/recetario/recetario_maestro.xlsx` y publica la app.
 
-Si un ingrediente no existe o falta algún dato, no se publica nada y la ejecución de *Actions* sale en rojo con la fila que falla y el nombre parecido que quizá querías (GitHub avisa por correo).
+Si un ingrediente aún no está en la lista de alimentos, la receta se publica igual y ese ingrediente queda «sin datos aún» (no cuenta en los macros) hasta que se añada en `datos/alimentos/alimentos_maestro.xlsx`; entonces se enlaza solo.
+
+Si falta algún dato (por ejemplo, los gramos), no se publica nada y la ejecución de *Actions* sale en rojo con la fila que falla y el nombre parecido que quizá querías (GitHub avisa por correo).
