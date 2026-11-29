@@ -2776,11 +2776,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 1123,
-   "proteina_porcion": 45.2,
-   "hidratos_porcion": 59.2,
-   "grasa_porcion": 78.1,
-   "fibra_porcion": 2.3,
+   "kcal_porcion": 1171,
+   "proteina_porcion": 46.9,
+   "hidratos_porcion": 66.2,
+   "grasa_porcion": 79.4,
+   "fibra_porcion": 2.8,
    "peso_total_g": 515,
    "alergenos": [
     "gluten",
@@ -2804,11 +2804,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 909,
-   "proteina_porcion": 35.7,
-   "hidratos_porcion": 29.1,
-   "grasa_porcion": 72.2,
-   "fibra_porcion": 1,
+   "kcal_porcion": 956,
+   "proteina_porcion": 37.4,
+   "hidratos_porcion": 36.1,
+   "grasa_porcion": 73.6,
+   "fibra_porcion": 1.6,
    "peso_total_g": 460,
    "alergenos": [
     "gluten",
@@ -2832,11 +2832,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 1039,
-   "proteina_porcion": 40.1,
-   "hidratos_porcion": 60.1,
-   "grasa_porcion": 70.8,
-   "fibra_porcion": 2.5,
+   "kcal_porcion": 1086,
+   "proteina_porcion": 41.8,
+   "hidratos_porcion": 67.1,
+   "grasa_porcion": 72.1,
+   "fibra_porcion": 3,
    "peso_total_g": 539,
    "alergenos": [
     "gluten",
@@ -2863,11 +2863,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 978,
-   "proteina_porcion": 66,
-   "hidratos_porcion": 41.2,
-   "grasa_porcion": 60.1,
-   "fibra_porcion": 2.8,
+   "kcal_porcion": 1032,
+   "proteina_porcion": 67.9,
+   "hidratos_porcion": 49.2,
+   "grasa_porcion": 61.6,
+   "fibra_porcion": 3.4,
    "peso_total_g": 470,
    "alergenos": [
     "gluten",
@@ -2890,11 +2890,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 1116,
-   "proteina_porcion": 76.8,
-   "hidratos_porcion": 44.6,
-   "grasa_porcion": 68.9,
-   "fibra_porcion": 3.1,
+   "kcal_porcion": 1170,
+   "proteina_porcion": 78.8,
+   "hidratos_porcion": 52.6,
+   "grasa_porcion": 70.4,
+   "fibra_porcion": 3.7,
    "peso_total_g": 550,
    "alergenos": [
     "gluten",
@@ -4389,11 +4389,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 777,
-   "proteina_porcion": 35.4,
-   "hidratos_porcion": 58.3,
-   "grasa_porcion": 41.7,
-   "fibra_porcion": 4,
+   "kcal_porcion": 810,
+   "proteina_porcion": 36.6,
+   "hidratos_porcion": 63.3,
+   "grasa_porcion": 42.6,
+   "fibra_porcion": 4.4,
    "peso_total_g": 406,
    "alergenos": [
     "gluten",
@@ -4417,11 +4417,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 758,
-   "proteina_porcion": 54.2,
-   "hidratos_porcion": 27.4,
-   "grasa_porcion": 46.9,
-   "fibra_porcion": 1.5,
+   "kcal_porcion": 826,
+   "proteina_porcion": 56.7,
+   "hidratos_porcion": 37.4,
+   "grasa_porcion": 48.8,
+   "fibra_porcion": 2.3,
    "peso_total_g": 327,
    "alergenos": [
     "gluten",
@@ -4447,11 +4447,11 @@
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
    "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 913,
-   "proteina_porcion": 52.6,
-   "hidratos_porcion": 26.4,
-   "grasa_porcion": 65.4,
-   "fibra_porcion": 1.5,
+   "kcal_porcion": 980,
+   "proteina_porcion": 55.1,
+   "hidratos_porcion": 36.5,
+   "grasa_porcion": 67.3,
+   "fibra_porcion": 2.3,
    "peso_total_g": 321,
    "alergenos": [
     "gluten",
@@ -5099,6 +5099,35 @@
     "sulfitos"
    ],
    "coste_porcion": 7.64
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_es": "Mogote de ternera en salsa con patatas",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida;cena",
+   "tiempo_min": 150,
+   "estilo": "española",
+   "peso_final_g": 450,
+   "notas": "Plato típico de Córdoba; cantidades estimadas para una ración de bar. Mejor de un día para otro: en frío se filetea limpio.",
+   "pasos": "Sellado: salpimienta la pieza entera, pásala por harina y dórala por todos lados en el aceite; sácala. | Sofrito: en el mismo aceite, pocha la cebolla, la zanahoria y el ajo picados; añade el tomate. | Guiso: vuelve a meter la carne, moja con el vino y agua hasta casi cubrir, con el laurel. A fuego suave 2 horas (40 minutos en olla exprés), hasta que esté tierna. | Salsa: saca la carne, tritura la salsa y redúcela si está clara. Corta la carne en filetes y sírvela napada, con patatas fritas.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 888,
+   "proteina_porcion": 53.7,
+   "hidratos_porcion": 66.8,
+   "grasa_porcion": 38.2,
+   "fibra_porcion": 7.9,
+   "peso_total_g": 522,
+   "alergenos": [
+    "gluten",
+    "sulfitos"
+   ],
+   "coste_porcion": 4.13
   }
  ],
  "receta_ingredientes": [
@@ -11871,330 +11900,6 @@
    "nota": "poca, el jamón ya sala"
   },
   {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 1,
-   "id_alimento": "AL0062",
-   "nombre_alimento": "Mantequilla",
-   "gramos": 35,
-   "nota": null
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 2,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 40,
-   "nota": "para la bechamel"
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 3,
-   "id_alimento": "AL0048",
-   "nombre_alimento": "Leche entera",
-   "gramos": 250,
-   "nota": null
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 4,
-   "id_alimento": "AL0193",
-   "nombre_alimento": "Jamón serrano",
-   "gramos": 70,
-   "nota": "ibérico picado"
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 5,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "1 huevo para rebozar"
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 6,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 35,
-   "nota": "rallado para rebozar"
-  },
-  {
-   "id_receta": "RE098",
-   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
-   "orden": 7,
-   "id_alimento": "AL0157",
-   "nombre_alimento": "Aceite de girasol",
-   "gramos": 25,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 1,
-   "id_alimento": "AL0062",
-   "nombre_alimento": "Mantequilla",
-   "gramos": 30,
-   "nota": null
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 2,
-   "id_alimento": "AL0048",
-   "nombre_alimento": "Leche entera",
-   "gramos": 220,
-   "nota": null
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 3,
-   "id_alimento": "AL0252",
-   "nombre_alimento": "Rabo de toro",
-   "gramos": 90,
-   "nota": "deshilachado, del rabo guisado"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "1 huevo para rebozar"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 5,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 35,
-   "nota": "rallado para rebozar"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 6,
-   "id_alimento": "AL0157",
-   "nombre_alimento": "Aceite de girasol",
-   "gramos": 25,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 1,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 30,
-   "nota": "para la bechamel"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 2,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 40,
-   "nota": null
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 3,
-   "id_alimento": "AL0048",
-   "nombre_alimento": "Leche entera",
-   "gramos": 250,
-   "nota": null
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 4,
-   "id_alimento": "AL0235",
-   "nombre_alimento": "Bacalao desalado",
-   "gramos": 90,
-   "nota": "desalado y desmigado"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 5,
-   "id_alimento": "AL0141",
-   "nombre_alimento": "Ajo",
-   "gramos": 4,
-   "nota": "1 diente"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 6,
-   "id_alimento": "AL0225",
-   "nombre_alimento": "Perejil o cilantro fresco",
-   "gramos": 5,
-   "nota": null
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 7,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "para rebozar"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 8,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 35,
-   "nota": "rallado"
-  },
-  {
-   "id_receta": "RE100",
-   "nombre_receta": "Croquetas de bacalao (ración)",
-   "orden": 9,
-   "id_alimento": "AL0157",
-   "nombre_alimento": "Aceite de girasol",
-   "gramos": 25,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 160,
-   "nota": "espalmada"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 2,
-   "id_alimento": "AL0193",
-   "nombre_alimento": "Jamón serrano",
-   "gramos": 60,
-   "nota": "ibérico en lonchas"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 3,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "1 huevo para empanar"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 4,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 40,
-   "nota": "rallado para empanar"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 5,
-   "id_alimento": "AL0084",
-   "nombre_alimento": "Patata",
-   "gramos": 120,
-   "nota": "guarnición frita"
-  },
-  {
-   "id_receta": "RE101",
-   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
-   "orden": 6,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 30,
-   "nota": "absorbido en fritura de flamenquín y patatas"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 180,
-   "nota": "en dos filetes finos"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 2,
-   "id_alimento": "AL0193",
-   "nombre_alimento": "Jamón serrano",
-   "gramos": 50,
-   "nota": "ibérico"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 3,
-   "id_alimento": "AL0056",
-   "nombre_alimento": "Mozzarella semidesnatada",
-   "gramos": 40,
-   "nota": "queso fundente"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 4,
-   "id_alimento": "AL0134",
-   "nombre_alimento": "Pimiento rojo",
-   "gramos": 30,
-   "nota": "asado en tiras"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 5,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "para empanar"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 6,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 40,
-   "nota": "rallado"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 7,
-   "id_alimento": "AL0084",
-   "nombre_alimento": "Patata",
-   "gramos": 120,
-   "nota": "guarnición frita"
-  },
-  {
-   "id_receta": "RE102",
-   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
-   "orden": 8,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 30,
-   "nota": "absorbido en fritura"
-  },
-  {
    "id_receta": "RE103",
    "nombre_receta": "Patatas bravas de bar",
    "orden": 1,
@@ -14598,69 +14303,6 @@
    "nota": "frío"
   },
   {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 140,
-   "nota": "filetes estirados un poco"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 2,
-   "id_alimento": "AL0022",
-   "nombre_alimento": "Jamón cocido extra (96 % magro)",
-   "gramos": 40,
-   "nota": "jamón de york en lonchas"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 3,
-   "id_alimento": "AL0057",
-   "nombre_alimento": "Queso cheddar (curado)",
-   "gramos": 35,
-   "nota": "queso en lonchas fundente"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 45,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 5,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 50,
-   "nota": "pan rallado para doble rebozado"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 6,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 7,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 1.5,
-   "nota": null
-  },
-  {
    "id_receta": "RE157",
    "nombre_receta": "Salmorejo cordobés tradicional",
    "orden": 1,
@@ -14758,177 +14400,6 @@
    "nombre_alimento": "Sal",
    "gramos": 2,
    "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 1,
-   "id_alimento": "AL0017",
-   "nombre_alimento": "Carne picada de cerdo",
-   "gramos": 120,
-   "nota": "o la carne picada preferida, aliñada la noche anterior"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 2,
-   "id_alimento": "AL0084",
-   "nombre_alimento": "Patata",
-   "gramos": 150,
-   "nota": "en rodajas ni muy finas ni muy gordas"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 3,
-   "id_alimento": "AL0141",
-   "nombre_alimento": "Ajo",
-   "gramos": 4,
-   "nota": "ajo molido o picado"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 4,
-   "id_alimento": "AL0225",
-   "nombre_alimento": "Perejil o cilantro fresco",
-   "gramos": 3,
-   "nota": "perejil"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 5,
-   "id_alimento": "AL0274",
-   "nombre_alimento": "Nuez moscada molida",
-   "gramos": 0.5,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 6,
-   "id_alimento": "AL0229",
-   "nombre_alimento": "Pimienta negra molida",
-   "gramos": 1,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 7,
-   "id_alimento": "AL0228",
-   "nombre_alimento": "Vino blanco seco",
-   "gramos": 20,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 8,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 25,
-   "nota": "para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 9,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 40,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 10,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 25,
-   "nota": "pan rallado para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 11,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "parte en prefritura de rodajas + fritura final escurrida"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 12,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 2,
-   "nota": null
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 140,
-   "nota": "filetes estirados un poco"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 2,
-   "id_alimento": "AL0193",
-   "nombre_alimento": "Jamón serrano",
-   "gramos": 40,
-   "nota": "en tira"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 3,
-   "id_alimento": "AL0261",
-   "nombre_alimento": "Tocino de cerdo",
-   "gramos": 30,
-   "nota": "en tira, salado"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 45,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 5,
-   "id_alimento": "AL0194",
-   "nombre_alimento": "Pan de barra blanco",
-   "gramos": 50,
-   "nota": "pan rallado para doble rebozado"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 6,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 7,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 1,
-   "nota": "moderada, el tocino y el jamón ya aportan sal"
   },
   {
    "id_receta": "RE159",
@@ -16144,6 +15615,672 @@
    "nombre_alimento": "Sal",
    "gramos": 2,
    "nota": null
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 1,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 35,
+   "nota": null
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 2,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 40,
+   "nota": "para la bechamel"
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 3,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 4,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 70,
+   "nota": "ibérico picado"
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 5,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "1 huevo para rebozar"
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 6,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 35,
+   "nota": "rallado para rebozar"
+  },
+  {
+   "id_receta": "RE098",
+   "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
+   "orden": 7,
+   "id_alimento": "AL0157",
+   "nombre_alimento": "Aceite de girasol",
+   "gramos": 25,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 1,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 2,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 220,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 3,
+   "id_alimento": "AL0252",
+   "nombre_alimento": "Rabo de toro",
+   "gramos": 90,
+   "nota": "deshilachado, del rabo guisado"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "1 huevo para rebozar"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 5,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 35,
+   "nota": "rallado para rebozar"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas de rabo de toro (ración)",
+   "orden": 6,
+   "id_alimento": "AL0157",
+   "nombre_alimento": "Aceite de girasol",
+   "gramos": 25,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 1,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 30,
+   "nota": "para la bechamel"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 2,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 3,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 4,
+   "id_alimento": "AL0235",
+   "nombre_alimento": "Bacalao desalado",
+   "gramos": 90,
+   "nota": "desalado y desmigado"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 5,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 4,
+   "nota": "1 diente"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 6,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 7,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "para rebozar"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 8,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 35,
+   "nota": "rallado"
+  },
+  {
+   "id_receta": "RE100",
+   "nombre_receta": "Croquetas de bacalao (ración)",
+   "orden": 9,
+   "id_alimento": "AL0157",
+   "nombre_alimento": "Aceite de girasol",
+   "gramos": 25,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 160,
+   "nota": "espalmada"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 2,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 60,
+   "nota": "ibérico en lonchas"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 3,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "1 huevo para empanar"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 4,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 40,
+   "nota": "rallado para empanar"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 5,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 120,
+   "nota": "guarnición frita"
+  },
+  {
+   "id_receta": "RE101",
+   "nombre_receta": "Flamenquín cordobés de jamón ibérico con patatas",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 30,
+   "nota": "absorbido en fritura de flamenquín y patatas"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 180,
+   "nota": "en dos filetes finos"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 2,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 50,
+   "nota": "ibérico"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 3,
+   "id_alimento": "AL0056",
+   "nombre_alimento": "Mozzarella semidesnatada",
+   "gramos": 40,
+   "nota": "queso fundente"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 4,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 30,
+   "nota": "asado en tiras"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 5,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "para empanar"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 6,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 40,
+   "nota": "rallado"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 7,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 120,
+   "nota": "guarnición frita"
+  },
+  {
+   "id_receta": "RE102",
+   "nombre_receta": "Cachopín cordobés de jamón ibérico, queso y pimientos",
+   "orden": 8,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 30,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 1,
+   "id_alimento": "AL0017",
+   "nombre_alimento": "Carne picada de cerdo",
+   "gramos": 120,
+   "nota": "o la carne picada preferida, aliñada la noche anterior"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 2,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 150,
+   "nota": "en rodajas ni muy finas ni muy gordas"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 3,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 4,
+   "nota": "ajo molido o picado"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 4,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 3,
+   "nota": "perejil"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 5,
+   "id_alimento": "AL0274",
+   "nombre_alimento": "Nuez moscada molida",
+   "gramos": 0.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 6,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 7,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 8,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 25,
+   "nota": "para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 9,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 40,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 10,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 25,
+   "nota": "pan rallado para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 11,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "parte en prefritura de rodajas + fritura final escurrida"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
+   "orden": 12,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 140,
+   "nota": "filetes estirados un poco"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 2,
+   "id_alimento": "AL0022",
+   "nombre_alimento": "Jamón cocido extra (96 % magro)",
+   "gramos": 40,
+   "nota": "jamón de york en lonchas"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 3,
+   "id_alimento": "AL0057",
+   "nombre_alimento": "Queso cheddar (curado)",
+   "gramos": 35,
+   "nota": "queso en lonchas fundente"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 45,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 5,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 50,
+   "nota": "pan rallado para doble rebozado"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros de madre",
+   "orden": 7,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 140,
+   "nota": "filetes estirados un poco"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 2,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 40,
+   "nota": "en tira"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 3,
+   "id_alimento": "AL0261",
+   "nombre_alimento": "Tocino de cerdo",
+   "gramos": 30,
+   "nota": "en tira, salado"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 45,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 5,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 50,
+   "nota": "pan rallado para doble rebozado"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "orden": 7,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1,
+   "nota": "moderada, el tocino y el jamón ya aportan sal"
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 1,
+   "id_alimento": "AL0011",
+   "nombre_alimento": "Ternera, redondo (solo magro)",
+   "gramos": 200,
+   "nota": "mogote: pieza de la pierna, cocida entera y en filetes"
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 2,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 3,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 4,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 4,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 5,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 10,
+   "nota": "para sellar y espesar"
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 7,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 60,
+   "nota": "o fino de Montilla"
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 8,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 9,
+   "id_alimento": "AL0230",
+   "nombre_alimento": "Hierbas secas (romero, tomillo, laurel)",
+   "gramos": 1,
+   "nota": "laurel"
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 10,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 0.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 11,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE179",
+   "nombre_receta": "Mogote de ternera en salsa con patatas",
+   "orden": 12,
+   "id_alimento": "AL0290",
+   "nombre_alimento": "Patatas fritas de freidora",
+   "gramos": 120,
+   "nota": "guarnición"
   }
  ]
 }
