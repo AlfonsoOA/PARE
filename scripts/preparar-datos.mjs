@@ -91,6 +91,7 @@ const salida = {
     pasos: r.pasos ? String(r.pasos).split('|').map((x) => x.trim()).filter(Boolean) : [],
     ingredientes: c.receta_ingredientes.filter((i) => i.id_receta === r.id_receta)
       .map((i) => ({ id: i.id_alimento, n: i.nombre_alimento, g: i.gramos, nota: i.nota })),
+    ...(r.pendientes?.length ? { pend: r.pendientes.map((x) => ({ n: x.nombre, g: x.gramos })) } : {}),
   })),
   actividades: c.actividades_met.filter((a) => a.activo === 'SI' && a.destacada === 'SI')
     .map((a) => ({ id: a.id_actividad, n: a.nombre_es, cat: a.categoria, met: a.met })),

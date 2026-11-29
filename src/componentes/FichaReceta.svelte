@@ -112,6 +112,10 @@
       {@const a = alimento(it.aid)}
       <div class="fila entre peq" style="gap:10px"><span>{a?.n ?? it.aid}{#if it.nota}<span class="sec ml">· {it.nota}</span>{/if}</span><span class="cant"><b>{fmtNum(it.g)} g</b>{#if enCasero(it)}<span class="sec ml">{enCasero(it)}</span>{/if}</span></div>
     {/each}
+    {#each r.pend || [] as x}
+      <div class="fila entre peq" style="gap:10px"><span>{x.n}<span class="sec ml">· sin datos aún</span></span><span class="cant"><b>{fmtNum(x.g)} g</b></span></div>
+    {/each}
+    {#if r.pend?.length}<p class="peq aviso-t">{r.pend.length === 1 ? 'Este ingrediente aún no está' : 'Estos ingredientes aún no están'} en la lista de alimentos de PARE: no cuenta{r.pend.length === 1 ? '' : 'n'} en las kcal ni en los macros hasta que se añada{r.pend.length === 1 ? '' : 'n'}.</p>{/if}
     <p class="sec peq">{fmtNum(total.kcal)} kcal · {fmtNum(total.p)} g proteína · {fmtNum(total.hc)} g hidratos · {fmtNum(total.g)} g grasa{r.tipo === 'lote' ? ' por porción' : ''}</p>
     {#if c100}<p class="sec peq">Por 100 g {c100.cocinado ? 'de lo cocinado' : 'de la mezcla en crudo'}: {fmtNum(c100.kcal)} kcal · {fmtNum(c100.p, 1)} g proteína · {fmtNum(c100.hc, 1)} g hidratos · {fmtNum(c100.g, 1)} g grasa{c100.cocinado ? ` (pesa ${fmtNum(c100.total)} g hecho)` : ''}</p>{/if}
     {#if r.tipo === 'plato' && objetivo}

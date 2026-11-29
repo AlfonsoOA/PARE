@@ -64,7 +64,7 @@ export const INSTRUCCIONES_MAESTRO = [
   'Este es el recetario de PARE tal como está publicado. Para cambiarlo para todos: edítalo y súbelo a GitHub, a la carpeta datos/recetario/entrada (Add file → Upload files → Commit). En unos minutos la app se actualiza sola.',
   'Solo cuentan las filas con Origen = PARE (o vacío). Para pasar al recetario de todos una receta tuya (Origen = Mía), cambia su Origen a PARE.',
   'Fila con ID de PARE: se actualiza esa receta. Fila sin ID: receta nueva (se le da un ID). Una receta tuya «mi versión» con «Basada en» y Origen = PARE sustituye a la original. «sí» en Borrar: se retira del recetario.',
-  'El precio por ración se estima solo con los precios de los ingredientes. Los ingredientes tienen que llamarse exactamente como en la hoja «Alimentos»: si alguno no existe, no se publica nada y GitHub te avisa por correo de qué fila falla (y te sugiere el nombre parecido). Si falta un alimento en la lista, pídelo y se añade.',
+  'El precio por ración se estima solo con los precios de los ingredientes. Los ingredientes tienen que llamarse exactamente como en la hoja «Alimentos». Si alguno no está, la receta se publica igual y ese ingrediente queda «sin datos aún» (no cuenta en los macros): añádelo en datos/alimentos/alimentos_maestro.xlsx (se sube a datos/alimentos/entrada) y la receta lo enlaza sola. La hoja «Pedidos por recetas» de ese archivo lista los que faltan.',
   '',
 ];
 

@@ -21,16 +21,20 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Alimentos maestro: si se ha subido un Excel a datos/alimentos/entrada, se aplica (antes que el recetario,
+      # para que las recetas nuevas ya encuentren esos alimentos)
+      - name: Alimentos maestro
+        run: node scripts/alimentos-maestro.mjs
       # Recetario maestro: si se ha subido un Excel a datos/recetario/entrada, se aplica y se guarda en el repositorio
       - name: Recetario maestro
         run: node scripts/recetario-maestro.mjs
-      - name: Guardar el recetario actualizado
+      - name: Guardar alimentos y recetario actualizados
         run: |
           if [ -n "$(git status --porcelain datos)" ]; then
             git config user.name "PARE (recetario)"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A datos
-            git commit -m "Recetario maestro actualizado desde el Excel subido"
+            git commit -m "Alimentos y recetario maestros actualizados desde el Excel subido"
             git push
           fi
       - run: npm run build

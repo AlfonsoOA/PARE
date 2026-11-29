@@ -23,8 +23,24 @@ const aApp = (r) => ({
   id: r.id_receta, n: r.nombre_es, porciones: r.porciones, tipo: r.tipo || 'lote', momento: r.momento,
   momentos: String(r.momento || '').split(';').map((x) => x.trim()).filter(Boolean), tiempo: r.tiempo_min ?? null, estilo: r.estilo,
   etq: r.etiquetas || [], pesoFinal: r.peso_final_g ?? null, notas: r.notas ?? '', pasos: r.pasos ? String(r.pasos).split('|').map((x) => x.trim()).filter(Boolean) : [],
-  ingredientes: ings.filter((i) => i.id_receta === r.id_receta).sort((a, b) => a.orden - b.orden).map((i) => ({ id: i.id_alimento, g: i.gramos, nota: i.nota })),
+  ingredientes: [...ings.filter((i) => i.id_receta === r.id_receta).sort((a, b) => a.orden - b.orden).map((i) => ({ id: i.id_alimento, g: i.gramos, nota: i.nota })),
+    ...(r.pendientes || []).map((p) => ({ id: null, n: p.nombre, g: p.gramos, nota: p.nota }))],
 });
+// Ingredientes que esperaban un alimento que aún no estaba en la lista: si ya está, se enlazan y se recalcula la receta.
+const enlazados = [];
+for (const r of recetas) {
+  if (!r.pendientes?.length) continue;
+  const siguen = [], antesPend = r.pendientes.length;
+  for (const p of r.pendientes) {
+    const a = porNombre.get(norm(p.nombre));
+    if (!a) { siguen.push(p); continue; }
+    const orden = Math.max(0, ...ings.filter((i) => i.id_receta === r.id_receta).map((i) => i.orden)) + 1;
+    ings.push({ id_receta: r.id_receta, nombre_receta: r.nombre_es, orden, id_alimento: a.id_alimento, nombre_alimento: a.nombre_es, gramos: p.gramos, nota: p.nota ?? null });
+    enlazados.push(`${r.nombre_es}: ${a.nombre_es}`);
+  }
+  if (siguen.length) r.pendientes = siguen; else delete r.pendientes;
+  if (siguen.length < antesPend) calcular(r, ings.filter((i) => i.id_receta === r.id_receta));
+}
 async function exportar() {
   mkdirSync('datos/recetario', { recursive: true });
   const activas = recetas.filter((r) => r.activo === 'SI').map(aApp);
@@ -49,7 +65,7 @@ function tabla(hojas, req) {
 }
 const ind = (h, ...ns) => h.findIndex((x) => ns.some((n) => x.startsWith(n)));
 
-const errores = [], resumen = { nuevas: [], actualizadas: [], retiradas: [], ignoradas: 0 };
+const avisos = [], errores = [], resumen = { nuevas: [], actualizadas: [], retiradas: [], ignoradas: 0 };
 function siguienteId() {
   const n = Math.max(0, ...recetas.map((r) => +String(r.id_receta).replace(/\D/g, '') || 0)) + 1;
   return `RE${String(n).padStart(3, '0')}`;
@@ -102,12 +118,18 @@ async function procesar(archivo) {
       errores.push(`Recetas, fila ${fila} («${nombre}»): los ingredientes están en un párrafo. Pon un ingrediente por línea dentro de la celda (Alt+Intro en Excel), con los gramos delante y el nombre de la hoja «Alimentos»: «300 g Plátano». Los macros aproximados y los opcionales van en «Notas».`);
       continue;
     }
-    const nuevos = [];
+    const nuevos = [], pendientes = [];
     for (const x of lista) {
       const a = porNombre.get(norm(x.nombre));
       if (!x.g && !a) { const p = parecidos(x.nombre.replace(/^[\d.,]+\s*/, ''), nombresAl, 1); errores.push(`${x.donde}: en «${x.texto}» faltan los gramos. Escríbelo con los gramos delante y el nombre de la hoja «Alimentos»${p.length ? `, por ejemplo: «60 g ${p[0]}»` : ': «300 g Plátano»'}.`); continue; }
-      if (!a) { const p = parecidos(x.nombre, nombresAl); errores.push(`${x.donde}: «${x.nombre}» no está en la lista de alimentos.${p.length ? ` ¿Quisiste decir «${p.join('» o «')}»?` : ' Cópialo de la hoja «Alimentos» o pide que se añada.'}`); continue; }
       if (!x.g) { errores.push(`${x.donde}: faltan los gramos en «${x.texto}». Escríbelo así: «300 g ${a.nombre_es}».`); continue; }
+      // No está en la lista: la receta se publica igual; ese ingrediente queda pendiente (no cuenta en los macros)
+      // hasta que se añada el alimento (datos/alimentos/entrada) y entonces se enlaza solo.
+      if (!a) {
+        const p = parecidos(x.nombre, nombresAl);
+        avisos.push(`${x.donde}: «${x.nombre}» aún no está en la lista de alimentos; queda pendiente.${p.length ? ` (¿Era «${p.join('» o «')}»?)` : ''}`);
+        pendientes.push({ nombre: x.nombre, gramos: x.g, nota: x.nota || null }); continue;
+      }
       nuevos.push({ id_alimento: a.id_alimento, nombre_alimento: a.nombre_es, gramos: x.g, nota: x.nota || null });
     }
     if (!lista.length) { errores.push(`Recetas, fila ${fila} («${nombre}»): no tiene ingredientes. Ponlos en la columna «Ingredientes», uno por línea: «300 g Plátano».`); continue; }
@@ -123,10 +145,11 @@ async function procesar(archivo) {
       etiquetas: dieta.startsWith('vegan') ? ['vegano', 'vegetariano'] : dieta.startsWith('vegeta') ? ['vegetariano'] : [],
     };
     const firma = (x, l) => JSON.stringify([x.nombre_es, x.tipo, +x.porciones, x.momento, x.tiempo_min == null || x.tiempo_min === '' ? null : +x.tiempo_min, ESTILO_DE[x.estilo] ?? x.estilo, x.peso_final_g ? +x.peso_final_g : null, x.notas || null, x.pasos || null,
-      (x.etiquetas || []).filter((e) => e === 'vegano' || e === 'vegetariano').sort(), l.map((i) => [i.id_alimento, Math.round(i.gramos), i.nota || null])]);
+      (x.etiquetas || []).filter((e) => e === 'vegano' || e === 'vegetariano').sort(), l.map((i) => [i.id_alimento, Math.round(i.gramos), i.nota || null]),
+      (x.pendientes || []).map((p) => [norm(p.nombre), Math.round(p.gramos), p.nota || null])]);
     if (r) {
       const antes = ings.filter((i) => i.id_receta === r.id_receta).sort((a, b) => a.orden - b.orden);
-      if (firma({ ...r }, antes) === firma(datos, nuevos) && r.activo === 'SI') continue;
+      if (firma({ ...r }, antes) === firma({ ...datos, pendientes }, nuevos) && r.activo === 'SI') continue;
       Object.assign(r, datos, { activo: 'SI' });
       resumen.actualizadas.push(r.nombre_es);
     } else {
@@ -134,6 +157,7 @@ async function procesar(archivo) {
       recetas.push(r);
       resumen.nuevas.push(`${r.id_receta} ${r.nombre_es}`);
     }
+    if (pendientes.length) r.pendientes = pendientes; else delete r.pendientes;
     ings = ings.filter((i) => i.id_receta !== r.id_receta).concat(nuevos.map((i, k) => ({ id_receta: r.id_receta, nombre_receta: r.nombre_es, orden: k + 1, ...i })));
     calcular(r, nuevos);
   }
@@ -149,5 +173,7 @@ if (errores.length) {
 writeFileSync(RECETAS, JSON.stringify({ nota: 'Recetario de PARE (el que ven todos). Se actualiza subiendo un Excel a datos/recetario/entrada.', recetas, receta_ingredientes: ings }, null, 1));
 await exportar();
 for (const a of archivos) unlinkSync(a);
+if (enlazados.length) console.log(`Ingredientes pendientes ya enlazados: ${enlazados.join('; ')}`);
+if (avisos.length) console.log(`Avisos (no bloquean):\n- ${avisos.join('\n- ')}`);
 console.log(archivos.length ? `Recetario maestro: ${resumen.nuevas.length} nuevas, ${resumen.actualizadas.length} actualizadas, ${resumen.retiradas.length} retiradas, ${resumen.ignoradas} filas «Mía» ignoradas.` +
   [['Nuevas', resumen.nuevas], ['Actualizadas', resumen.actualizadas], ['Retiradas', resumen.retiradas]].filter(([, l]) => l.length).map(([t, l]) => `\n  ${t}: ${l.join('; ')}`).join('') : 'Recetario maestro regenerado.');
