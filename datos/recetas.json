@@ -5128,6 +5128,124 @@
     "sulfitos"
    ],
    "coste_porcion": 4.13
+  },
+  {
+   "id_receta": "RE180",
+   "nombre_es": "Tarta de queso de chocolate fit",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "merienda;postre",
+   "tiempo_min": 45,
+   "estilo": "fit",
+   "peso_final_g": 860,
+   "notas": "Cada porción (un octavo) ronda las 125 kcal con 13 g de proteína. Etiquetas: postre, chocolate, proteica.",
+   "pasos": "Mezcla: bate el queso, los huevos, el cacao y la sacarina hasta que no queden grumos de cacao. | Molde: viértelo en un molde forrado con papel de horno. | Horno: a 190 °C entre 30 y 40 minutos, hasta que cuaje pero tiemble un poco en el centro. Deja enfriar y mejor de un día para otro en la nevera.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.5 P · 0.1 HC · 0.6 G",
+   "kcal_porcion": 126,
+   "proteina_porcion": 12.8,
+   "hidratos_porcion": 3.5,
+   "grasa_porcion": 5.5,
+   "fibra_porcion": 2.7,
+   "peso_total_g": 960,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.67
+  },
+  {
+   "id_receta": "RE181",
+   "nombre_es": "Nutella fit de chocolate y cacahuete",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno;merienda",
+   "tiempo_min": 2,
+   "estilo": "fit",
+   "peso_final_g": 85,
+   "notas": "Adaptación de una receta de Mayden Fitness. Con más leche queda más cremosa. Etiquetas: untable, chocolate, merienda.",
+   "pasos": "En seco: mezcla en un vaso el cacao y la crema de cacahuete en polvo. | Crema: añade el edulcorante y la leche poco a poco, removiendo, hasta que quede untable como una crema de cacao. | Servicio: úsala al momento, para untar o como topping.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 181,
+   "proteina_porcion": 17.7,
+   "hidratos_porcion": 11.9,
+   "grasa_porcion": 4.8,
+   "fibra_porcion": 8.7,
+   "peso_total_g": 86,
+   "alergenos": [
+    "cacahuete",
+    "leche"
+   ],
+   "coste_porcion": 0.75
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_es": "Pastel salado de yogur griego, jamón y mozzarella",
+   "tipo": "lote",
+   "porciones": 2,
+   "momento": "comida;cena",
+   "tiempo_min": 40,
+   "estilo": "fit",
+   "peso_final_g": 520,
+   "notas": "Con yogur griego 0 % baja bastante la grasa: unas 100 kcal menos por ración.",
+   "pasos": "Mezcla: bate el yogur, los huevos, la sal, la pimienta y el ajo en polvo hasta que quede homogéneo. | Relleno: añade el jamón picado y la mozzarella rallada y reparte bien. | Horno: en un molde apto, a 180 °C unos 30 minutos, hasta que el centro esté firme y la superficie dorada.",
+   "etiquetas": [
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "2 porciones; cada una: 1.4 P · 0.2 HC · 3.3 G",
+   "kcal_porcion": 481,
+   "proteina_porcion": 33.9,
+   "hidratos_porcion": 8.8,
+   "grasa_porcion": 33.1,
+   "fibra_porcion": 0.2,
+   "peso_total_g": 608,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.69
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_es": "Bolitas de pollo y boniato",
+   "tipo": "lote",
+   "porciones": 2,
+   "momento": "comida;cena;merienda",
+   "tiempo_min": 45,
+   "estilo": "fit",
+   "peso_final_g": 540,
+   "notas": "Etiquetas: freidora de aire, saciante, proteica.",
+   "pasos": "Boniato: hiérvelo pelado y troceado hasta que esté tierno, escúrrelo bien y machácalo en puré. | Masa: desmenuza el pollo y mézclalo con el huevo, la mozzarella, el ajo en polvo, el pimentón y el comino; añade el puré y amasa hasta que se pueda moldear. | Freidora de aire: forma bolitas y hazlas a 190-195 °C unos 35 minutos, hasta que estén doradas y crujientes por fuera.",
+   "etiquetas": [
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "2 porciones; cada una: 1.7 P · 0.5 HC · 1.6 G",
+   "kcal_porcion": 421,
+   "proteina_porcion": 42.7,
+   "hidratos_porcion": 21.5,
+   "grasa_porcion": 16,
+   "fibra_porcion": 4.2,
+   "peso_total_g": 635,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.71
   }
  ],
  "receta_ingredientes": [
@@ -16281,6 +16399,204 @@
    "nombre_alimento": "Patatas fritas de freidora",
    "gramos": 120,
    "nota": "guarnición"
+  },
+  {
+   "id_receta": "RE180",
+   "nombre_receta": "Tarta de queso de chocolate fit",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 500,
+   "nota": null
+  },
+  {
+   "id_receta": "RE180",
+   "nombre_receta": "Tarta de queso de chocolate fit",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 360,
+   "nota": "6 huevos"
+  },
+  {
+   "id_receta": "RE180",
+   "nombre_receta": "Tarta de queso de chocolate fit",
+   "orden": 3,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE180",
+   "nombre_receta": "Tarta de queso de chocolate fit",
+   "orden": 4,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE181",
+   "nombre_receta": "Nutella fit de chocolate y cacahuete",
+   "orden": 1,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE181",
+   "nombre_receta": "Nutella fit de chocolate y cacahuete",
+   "orden": 2,
+   "id_alimento": "AL0295",
+   "nombre_alimento": "Crema de cacahuete en polvo",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE181",
+   "nombre_receta": "Nutella fit de chocolate y cacahuete",
+   "orden": 3,
+   "id_alimento": "AL0179",
+   "nombre_alimento": "Leche desnatada con proteínas (+proteínas)",
+   "gramos": 45,
+   "nota": null
+  },
+  {
+   "id_receta": "RE181",
+   "nombre_receta": "Nutella fit de chocolate y cacahuete",
+   "orden": 4,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 1,
+   "id_alimento": "AL0187",
+   "nombre_alimento": "Yogur griego natural (español, 10 % grasa)",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 180,
+   "nota": "3 huevos"
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 3,
+   "id_alimento": "AL0022",
+   "nombre_alimento": "Jamón cocido extra (96 % magro)",
+   "gramos": 75,
+   "nota": null
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 4,
+   "id_alimento": "AL0056",
+   "nombre_alimento": "Mozzarella semidesnatada",
+   "gramos": 100,
+   "nota": "rallada"
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 5,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 6,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE182",
+   "nombre_receta": "Pastel salado de yogur griego, jamón y mozzarella",
+   "orden": 7,
+   "id_alimento": "AL0275",
+   "nombre_alimento": "Ajo en polvo",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 220,
+   "nota": "al natural en lata, escurrida, o cocida y desmenuzada"
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 2,
+   "id_alimento": "AL0085",
+   "nombre_alimento": "Boniato",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 3,
+   "id_alimento": "AL0056",
+   "nombre_alimento": "Mozzarella semidesnatada",
+   "gramos": 100,
+   "nota": "rallada"
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "1 huevo"
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 5,
+   "id_alimento": "AL0275",
+   "nombre_alimento": "Ajo en polvo",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 6,
+   "id_alimento": "AL0212",
+   "nombre_alimento": "Pimentón",
+   "gramos": 2,
+   "nota": "dulce"
+  },
+  {
+   "id_receta": "RE183",
+   "nombre_receta": "Bolitas de pollo y boniato",
+   "orden": 7,
+   "id_alimento": "AL0220",
+   "nombre_alimento": "Comino molido",
+   "gramos": 1,
+   "nota": null
   }
  ]
 }

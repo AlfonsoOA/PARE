@@ -98716,6 +98716,39 @@
    "notas": null,
    "activo": "SI",
    "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0295",
+   "nombre_en": null,
+   "nombre_es": "Crema de cacahuete en polvo",
+   "tipo": "Productos proteicos",
+   "grupo": "producto_proteico",
+   "cuenta_como": "P",
+   "estado": "seco",
+   "kcal_100g": 437,
+   "proteina_100g": 50,
+   "hidratos_100g": 37.5,
+   "azucares_100g": 12.5,
+   "fibra_100g": 12.5,
+   "grasa_100g": 12.5,
+   "grasa_saturada_100g": 2,
+   "sal_100g": 0.6,
+   "racion_g": 20,
+   "medida_casera": "1 cucharada",
+   "g_medida": 8,
+   "alergenos": [
+    "cacahuete"
+   ],
+   "etiquetas": [
+    "vegano",
+    "vegetariano",
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "fuente": "Valor típico de etiqueta (cacahuete desgrasado en polvo, tipo PBfit); orientativo",
+   "notas": "Cacahuete al que se le ha quitado casi toda la grasa: un tercio de las kcal de la crema normal. Se rehidrata con agua o leche.",
+   "activo": "SI",
+   "id_fuente": null
   }
  ],
  "recetas": [
