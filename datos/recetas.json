@@ -5246,6 +5246,1862 @@
     "leche"
    ],
    "coste_porcion": 1.71
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_es": "Tarta de queso y chocolate con yogur proteico",
+   "tipo": "lote",
+   "porciones": 6,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 35,
+   "estilo": "fit",
+   "peso_final_g": 610,
+   "notas": "4 huevos equivalen a ~240 g y 2 yogures proteicos a ~240 g.",
+   "pasos": "Bate todos los ingredientes hasta obtener una mezcla homogénea y viértela en un molde para tartas. | Cocina en horno (25-35 min a 180 °C), airfryer (20-30 min a 165 °C) o microondas (8-20 min a máxima potencia). | Deja enfriar una hora, decora con el sirope de chocolate 0% o espolvorea cacao por encima y sirve.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "6 porciones; cada una: 0.5 P · 0.2 HC · 0.9 G",
+   "kcal_porcion": 157,
+   "proteina_porcion": 12.4,
+   "hidratos_porcion": 6.1,
+   "grasa_porcion": 8.6,
+   "fibra_porcion": 1.1,
+   "peso_total_g": 725,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.67
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_es": "Tarta de queso clásica",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 40,
+   "estilo": "fit",
+   "peso_final_g": 780,
+   "notas": null,
+   "pasos": "Mezcla el queso fresco batido 0%, el skyr, los huevos, el edulcorante y la vainilla. | Añade el almidón de maíz y tritura hasta obtener una mezcla fina y cremosa. | Vierte en un molde y cocina hasta que cuaje el centro: horno (35-40 min a 180 °C), airfryer (25-30 min a 170 °C) o microondas (12-16 min a máxima potencia). | Deja templar y enfría en nevera para que quede más cremosa.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.4 P · 0.1 HC · 0.3 G",
+   "kcal_porcion": 91,
+   "proteina_porcion": 11,
+   "hidratos_porcion": 5.4,
+   "grasa_porcion": 2.6,
+   "fibra_porcion": 0.1,
+   "peso_total_g": 922,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.46
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_es": "Brownie de doble chocolate",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 340,
+   "notas": null,
+   "pasos": "Mezcla el queso fresco batido 0%, las claras de huevo, el huevo y el edulcorante. | Incorpora la harina de avena, la proteína de chocolate y el cacao puro en polvo hasta integrar. | Vierte la masa en un molde de 12x12 cm y reparte el chocolate negro 85% troceado por encima. | Hornea a 170 °C durante 20-25 minutos hasta que cuaje, deja enfriar y divide en 4 porciones.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 0.6 P · 0.2 HC · 0.5 G",
+   "kcal_porcion": 155,
+   "proteina_porcion": 15.7,
+   "hidratos_porcion": 9.4,
+   "grasa_porcion": 4.8,
+   "fibra_porcion": 3.1,
+   "peso_total_g": 406,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.67
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_es": "Bizcocho proteico de chocolate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 290,
+   "notas": "1 yogur proteico estimado en ~120 g y 1/2 cucharadita de levadura en ~3 g.",
+   "pasos": "Pon las claras de huevo, el yogur proteico de chocolate, la proteína, el cacao puro y la levadura química en un bol. | Tritura o mezcla muy bien hasta conseguir una masa homogénea. | Vierte en un molde apto y cocina en microondas (7-15 min a máxima potencia) u horno/airfryer (10-20 min a 180 °C). | Añade el sirope sin calorías por encima al servir.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 237,
+   "proteina_porcion": 42.5,
+   "hidratos_porcion": 9.4,
+   "grasa_porcion": 1.9,
+   "fibra_porcion": 1.6,
+   "peso_total_g": 350,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.81
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_es": "Cookies de chocolate",
+   "tipo": "lote",
+   "porciones": 6,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 12,
+   "estilo": "fit",
+   "peso_final_g": 280,
+   "notas": null,
+   "pasos": "Tritura el plátano maduro y mézclalo con el huevo, el edulcorante y la vainilla. | Añade la harina de avena, la proteína en polvo y la levadura química, mezclando bien. | Incorpora el chocolate negro 85% troceado y la crema de cacahuete. | Forma 6 cookies sobre una bandeja y cocínalas en horno (10-12 min a 180 °C) o airfryer (8-10 min a 160 °C) hasta dorar.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "6 porciones; cada una: 0.3 P · 0.3 HC · 0.5 G",
+   "kcal_porcion": 142,
+   "proteina_porcion": 7.6,
+   "hidratos_porcion": 14,
+   "grasa_porcion": 5.4,
+   "fibra_porcion": 2.5,
+   "peso_total_g": 327,
+   "alergenos": [
+    "cacahuete",
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.39
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_es": "Mugcake de chocolate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 3,
+   "estilo": "fit",
+   "peso_final_g": 240,
+   "notas": null,
+   "pasos": "Mezcla todos los ingredientes en una taza apta para microondas junto con el edulcorante y la vainilla. | Bate muy bien hasta que no queden grumos. | Cocina en microondas a máxima potencia durante 90-120 segundos. | Deja reposar 1 minuto antes de consumir.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 252,
+   "proteina_porcion": 34.4,
+   "hidratos_porcion": 15.6,
+   "grasa_porcion": 3.6,
+   "fibra_porcion": 4.7,
+   "peso_total_g": 267,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.61
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_es": "Tarta de galletas y chocolate sin horno",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "merienda;postre",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 1240,
+   "notas": null,
+   "pasos": "Hidrata y disuelve la gelatina neutra en polvo según las indicaciones del envase. | Bate el queso fresco batido 0% con el edulcorante y la vainilla, e integra la gelatina disuelta. | Divide la crema en dos mitades y añade el cacao puro a una de ellas. | Humedece las galletas María con la bebida de almendras y alterna capas de galleta y crema en un molde pequeño. | Refrigera entre 4 y 6 horas y corta en 8 porciones.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.5 P · 0.3 HC · 0.2 G",
+   "kcal_porcion": 132,
+   "proteina_porcion": 13,
+   "hidratos_porcion": 13.6,
+   "grasa_porcion": 2.4,
+   "fibra_porcion": 1.5,
+   "peso_total_g": 1242,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 0.61
+  },
+  {
+   "id_receta": "RE191",
+   "nombre_es": "Tarta de queso y pistacho",
+   "tipo": "lote",
+   "porciones": 10,
+   "momento": "merienda;postre",
+   "tiempo_min": 35,
+   "estilo": "fit",
+   "peso_final_g": 760,
+   "notas": null,
+   "pasos": "Mezcla todos los ingredientes en un bol junto con el edulcorante sin calorías. | Tritura muy bien hasta obtener una mezcla homogénea. | Vierte en un molde y cocina en horno (25-35 min a 190 °C), airfryer (20-30 min a 170 °C) o microondas (12-20 min a máxima potencia). | Deja enfriar y sirve.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "10 porciones; cada una: 0.4 P · 0.1 HC · 0.9 G",
+   "kcal_porcion": 144,
+   "proteina_porcion": 10.2,
+   "hidratos_porcion": 5.1,
+   "grasa_porcion": 9.3,
+   "fibra_porcion": 1.1,
+   "peso_total_g": 901,
+   "alergenos": [
+    "frutos_cascara",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.62
+  },
+  {
+   "id_receta": "RE192",
+   "nombre_es": "Tarta de queso de frutos rojos",
+   "tipo": "lote",
+   "porciones": 10,
+   "momento": "merienda;postre",
+   "tiempo_min": 35,
+   "estilo": "fit",
+   "peso_final_g": 850,
+   "notas": null,
+   "pasos": "Junta todos los ingredientes en un bol con el edulcorante sin calorías. | Tritúralo bien hasta que quede una mezcla homogénea. | Vierte la mezcla en un molde y cocina en horno (25-35 min a 190 °C), airfryer (20-30 min a 170 °C) o microondas (12-20 min a máxima potencia). | Deja enfriar antes de cortar en 10 porciones.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "10 porciones; cada una: 0.3 P · 0.1 HC · 0.3 G",
+   "kcal_porcion": 71,
+   "proteina_porcion": 7.3,
+   "hidratos_porcion": 3.7,
+   "grasa_porcion": 2.6,
+   "fibra_porcion": 1,
+   "peso_total_g": 1001,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.44
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_es": "Torrijas fit",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 310,
+   "notas": null,
+   "pasos": "Bate el huevo junto con las claras de huevo en un plato hondo. | Empapa bien el pan integral por ambos lados y cuájalo en sartén antiadherente o plancha hasta dorar. | Sirve acompañado de las fresas y la miel por encima.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 388,
+   "proteina_porcion": 26.7,
+   "hidratos_porcion": 45.6,
+   "grasa_porcion": 8.1,
+   "fibra_porcion": 6.8,
+   "peso_total_g": 355,
+   "alergenos": [
+    "gluten",
+    "huevo"
+   ],
+   "coste_porcion": 1.4
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_es": "Pizza BBQ fit",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 360,
+   "notas": null,
+   "pasos": "Extiende la tortilla de trigo integral como base y cúbrela con el tomate triturado y una base ligera de salsa barbacoa. | Añade el pollo cocinado o a la plancha, las verduras variadas y el queso mozzarella light rallado. | Hornea o haz en airfryer hasta que el queso funda y los bordes estén crujientes.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 461,
+   "proteina_porcion": 43.7,
+   "hidratos_porcion": 39.7,
+   "grasa_porcion": 11.8,
+   "fibra_porcion": 8.1,
+   "peso_total_g": 405,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 2.2
+  },
+  {
+   "id_receta": "RE195",
+   "nombre_es": "Cheesecake en vaso",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 340,
+   "notas": null,
+   "pasos": "Mezcla el queso fresco batido 0% con la proteína en polvo hasta lograr una crema lisa. | Tritura o trocea la galleta para hacer una base en un vaso o bol y añade las fresas. | Cubre con la crema de queso y proteína y decora con más fresas.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 274,
+   "proteina_porcion": 31.4,
+   "hidratos_porcion": 27,
+   "grasa_porcion": 3.8,
+   "fibra_porcion": 2.5,
+   "peso_total_g": 336,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.69
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_es": "Hamburguesa con patatas fit",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 460,
+   "notas": null,
+   "pasos": "Corta la patata en bastones, mézclala con el aceite de oliva virgen extra y cocínala en airfryer o al horno hasta que esté tierna y dorada. | A la plancha o sartén, cocina la carne picada de ternera magra y funde encima el queso light. | Monta la hamburguesa en el pan con la lechuga, el tomate y el kétchup, y sírvela con las patatas.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 722,
+   "proteina_porcion": 41.7,
+   "hidratos_porcion": 71.3,
+   "grasa_porcion": 28.7,
+   "fibra_porcion": 5.5,
+   "peso_total_g": 530,
+   "alergenos": [
+    "gluten",
+    "leche",
+    "sesamo"
+   ],
+   "coste_porcion": 2.38
+  },
+  {
+   "id_receta": "RE197",
+   "nombre_es": "Yogur griego con fruta y almendras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 320,
+   "notas": null,
+   "pasos": "Pon el yogur griego 0% en un bol. | Añade la fruta troceada, las almendras y la canela molida al gusto y mezcla o decora al momento.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 245,
+   "proteina_porcion": 24.5,
+   "hidratos_porcion": 14.8,
+   "grasa_porcion": 8.7,
+   "fibra_porcion": 4.2,
+   "peso_total_g": 316,
+   "alergenos": [
+    "frutos_cascara",
+    "leche"
+   ],
+   "coste_porcion": 1.41
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_es": "Porridge proteico de chocolate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 8,
+   "estilo": "fit",
+   "peso_final_g": 350,
+   "notas": null,
+   "pasos": "Cuece la avena con la leche desnatada a fuego medio o en microondas removiendo hasta que espese. | Retira del calor, mezcla el cacao puro y la proteína en polvo y sirve con el plátano en rodajas.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 487,
+   "proteina_porcion": 35.5,
+   "hidratos_porcion": 63.5,
+   "grasa_porcion": 6,
+   "fibra_porcion": 9.8,
+   "peso_total_g": 385,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.36
+  },
+  {
+   "id_receta": "RE199",
+   "nombre_es": "Batido de frutos rojos y queso cottage",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 520,
+   "notas": null,
+   "pasos": "Introduce en la batidora el queso cottage 0%, los frutos rojos, la proteína en polvo y la leche desnatada. | Tritura hasta obtener un batido homogéneo y sirve bien frío.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 359,
+   "proteina_porcion": 44.8,
+   "hidratos_porcion": 27,
+   "grasa_porcion": 6.4,
+   "fibra_porcion": 4,
+   "peso_total_g": 520,
+   "alergenos": [
+    "leche"
+   ],
+   "coste_porcion": 2.37
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_es": "Wrap de pollo con aguacate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 360,
+   "notas": null,
+   "pasos": "Cocina la pechuga de pollo a la plancha o en tiras y trocea el aguacate, la lechuga y el tomate. | Coloca todos los ingredientes sobre la tortilla de trigo integral, enrolla bien y sirve.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 504,
+   "proteina_porcion": 41.4,
+   "hidratos_porcion": 35,
+   "grasa_porcion": 21.6,
+   "fibra_porcion": 5,
+   "peso_total_g": 380,
+   "alergenos": [
+    "gluten"
+   ],
+   "coste_porcion": 2.09
+  },
+  {
+   "id_receta": "RE201",
+   "nombre_es": "Tostadas integrales con huevo, aguacate y pavo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 290,
+   "notas": null,
+   "pasos": "Tuesta el pan integral y prepara los huevos al gusto (a la plancha o revueltos). | Reparte el aguacate laminado o machacado, la pechuga de pavo y los huevos sobre las tostadas y sirve.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 567,
+   "proteina_porcion": 33.2,
+   "hidratos_porcion": 39.3,
+   "grasa_porcion": 29.5,
+   "fibra_porcion": 4.7,
+   "peso_total_g": 310,
+   "alergenos": [
+    "gluten",
+    "huevo"
+   ],
+   "coste_porcion": 1.74
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_es": "Pasta integral con atún y salsa de tomate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 520,
+   "notas": null,
+   "pasos": "Cuece la pasta integral en agua hirviendo hasta que esté al dente y escúrrela. | Sofríe la cebolla picada, añade el tomate triturado y el atún al natural escurrido, mezcla con la pasta y corona con el queso light.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 515,
+   "proteina_porcion": 47.6,
+   "hidratos_porcion": 56.2,
+   "grasa_porcion": 6.8,
+   "fibra_porcion": 10,
+   "peso_total_g": 440,
+   "alergenos": [
+    "gluten",
+    "leche",
+    "pescado"
+   ],
+   "coste_porcion": 3.06
+  },
+  {
+   "id_receta": "RE203",
+   "nombre_es": "Manzana con mantequilla de cacahuete",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 170,
+   "notas": null,
+   "pasos": "Lava y corta la manzana en gajos o rodajas. | Sirve acompañada de la crema de cacahuete para untar o extender por encima.",
+   "etiquetas": [
+    "vegano",
+    "vegetariano",
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 200,
+   "proteina_porcion": 5,
+   "hidratos_porcion": 22.3,
+   "grasa_porcion": 10,
+   "fibra_porcion": 4.4,
+   "peso_total_g": 170,
+   "alergenos": [
+    "cacahuete"
+   ],
+   "coste_porcion": 0.49
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_es": "Merluza con patata y verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 580,
+   "notas": null,
+   "pasos": "Corta la patata, el calabacín y el pimiento y cocínalos al horno con el aceite de oliva virgen extra y hierbas al gusto. | Añade la merluza en los últimos minutos de cocción hasta que esté hecha y sirve.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 429,
+   "proteina_porcion": 41,
+   "hidratos_porcion": 42.3,
+   "grasa_porcion": 9.8,
+   "fibra_porcion": 5,
+   "peso_total_g": 655,
+   "alergenos": [
+    "pescado"
+   ],
+   "coste_porcion": 2.51
+  },
+  {
+   "id_receta": "RE205",
+   "nombre_es": "Yogur griego bowl con granola y plátano",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 390,
+   "notas": null,
+   "pasos": "Sirve el yogur griego 0% en un bol. | Añade el plátano en rodajas, la granola y las semillas de chía por encima.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 434,
+   "proteina_porcion": 30.8,
+   "hidratos_porcion": 52.7,
+   "grasa_porcion": 9.7,
+   "fibra_porcion": 3.5,
+   "peso_total_g": 390,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.51
+  },
+  {
+   "id_receta": "RE206",
+   "nombre_es": "Hamburguesa de pollo con patatas al horno",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 430,
+   "notas": null,
+   "pasos": "Corta las patatas, mézclalas con parte del aceite de oliva virgen extra y hornéalas o hazlas en airfryer hasta dorar. | Forma la hamburguesa con la carne picada de pollo, cocínala a la plancha y acompáñala con las patatas y la ensalada aliñada.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 471,
+   "proteina_porcion": 33.8,
+   "hidratos_porcion": 42.6,
+   "grasa_porcion": 17.1,
+   "fibra_porcion": 5,
+   "peso_total_g": 505,
+   "alergenos": [],
+   "coste_porcion": 1.72
+  },
+  {
+   "id_receta": "RE207",
+   "nombre_es": "Batido de chocolate y avena",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 320,
+   "notas": null,
+   "pasos": "Vierte en la batidora la leche desnatada, la proteína en polvo, la avena y el cacao puro. | Tritura hasta lograr una textura homogénea y sírvelo frío o a temperatura ambiente.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 351,
+   "proteina_porcion": 37.5,
+   "hidratos_porcion": 33.3,
+   "grasa_porcion": 4.9,
+   "fibra_porcion": 6.1,
+   "peso_total_g": 320,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.29
+  },
+  {
+   "id_receta": "RE208",
+   "nombre_es": "Pan pita con queso cottage y frutos rojos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 360,
+   "notas": null,
+   "pasos": "Abre o tuesta ligeramente el pan de pita integral. | Rellénalo o acompáñalo con el queso cottage 0%, los frutos rojos y un hilo de miel por encima.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 408,
+   "proteina_porcion": 28.4,
+   "hidratos_porcion": 55.6,
+   "grasa_porcion": 5.7,
+   "fibra_porcion": 5.3,
+   "peso_total_g": 370,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.92
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_es": "Pollo al curry con arroz integral",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 430,
+   "notas": null,
+   "pasos": "Cuece el arroz integral y escurre. | Cocina la pechuga de pollo troceada junto con las verduras variadas, añade el curry y las especias y vierte la leche de coco light cocinando unos minutos hasta espesar ligeramente. | Sirve con el arroz.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 569,
+   "proteina_porcion": 44.9,
+   "hidratos_porcion": 66.1,
+   "grasa_porcion": 10.4,
+   "fibra_porcion": 9.8,
+   "peso_total_g": 475,
+   "alergenos": [],
+   "coste_porcion": 2.1
+  },
+  {
+   "id_receta": "RE210",
+   "nombre_es": "Tortitas de arroz con crema de cacahuete y plátano",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 160,
+   "notas": null,
+   "pasos": "Unta las tortitas de arroz con la crema de cacahuete. | Coloca encima el plátano en rodajas y espolvorea canela al gusto antes de servir.",
+   "etiquetas": [
+    "vegano",
+    "vegetariano",
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 363,
+   "proteina_porcion": 8.3,
+   "hidratos_porcion": 57.6,
+   "grasa_porcion": 10.6,
+   "fibra_porcion": 3.4,
+   "peso_total_g": 160,
+   "alergenos": [
+    "cacahuete"
+   ],
+   "coste_porcion": 0.7
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_es": "Tortilla de atún con ensalada",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 410,
+   "notas": null,
+   "pasos": "Bate los huevos y mézclalos con el atún al natural bien escurrido. | Cuaja la tortilla en sartén antiadherente con unas gotas de aceite y acompáñala con la ensalada, el tomate y el resto del aceite de oliva virgen extra.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 327,
+   "proteina_porcion": 33.9,
+   "hidratos_porcion": 6.1,
+   "grasa_porcion": 16.8,
+   "fibra_porcion": 3.7,
+   "peso_total_g": 455,
+   "alergenos": [
+    "huevo",
+    "pescado"
+   ],
+   "coste_porcion": 2.75
+  },
+  {
+   "id_receta": "RE212",
+   "nombre_es": "Smoothie bowl de mango",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 390,
+   "notas": null,
+   "pasos": "Tritura el yogur griego 0%, el mango y la proteína en polvo hasta obtener una crema espesa. | Vierte en un bol y corona con la granola por encima.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 383,
+   "proteina_porcion": 38.3,
+   "hidratos_porcion": 41.6,
+   "grasa_porcion": 6.3,
+   "fibra_porcion": 3.9,
+   "peso_total_g": 390,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.99
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_es": "Salmón con cous cous y verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 380,
+   "notas": null,
+   "pasos": "Hidrata el cuscús con agua o caldo caliente y suéltalo con un tenedor. | Cocina el salmón a la plancha o al horno y saltea el calabacín y el pimiento con el aceite de oliva virgen extra. | Sirve todo junto.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 655,
+   "proteina_porcion": 41.3,
+   "hidratos_porcion": 61.9,
+   "grasa_porcion": 25.4,
+   "fibra_porcion": 5.5,
+   "peso_total_g": 425,
+   "alergenos": [
+    "gluten",
+    "pescado"
+   ],
+   "coste_porcion": 2.71
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_es": "Fajitas de ternera con verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 420,
+   "notas": null,
+   "pasos": "Saltea en sartén la ternera picada magra junto con la cebolla y el pimiento en tiras. | Calienta la tortilla de trigo integral, rellénala con la mezcla de carne y verduras y añade el guacamole al servir.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 602,
+   "proteina_porcion": 35.3,
+   "hidratos_porcion": 41,
+   "grasa_porcion": 30.6,
+   "fibra_porcion": 8.9,
+   "peso_total_g": 460,
+   "alergenos": [
+    "gluten"
+   ],
+   "coste_porcion": 2.76
+  },
+  {
+   "id_receta": "RE215",
+   "nombre_es": "Tortitas de avena y proteína",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 290,
+   "notas": null,
+   "pasos": "Mezcla la avena, la proteína en polvo, las claras de huevo y canela al gusto hasta lograr una masa homogénea. | Cuaja las tortitas en sartén antiadherente por ambos lados y sírvelas con los frutos rojos.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 404,
+   "proteina_porcion": 41.6,
+   "hidratos_porcion": 39.4,
+   "grasa_porcion": 5.2,
+   "fibra_porcion": 9.1,
+   "peso_total_g": 325,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 2.05
+  },
+  {
+   "id_receta": "RE216",
+   "nombre_es": "Lomo de cerdo con patata y ensalada",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 430,
+   "notas": null,
+   "pasos": "Cocina el lomo de cerdo a la plancha o al horno y prepara la patata asada o cocida. | Acompaña con la ensalada variada aliñada con el aceite de oliva virgen extra.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 525,
+   "proteina_porcion": 38.6,
+   "hidratos_porcion": 42.6,
+   "grasa_porcion": 20.6,
+   "fibra_porcion": 5,
+   "peso_total_g": 505,
+   "alergenos": [],
+   "coste_porcion": 1.65
+  },
+  {
+   "id_receta": "RE217",
+   "nombre_es": "Queso cottage con piña y canela",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 350,
+   "notas": null,
+   "pasos": "Coloca el queso cottage 0% en un bol y añade la piña troceada. | Espolvorea canela molida al gusto y sirve.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 252,
+   "proteina_porcion": 22.8,
+   "hidratos_porcion": 28.7,
+   "grasa_porcion": 4.9,
+   "fibra_porcion": 1.9,
+   "peso_total_g": 351,
+   "alergenos": [
+    "leche"
+   ],
+   "coste_porcion": 1.3
+  },
+  {
+   "id_receta": "RE218",
+   "nombre_es": "Pizza saludable de pollo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 270,
+   "notas": null,
+   "pasos": "Cubre la tortilla de trigo integral con el tomate triturado, el pollo troceado, el queso light rallado y orégano al gusto. | Cocina en horno, sartén tapada o airfryer hasta que el queso se funda y la base quede crujiente.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 418,
+   "proteina_porcion": 40.9,
+   "hidratos_porcion": 32.6,
+   "grasa_porcion": 12.3,
+   "fibra_porcion": 5.5,
+   "peso_total_g": 300,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.7
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_es": "Porridge de avena con plátano y frutos rojos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 8,
+   "estilo": "fit",
+   "peso_final_g": 420,
+   "notas": null,
+   "pasos": "Cuece la avena con la leche desnatada removiendo hasta obtener una textura cremosa. | Sirve en un bol con el plátano en rodajas, los frutos rojos, la crema de cacahuete y canela al gusto.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 488,
+   "proteina_porcion": 18.9,
+   "hidratos_porcion": 69.9,
+   "grasa_porcion": 11.3,
+   "fibra_porcion": 11.7,
+   "peso_total_g": 465,
+   "alergenos": [
+    "cacahuete",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.21
+  },
+  {
+   "id_receta": "RE220",
+   "nombre_es": "Yogur griego con kiwi, granola y almendras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 350,
+   "notas": null,
+   "pasos": "Sirve el yogur griego 0% en un bol y añade el kiwi pelado y troceado. | Incorpora la granola y las almendras antes de consumir.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 403,
+   "proteina_porcion": 27.5,
+   "hidratos_porcion": 38.9,
+   "grasa_porcion": 14.2,
+   "fibra_porcion": 5.5,
+   "peso_total_g": 345,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.54
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_es": "Bowl de pollo con quinoa y aguacate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 590,
+   "notas": null,
+   "pasos": "Cuece la quinoa y cocina la pechuga de pollo a la plancha. | Monta el bol con la quinoa, el pollo, las verduras variadas (lechuga, tomate, pepino, zanahoria) y el aguacate, aliñando con el aceite de oliva virgen extra.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 787,
+   "proteina_porcion": 49.1,
+   "hidratos_porcion": 57.2,
+   "grasa_porcion": 38.1,
+   "fibra_porcion": 9.4,
+   "peso_total_g": 480,
+   "alergenos": [],
+   "coste_porcion": 2.51
+  },
+  {
+   "id_receta": "RE222",
+   "nombre_es": "Requesón con frutos rojos y nueces",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "merienda",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 320,
+   "notas": null,
+   "pasos": "Pon el requesón 0% en un bol y añade los frutos rojos y las nueces troceadas. | Mezcla ligeramente o sirve tal cual.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 315,
+   "proteina_porcion": 25.2,
+   "hidratos_porcion": 16.5,
+   "grasa_porcion": 15.5,
+   "fibra_porcion": 4.8,
+   "peso_total_g": 315,
+   "alergenos": [
+    "frutos_cascara",
+    "leche"
+   ],
+   "coste_porcion": 1.74
+  },
+  {
+   "id_receta": "RE223",
+   "nombre_es": "Salmón al horno con verduras y ensalada",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 360,
+   "notas": null,
+   "pasos": "Hornea el salmón junto con las verduras asadas (brócoli, calabacín, pimiento) y el aceite de oliva virgen extra. | Acompaña con una ensalada variada al servir.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 491,
+   "proteina_porcion": 36.1,
+   "hidratos_porcion": 12.7,
+   "grasa_porcion": 30.8,
+   "fibra_porcion": 6.9,
+   "peso_total_g": 410,
+   "alergenos": [
+    "pescado"
+   ],
+   "coste_porcion": 2.69
+  },
+  {
+   "id_receta": "RE224",
+   "nombre_es": "Tostada de aguacate con huevos revueltos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 350,
+   "notas": null,
+   "pasos": "Tuesta las rebanadas de pan integral y revuelve los huevos en sartén con sal y pimienta al gusto. | Reparte el aguacate sobre el pan, añade los huevos revueltos y acompaña con los tomates cherry.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 646,
+   "proteina_porcion": 31.1,
+   "hidratos_porcion": 42.1,
+   "grasa_porcion": 38.3,
+   "fibra_porcion": 5.2,
+   "peso_total_g": 380,
+   "alergenos": [
+    "gluten",
+    "huevo"
+   ],
+   "coste_porcion": 1.5
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_es": "Batido de proteína con plátano y avena",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 450,
+   "notas": null,
+   "pasos": "Bate en vaso batidor o licuadora la leche, la proteína en polvo, el plátano, la avena y la crema de cacahuete hasta obtener una mezcla uniforme. | Sirve al momento.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 594,
+   "proteina_porcion": 39.4,
+   "hidratos_porcion": 64.5,
+   "grasa_porcion": 17.5,
+   "fibra_porcion": 6.7,
+   "peso_total_g": 450,
+   "alergenos": [
+    "cacahuete",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.57
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_es": "Pasta integral con atún, tomate y aceitunas",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 610,
+   "notas": null,
+   "pasos": "Cuece la pasta integral y escúrrela. | Mezcla en sartén o bol con el atún al natural escurrido, el tomate triturado, las aceitunas negras y el aceite de oliva virgen extra, calentando unos minutos para integrar sabores.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 705,
+   "proteina_porcion": 46.4,
+   "hidratos_porcion": 74.9,
+   "grasa_porcion": 20,
+   "fibra_porcion": 13.3,
+   "peso_total_g": 460,
+   "alergenos": [
+    "gluten",
+    "pescado"
+   ],
+   "coste_porcion": 3.22
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_es": "Pollo salteado con arroz integral y verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 540,
+   "notas": null,
+   "pasos": "Cuece el arroz integral y escúrrelo. | Saltea la pechuga de pollo en trozos y las verduras con el aceite de oliva virgen extra y la salsa de soja opcional, mezcla con el arroz y sirve.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 644,
+   "proteina_porcion": 44.9,
+   "hidratos_porcion": 71.3,
+   "grasa_porcion": 16.5,
+   "fibra_porcion": 8.4,
+   "peso_total_g": 445,
+   "alergenos": [
+    "gluten",
+    "soja"
+   ],
+   "coste_porcion": 1.92
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_es": "Pasta con pollo y pesto",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 440,
+   "notas": null,
+   "pasos": "Cuece la pasta integral hasta que esté al dente y escúrrela. | Cocina la pechuga de pollo a la plancha en trozos, mézclala con la pasta, los tomates cherry y el pesto, y espolvorea el queso parmesano por encima.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 586,
+   "proteina_porcion": 49.2,
+   "hidratos_porcion": 50,
+   "grasa_porcion": 17.3,
+   "fibra_porcion": 7.6,
+   "peso_total_g": 350,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.94
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_es": "Tortilla de claras con espinacas",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 380,
+   "notas": null,
+   "pasos": "Saltea las espinacas y los champiñones laminados en sartén con el aceite de oliva virgen extra. | Vierte las claras de huevo por encima, incorpora el queso light, cuaja la tortilla y sirve.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 262,
+   "proteina_porcion": 34.7,
+   "hidratos_porcion": 5.2,
+   "grasa_porcion": 10.8,
+   "fibra_porcion": 3.3,
+   "peso_total_g": 435,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.88
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_es": "Salmón con quinoa y verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 570,
+   "notas": null,
+   "pasos": "Cuece la quinoa y el brócoli y escúrrelos. | Cocina el salmón a la plancha o al horno con el aceite de oliva virgen extra y sírvelo acompañado de la quinoa, el brócoli y los tomates cherry.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 651,
+   "proteina_porcion": 44.8,
+   "hidratos_porcion": 44.9,
+   "grasa_porcion": 29.3,
+   "fibra_porcion": 10,
+   "peso_total_g": 515,
+   "alergenos": [
+    "pescado"
+   ],
+   "coste_porcion": 3.18
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_es": "Fajitas de pollo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 470,
+   "notas": null,
+   "pasos": "Saltea la pechuga de pollo en tiras junto con el pimiento y la cebolla. | Rellena las tortillas de trigo integral calientes con la mezcla y añade el guacamole al servir.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 498,
+   "proteina_porcion": 42.2,
+   "hidratos_porcion": 43.7,
+   "grasa_porcion": 14.3,
+   "fibra_porcion": 9.5,
+   "peso_total_g": 510,
+   "alergenos": [
+    "gluten"
+   ],
+   "coste_porcion": 2.54
+  },
+  {
+   "id_receta": "RE232",
+   "nombre_es": "Yogur skyr con granola",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 430,
+   "notas": null,
+   "pasos": "Sirve el skyr en un bol y añade el plátano troceado, los frutos rojos y la granola por encima.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 384,
+   "proteina_porcion": 23.1,
+   "hidratos_porcion": 53.7,
+   "grasa_porcion": 6.1,
+   "fibra_porcion": 7.5,
+   "peso_total_g": 400,
+   "alergenos": [
+    "frutos_cascara",
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.8
+  },
+  {
+   "id_receta": "RE233",
+   "nombre_es": "Hamburguesa de pavo con boniato",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 390,
+   "notas": null,
+   "pasos": "Asa o haz en airfryer el boniato cortado con parte del aceite de oliva virgen extra. | Cocina la hamburguesa de pavo a la plancha y acompáñala con el boniato y la ensalada aliñada.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 452,
+   "proteina_porcion": 30.4,
+   "hidratos_porcion": 30,
+   "grasa_porcion": 20.5,
+   "fibra_porcion": 7.8,
+   "peso_total_g": 455,
+   "alergenos": [],
+   "coste_porcion": 2.02
+  },
+  {
+   "id_receta": "RE234",
+   "nombre_es": "Huevos revueltos con pavo y tomate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 240,
+   "notas": null,
+   "pasos": "Saltea ligeramente el tomate troceado y la pechuga de pavo en sartén con el aceite de oliva virgen extra. | Incorpora los huevos batidos y remueve a fuego suave hasta que queden jugosos y cuajados.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 277,
+   "proteina_porcion": 22.3,
+   "hidratos_porcion": 5.5,
+   "grasa_porcion": 17.9,
+   "fibra_porcion": 1,
+   "peso_total_g": 265,
+   "alergenos": [
+    "huevo"
+   ],
+   "coste_porcion": 1.41
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_es": "Tacos de pollo saludables",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 330,
+   "notas": null,
+   "pasos": "Cocina la pechuga de pollo en tiras o picada y trocea la lechuga, el tomate y el aguacate. | Rellena las tortillas de trigo integral y sirve.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 463,
+   "proteina_porcion": 41,
+   "hidratos_porcion": 33.3,
+   "grasa_porcion": 17.6,
+   "fibra_porcion": 5,
+   "peso_total_g": 360,
+   "alergenos": [
+    "gluten"
+   ],
+   "coste_porcion": 2
+  },
+  {
+   "id_receta": "RE236",
+   "nombre_es": "Pizza en pan pita de pollo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 230,
+   "notas": null,
+   "pasos": "Extiende el tomate triturado sobre el pan de pita integral, añade el pollo cocinado, el queso light y orégano al gusto. | Hornea o haz en airfryer hasta fundir el queso y dorar ligeramente.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 368,
+   "proteina_porcion": 37.3,
+   "hidratos_porcion": 34.7,
+   "grasa_porcion": 7.2,
+   "fibra_porcion": 2.3,
+   "peso_total_g": 240,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.4
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_es": "Ternera salteada con arroz y verduras",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 580,
+   "notas": null,
+   "pasos": "Cuece el arroz integral y escúrrelo. | Saltea la ternera magra junto con el brócoli y la zanahoria troceados e incorpora la salsa de soja al final, mezclando con el arroz.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 619,
+   "proteina_porcion": 38.5,
+   "hidratos_porcion": 59.8,
+   "grasa_porcion": 22.2,
+   "fibra_porcion": 9.8,
+   "peso_total_g": 520,
+   "alergenos": [
+    "gluten",
+    "soja"
+   ],
+   "coste_porcion": 2.41
+  },
+  {
+   "id_receta": "RE238",
+   "nombre_es": "Tostada de ricotta y frutos rojos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 5,
+   "estilo": "fit",
+   "peso_final_g": 260,
+   "notas": null,
+   "pasos": "Tuesta el pan integral y extienda el queso ricotta por encima. | Añade los frutos rojos y un hilo de miel al gusto.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 364,
+   "proteina_porcion": 19.4,
+   "hidratos_porcion": 48.9,
+   "grasa_porcion": 7.2,
+   "fibra_porcion": 8.7,
+   "peso_total_g": 270,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.56
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_es": "Tostada fit de jamón y queso",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 8,
+   "estilo": "fit",
+   "peso_final_g": 220,
+   "notas": null,
+   "pasos": "Tuesta el pan integral y frótalo con tomate o añade tomate natural. | Coloca encima el jamón serrano y el queso light y aliña con el aceite de oliva virgen extra.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 458,
+   "proteina_porcion": 34.9,
+   "hidratos_porcion": 32.6,
+   "grasa_porcion": 18.9,
+   "fibra_porcion": 5.2,
+   "peso_total_g": 215,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.73
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_es": "Pasta boloñesa de pavo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 510,
+   "notas": null,
+   "pasos": "Cuece la pasta integral y escúrrela. | Sofríe la cebolla, añade la carne picada de pavo y el tomate triturado y cocina hasta formar una salsa boloñesa; mezcla con la pasta y espolvorea el queso parmesano.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 609,
+   "proteina_porcion": 42.2,
+   "hidratos_porcion": 57,
+   "grasa_porcion": 19.7,
+   "fibra_porcion": 10,
+   "peso_total_g": 430,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.87
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_es": "Wrap de salmón y aguacate",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 280,
+   "notas": null,
+   "pasos": "Unta la tortilla de trigo integral con el queso crema light y añade el salmón ahumado, el aguacate en láminas y la lechuga. | Enrolla, corta si quieres y sirve.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 449,
+   "proteina_porcion": 27.3,
+   "hidratos_porcion": 33.2,
+   "grasa_porcion": 22.4,
+   "fibra_porcion": 4.5,
+   "peso_total_g": 290,
+   "alergenos": [
+    "gluten",
+    "leche",
+    "pescado"
+   ],
+   "coste_porcion": 4.03
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_es": "Burritos de ternera",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida;cena",
+   "tiempo_min": 12,
+   "estilo": "fit",
+   "peso_final_g": 300,
+   "notas": "Se puede usar salsa 0% en lugar de mayonesa light.",
+   "pasos": "Cocina en una sartén la carne picada de ternera magra hasta hacerla a tu gusto. | Añade el pimiento y la cebolla picados y cocina unos minutos más hasta ablandar. | Calienta las tortillas unos 15 segundos y monta los burritos con la carne, las verduras, el queso rallado light, el tomate, la lechuga y la mayonesa light. | Dobla, cierra y sirve.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 494,
+   "proteina_porcion": 34.5,
+   "hidratos_porcion": 24,
+   "grasa_porcion": 27.9,
+   "fibra_porcion": 2.5,
+   "peso_total_g": 321,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche",
+    "mostaza"
+   ],
+   "coste_porcion": 2.1
+  },
+  {
+   "id_receta": "RE243",
+   "nombre_es": "Tortilla de claras con avena y frutos rojos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 370,
+   "notas": null,
+   "pasos": "Mezcla las claras de huevo con la avena y la canela molida. | Cuaja en sartén antiadherente a fuego medio hasta que esté firme y dorada. | Sirve acompañada de los frutos rojos.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 319,
+   "proteina_porcion": 31.7,
+   "hidratos_porcion": 32.5,
+   "grasa_porcion": 3.3,
+   "fibra_porcion": 8.6,
+   "peso_total_g": 391,
+   "alergenos": [
+    "gluten",
+    "huevo"
+   ],
+   "coste_porcion": 1.71
+  },
+  {
+   "id_receta": "RE244",
+   "nombre_es": "Salmón al horno con boniato y espárragos",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 25,
+   "estilo": "fit",
+   "peso_final_g": 450,
+   "notas": null,
+   "pasos": "Prepara el boniato y los espárragos y cocínalos en el horno junto con el salmón y el aceite de oliva virgen extra hasta que el pescado esté hecho y el boniato tierno. | Emplata y sirve.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 539,
+   "proteina_porcion": 35.8,
+   "hidratos_porcion": 33.4,
+   "grasa_porcion": 25.8,
+   "fibra_porcion": 8.8,
+   "peso_total_g": 505,
+   "alergenos": [
+    "pescado"
+   ],
+   "coste_porcion": 3.3
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_es": "Ternera salteada con verduras y quinoa",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 400,
+   "notas": null,
+   "pasos": "Cuece la quinoa según el envase y escúrrela. | Saltea en sartén la ternera magra junto con el pimiento y el calabacín troceados, incorporando la salsa de soja al final. | Mezcla con la quinoa y sirve.",
+   "etiquetas": [
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 605,
+   "proteina_porcion": 40.2,
+   "hidratos_porcion": 51.3,
+   "grasa_porcion": 23.8,
+   "fibra_porcion": 7.6,
+   "peso_total_g": 480,
+   "alergenos": [
+    "gluten",
+    "soja"
+   ],
+   "coste_porcion": 2.63
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_es": "Ensalada de garbanzos con atún",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": 420,
+   "notas": null,
+   "pasos": "Escurre bien los garbanzos cocidos y el atún al natural. | Trocea el tomate y la cebolla y mézclalo todo en un bol. | Aliña con el aceite de oliva virgen extra y sirve.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 417,
+   "proteina_porcion": 40.1,
+   "hidratos_porcion": 27.3,
+   "grasa_porcion": 11.4,
+   "fibra_porcion": 11.6,
+   "peso_total_g": 455,
+   "alergenos": [
+    "pescado"
+   ],
+   "coste_porcion": 3.28
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_es": "Gambas al ajillo con noodles de calabacín",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "cena",
+   "tiempo_min": 12,
+   "estilo": "fit",
+   "peso_final_g": 450,
+   "notas": null,
+   "pasos": "Corta el calabacín en tiras finas tipo espagueti/noodle. | Saltea en una sartén con el aceite de oliva virgen extra el ajo laminado y las gambas. | Añade los tomates cherry y el calabacín, saltea brevemente hasta que estén tiernos y sirve.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 254,
+   "proteina_porcion": 34.2,
+   "hidratos_porcion": 10.2,
+   "grasa_porcion": 7.4,
+   "fibra_porcion": 2.7,
+   "peso_total_g": 510,
+   "alergenos": [
+    "crustaceos"
+   ],
+   "coste_porcion": 2.7
   }
  ],
  "receta_ingredientes": [
@@ -16596,6 +18452,2796 @@
    "id_alimento": "AL0220",
    "nombre_alimento": "Comino molido",
    "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 1,
+   "id_alimento": "AL0303",
+   "nombre_alimento": "Queso crema light",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 2,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 3,
+   "id_alimento": "AL0064",
+   "nombre_alimento": "Harina de avena",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 240,
+   "nota": null
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 5,
+   "id_alimento": "AL0184",
+   "nombre_alimento": "Yogur con proteínas de sabores",
+   "gramos": 240,
+   "nota": "de chocolate"
+  },
+  {
+   "id_receta": "RE184",
+   "nombre_receta": "Tarta de queso y chocolate con yogur proteico",
+   "orden": 6,
+   "id_alimento": "AL0309",
+   "nombre_alimento": "Sirope de chocolate 0 %",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 500,
+   "nota": null
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 2,
+   "id_alimento": "AL0185",
+   "nombre_alimento": "Skyr natural",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 3,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 4,
+   "id_alimento": "AL0077",
+   "nombre_alimento": "Harina de maíz (maicena)",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 5,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE185",
+   "nombre_receta": "Tarta de queso clásica",
+   "orden": 6,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 2,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 3,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 4,
+   "id_alimento": "AL0064",
+   "nombre_alimento": "Harina de avena",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 5,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 30,
+   "nota": "de chocolate"
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 6,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 7,
+   "id_alimento": "AL0196",
+   "nombre_alimento": "Chocolate negro 85 %",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE186",
+   "nombre_receta": "Brownie de doble chocolate",
+   "orden": 8,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 1,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 2,
+   "id_alimento": "AL0184",
+   "nombre_alimento": "Yogur con proteínas de sabores",
+   "gramos": 120,
+   "nota": "de chocolate"
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 3,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 12,
+   "nota": "de chocolate"
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 4,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 5,
+   "id_alimento": "AL0199",
+   "nombre_alimento": "Levadura química (impulsor)",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE187",
+   "nombre_receta": "Bizcocho proteico de chocolate",
+   "orden": 6,
+   "id_alimento": "AL0309",
+   "nombre_alimento": "Sirope de chocolate 0 %",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 1,
+   "id_alimento": "AL0064",
+   "nombre_alimento": "Harina de avena",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 2,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 3,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 4,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 5,
+   "id_alimento": "AL0196",
+   "nombre_alimento": "Chocolate negro 85 %",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 6,
+   "id_alimento": "AL0166",
+   "nombre_alimento": "Crema de cacahuete",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 7,
+   "id_alimento": "AL0199",
+   "nombre_alimento": "Levadura química (impulsor)",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 8,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE188",
+   "nombre_receta": "Cookies de chocolate",
+   "orden": 9,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 1,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 2,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 3,
+   "id_alimento": "AL0064",
+   "nombre_alimento": "Harina de avena",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 4,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 15,
+   "nota": "de chocolate"
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 5,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 6,
+   "id_alimento": "AL0199",
+   "nombre_alimento": "Levadura química (impulsor)",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 7,
+   "id_alimento": "AL0100",
+   "nombre_alimento": "Bebida de almendra sin azúcar",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 8,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE189",
+   "nombre_receta": "Mugcake de chocolate",
+   "orden": 9,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 1,
+   "id_alimento": "AL0280",
+   "nombre_alimento": "Galletas María",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 2,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 1000,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 3,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 4,
+   "id_alimento": "AL0100",
+   "nombre_alimento": "Bebida de almendra sin azúcar",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 5,
+   "id_alimento": "AL0243",
+   "nombre_alimento": "Gelatina neutra en polvo",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 6,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE190",
+   "nombre_receta": "Tarta de galletas y chocolate sin horno",
+   "orden": 7,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE191",
+   "nombre_receta": "Tarta de queso y pistacho",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 500,
+   "nota": null
+  },
+  {
+   "id_receta": "RE191",
+   "nombre_receta": "Tarta de queso y pistacho",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE191",
+   "nombre_receta": "Tarta de queso y pistacho",
+   "orden": 3,
+   "id_alimento": "AL0163",
+   "nombre_alimento": "Pistachos (pelados)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE191",
+   "nombre_receta": "Tarta de queso y pistacho",
+   "orden": 4,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE192",
+   "nombre_receta": "Tarta de queso de frutos rojos",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 500,
+   "nota": null
+  },
+  {
+   "id_receta": "RE192",
+   "nombre_receta": "Tarta de queso de frutos rojos",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE192",
+   "nombre_receta": "Tarta de queso de frutos rojos",
+   "orden": 3,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE192",
+   "nombre_receta": "Tarta de queso de frutos rojos",
+   "orden": 4,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_receta": "Torrijas fit",
+   "orden": 1,
+   "id_alimento": "AL0080",
+   "nombre_alimento": "Pan integral (molde)",
+   "gramos": 75,
+   "nota": null
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_receta": "Torrijas fit",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_receta": "Torrijas fit",
+   "orden": 3,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_receta": "Torrijas fit",
+   "orden": 4,
+   "id_alimento": "AL0106",
+   "nombre_alimento": "Fresas",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE193",
+   "nombre_receta": "Torrijas fit",
+   "orden": 5,
+   "id_alimento": "AL0258",
+   "nombre_alimento": "Miel",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 1,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 65,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 115,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 3,
+   "id_alimento": "AL0302",
+   "nombre_alimento": "Mozzarella light",
+   "gramos": 45,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 4,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 5,
+   "id_alimento": "AL0308",
+   "nombre_alimento": "Salsa barbacoa 0 %",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE194",
+   "nombre_receta": "Pizza BBQ fit",
+   "orden": 6,
+   "id_alimento": "AL0210",
+   "nombre_alimento": "Verduras congeladas para saltear",
+   "gramos": 100,
+   "nota": "verduras variadas"
+  },
+  {
+   "id_receta": "RE195",
+   "nombre_receta": "Cheesecake en vaso",
+   "orden": 1,
+   "id_alimento": "AL0186",
+   "nombre_alimento": "Queso fresco batido 0 %",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE195",
+   "nombre_receta": "Cheesecake en vaso",
+   "orden": 2,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 18,
+   "nota": null
+  },
+  {
+   "id_receta": "RE195",
+   "nombre_receta": "Cheesecake en vaso",
+   "orden": 3,
+   "id_alimento": "AL0106",
+   "nombre_alimento": "Fresas",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE195",
+   "nombre_receta": "Cheesecake en vaso",
+   "orden": 4,
+   "id_alimento": "AL0280",
+   "nombre_alimento": "Galletas María",
+   "gramos": 18,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 1,
+   "id_alimento": "AL0299",
+   "nombre_alimento": "Pan de hamburguesa",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 2,
+   "id_alimento": "AL0006",
+   "nombre_alimento": "Carne picada de ternera (90 % magra)",
+   "gramos": 130,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 3,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 4,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 5,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 6,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 7,
+   "id_alimento": "AL0177",
+   "nombre_alimento": "Kétchup",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE196",
+   "nombre_receta": "Hamburguesa con patatas fit",
+   "orden": 8,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE197",
+   "nombre_receta": "Yogur griego con fruta y almendras",
+   "orden": 1,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE197",
+   "nombre_receta": "Yogur griego con fruta y almendras",
+   "orden": 2,
+   "id_alimento": "AL0106",
+   "nombre_alimento": "Fresas",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE197",
+   "nombre_receta": "Yogur griego con fruta y almendras",
+   "orden": 3,
+   "id_alimento": "AL0159",
+   "nombre_alimento": "Almendras crudas",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE197",
+   "nombre_receta": "Yogur griego con fruta y almendras",
+   "orden": 4,
+   "id_alimento": "AL0202",
+   "nombre_alimento": "Canela molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_receta": "Porridge proteico de chocolate",
+   "orden": 1,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_receta": "Porridge proteico de chocolate",
+   "orden": 2,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 25,
+   "nota": null
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_receta": "Porridge proteico de chocolate",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_receta": "Porridge proteico de chocolate",
+   "orden": 4,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE198",
+   "nombre_receta": "Porridge proteico de chocolate",
+   "orden": 5,
+   "id_alimento": "AL0046",
+   "nombre_alimento": "Leche desnatada",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE199",
+   "nombre_receta": "Batido de frutos rojos y queso cottage",
+   "orden": 1,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE199",
+   "nombre_receta": "Batido de frutos rojos y queso cottage",
+   "orden": 2,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE199",
+   "nombre_receta": "Batido de frutos rojos y queso cottage",
+   "orden": 3,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE199",
+   "nombre_receta": "Batido de frutos rojos y queso cottage",
+   "orden": 4,
+   "id_alimento": "AL0046",
+   "nombre_alimento": "Leche desnatada",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_receta": "Wrap de pollo con aguacate",
+   "orden": 1,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_receta": "Wrap de pollo con aguacate",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_receta": "Wrap de pollo con aguacate",
+   "orden": 3,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_receta": "Wrap de pollo con aguacate",
+   "orden": 4,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE200",
+   "nombre_receta": "Wrap de pollo con aguacate",
+   "orden": 5,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE201",
+   "nombre_receta": "Tostadas integrales con huevo, aguacate y pavo",
+   "orden": 1,
+   "id_alimento": "AL0080",
+   "nombre_alimento": "Pan integral (molde)",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE201",
+   "nombre_receta": "Tostadas integrales con huevo, aguacate y pavo",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE201",
+   "nombre_receta": "Tostadas integrales con huevo, aguacate y pavo",
+   "orden": 3,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE201",
+   "nombre_receta": "Tostadas integrales con huevo, aguacate y pavo",
+   "orden": 4,
+   "id_alimento": "AL0020",
+   "nombre_alimento": "Pechuga de pavo en lonchas (fiambre)",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_receta": "Pasta integral con atún y salsa de tomate",
+   "orden": 1,
+   "id_alimento": "AL0069",
+   "nombre_alimento": "Pasta integral seca",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_receta": "Pasta integral con atún y salsa de tomate",
+   "orden": 2,
+   "id_alimento": "AL0034",
+   "nombre_alimento": "Atún claro en lata al natural, escurrido",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_receta": "Pasta integral con atún y salsa de tomate",
+   "orden": 3,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_receta": "Pasta integral con atún y salsa de tomate",
+   "orden": 4,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE202",
+   "nombre_receta": "Pasta integral con atún y salsa de tomate",
+   "orden": 5,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE203",
+   "nombre_receta": "Manzana con mantequilla de cacahuete",
+   "orden": 1,
+   "id_alimento": "AL0101",
+   "nombre_alimento": "Manzana",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE203",
+   "nombre_receta": "Manzana con mantequilla de cacahuete",
+   "orden": 2,
+   "id_alimento": "AL0166",
+   "nombre_alimento": "Crema de cacahuete",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_receta": "Merluza con patata y verduras",
+   "orden": 1,
+   "id_alimento": "AL0192",
+   "nombre_alimento": "Merluza",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_receta": "Merluza con patata y verduras",
+   "orden": 2,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_receta": "Merluza con patata y verduras",
+   "orden": 3,
+   "id_alimento": "AL0131",
+   "nombre_alimento": "Calabacín",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_receta": "Merluza con patata y verduras",
+   "orden": 4,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE204",
+   "nombre_receta": "Merluza con patata y verduras",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE205",
+   "nombre_receta": "Yogur griego bowl con granola y plátano",
+   "orden": 1,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE205",
+   "nombre_receta": "Yogur griego bowl con granola y plátano",
+   "orden": 2,
+   "id_alimento": "AL0298",
+   "nombre_alimento": "Granola",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE205",
+   "nombre_receta": "Yogur griego bowl con granola y plátano",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE205",
+   "nombre_receta": "Yogur griego bowl con granola y plátano",
+   "orden": 4,
+   "id_alimento": "AL0171",
+   "nombre_alimento": "Semillas de chía",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE206",
+   "nombre_receta": "Hamburguesa de pollo con patatas al horno",
+   "orden": 1,
+   "id_alimento": "AL0005",
+   "nombre_alimento": "Carne picada de pollo",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE206",
+   "nombre_receta": "Hamburguesa de pollo con patatas al horno",
+   "orden": 2,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE206",
+   "nombre_receta": "Hamburguesa de pollo con patatas al horno",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 100,
+   "nota": "ensalada variada"
+  },
+  {
+   "id_receta": "RE206",
+   "nombre_receta": "Hamburguesa de pollo con patatas al horno",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE207",
+   "nombre_receta": "Batido de chocolate y avena",
+   "orden": 1,
+   "id_alimento": "AL0046",
+   "nombre_alimento": "Leche desnatada",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE207",
+   "nombre_receta": "Batido de chocolate y avena",
+   "orden": 2,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE207",
+   "nombre_receta": "Batido de chocolate y avena",
+   "orden": 3,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE207",
+   "nombre_receta": "Batido de chocolate y avena",
+   "orden": 4,
+   "id_alimento": "AL0195",
+   "nombre_alimento": "Cacao puro desgrasado en polvo",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE208",
+   "nombre_receta": "Pan pita con queso cottage y frutos rojos",
+   "orden": 1,
+   "id_alimento": "AL0224",
+   "nombre_alimento": "Pan de pita",
+   "gramos": 60,
+   "nota": "integral"
+  },
+  {
+   "id_receta": "RE208",
+   "nombre_receta": "Pan pita con queso cottage y frutos rojos",
+   "orden": 2,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE208",
+   "nombre_receta": "Pan pita con queso cottage y frutos rojos",
+   "orden": 3,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE208",
+   "nombre_receta": "Pan pita con queso cottage y frutos rojos",
+   "orden": 4,
+   "id_alimento": "AL0258",
+   "nombre_alimento": "Miel",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_receta": "Pollo al curry con arroz integral",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_receta": "Pollo al curry con arroz integral",
+   "orden": 2,
+   "id_alimento": "AL0066",
+   "nombre_alimento": "Arroz integral",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_receta": "Pollo al curry con arroz integral",
+   "orden": 3,
+   "id_alimento": "AL0218",
+   "nombre_alimento": "Leche de coco light",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_receta": "Pollo al curry con arroz integral",
+   "orden": 4,
+   "id_alimento": "AL0210",
+   "nombre_alimento": "Verduras congeladas para saltear",
+   "gramos": 200,
+   "nota": "verduras variadas"
+  },
+  {
+   "id_receta": "RE209",
+   "nombre_receta": "Pollo al curry con arroz integral",
+   "orden": 5,
+   "id_alimento": "AL0219",
+   "nombre_alimento": "Curry en polvo",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE210",
+   "nombre_receta": "Tortitas de arroz con crema de cacahuete y plátano",
+   "orden": 1,
+   "id_alimento": "AL0067",
+   "nombre_alimento": "Tortitas / arroz inflado",
+   "gramos": 40,
+   "nota": "tortitas de arroz"
+  },
+  {
+   "id_receta": "RE210",
+   "nombre_receta": "Tortitas de arroz con crema de cacahuete y plátano",
+   "orden": 2,
+   "id_alimento": "AL0166",
+   "nombre_alimento": "Crema de cacahuete",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE210",
+   "nombre_receta": "Tortitas de arroz con crema de cacahuete y plátano",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_receta": "Tortilla de atún con ensalada",
+   "orden": 1,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_receta": "Tortilla de atún con ensalada",
+   "orden": 2,
+   "id_alimento": "AL0034",
+   "nombre_alimento": "Atún claro en lata al natural, escurrido",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_receta": "Tortilla de atún con ensalada",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 150,
+   "nota": "ensalada variada"
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_receta": "Tortilla de atún con ensalada",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE211",
+   "nombre_receta": "Tortilla de atún con ensalada",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE212",
+   "nombre_receta": "Smoothie bowl de mango",
+   "orden": 1,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE212",
+   "nombre_receta": "Smoothie bowl de mango",
+   "orden": 2,
+   "id_alimento": "AL0117",
+   "nombre_alimento": "Mango",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE212",
+   "nombre_receta": "Smoothie bowl de mango",
+   "orden": 3,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE212",
+   "nombre_receta": "Smoothie bowl de mango",
+   "orden": 4,
+   "id_alimento": "AL0298",
+   "nombre_alimento": "Granola",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_receta": "Salmón con cous cous y verduras",
+   "orden": 1,
+   "id_alimento": "AL0035",
+   "nombre_alimento": "Salmón de piscifactoría",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_receta": "Salmón con cous cous y verduras",
+   "orden": 2,
+   "id_alimento": "AL0213",
+   "nombre_alimento": "Cuscús (seco)",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_receta": "Salmón con cous cous y verduras",
+   "orden": 3,
+   "id_alimento": "AL0131",
+   "nombre_alimento": "Calabacín",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_receta": "Salmón con cous cous y verduras",
+   "orden": 4,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE213",
+   "nombre_receta": "Salmón con cous cous y verduras",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_receta": "Fajitas de ternera con verduras",
+   "orden": 1,
+   "id_alimento": "AL0006",
+   "nombre_alimento": "Carne picada de ternera (90 % magra)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_receta": "Fajitas de ternera con verduras",
+   "orden": 2,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_receta": "Fajitas de ternera con verduras",
+   "orden": 3,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_receta": "Fajitas de ternera con verduras",
+   "orden": 4,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE214",
+   "nombre_receta": "Fajitas de ternera con verduras",
+   "orden": 5,
+   "id_alimento": "AL0306",
+   "nombre_alimento": "Guacamole",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE215",
+   "nombre_receta": "Tortitas de avena y proteína",
+   "orden": 1,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE215",
+   "nombre_receta": "Tortitas de avena y proteína",
+   "orden": 2,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 25,
+   "nota": null
+  },
+  {
+   "id_receta": "RE215",
+   "nombre_receta": "Tortitas de avena y proteína",
+   "orden": 3,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE215",
+   "nombre_receta": "Tortitas de avena y proteína",
+   "orden": 4,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE216",
+   "nombre_receta": "Lomo de cerdo con patata y ensalada",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE216",
+   "nombre_receta": "Lomo de cerdo con patata y ensalada",
+   "orden": 2,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE216",
+   "nombre_receta": "Lomo de cerdo con patata y ensalada",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 100,
+   "nota": "ensalada variada"
+  },
+  {
+   "id_receta": "RE216",
+   "nombre_receta": "Lomo de cerdo con patata y ensalada",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE217",
+   "nombre_receta": "Queso cottage con piña y canela",
+   "orden": 1,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE217",
+   "nombre_receta": "Queso cottage con piña y canela",
+   "orden": 2,
+   "id_alimento": "AL0116",
+   "nombre_alimento": "Piña",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE217",
+   "nombre_receta": "Queso cottage con piña y canela",
+   "orden": 3,
+   "id_alimento": "AL0202",
+   "nombre_alimento": "Canela molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE218",
+   "nombre_receta": "Pizza saludable de pollo",
+   "orden": 1,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE218",
+   "nombre_receta": "Pizza saludable de pollo",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE218",
+   "nombre_receta": "Pizza saludable de pollo",
+   "orden": 3,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE218",
+   "nombre_receta": "Pizza saludable de pollo",
+   "orden": 4,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_receta": "Porridge de avena con plátano y frutos rojos",
+   "orden": 1,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_receta": "Porridge de avena con plátano y frutos rojos",
+   "orden": 2,
+   "id_alimento": "AL0046",
+   "nombre_alimento": "Leche desnatada",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_receta": "Porridge de avena con plátano y frutos rojos",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_receta": "Porridge de avena con plátano y frutos rojos",
+   "orden": 4,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE219",
+   "nombre_receta": "Porridge de avena con plátano y frutos rojos",
+   "orden": 5,
+   "id_alimento": "AL0166",
+   "nombre_alimento": "Crema de cacahuete",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE220",
+   "nombre_receta": "Yogur griego con kiwi, granola y almendras",
+   "orden": 1,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE220",
+   "nombre_receta": "Yogur griego con kiwi, granola y almendras",
+   "orden": 2,
+   "id_alimento": "AL0110",
+   "nombre_alimento": "Kiwi",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE220",
+   "nombre_receta": "Yogur griego con kiwi, granola y almendras",
+   "orden": 3,
+   "id_alimento": "AL0298",
+   "nombre_alimento": "Granola",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE220",
+   "nombre_receta": "Yogur griego con kiwi, granola y almendras",
+   "orden": 4,
+   "id_alimento": "AL0159",
+   "nombre_alimento": "Almendras crudas",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_receta": "Bowl de pollo con quinoa y aguacate",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_receta": "Bowl de pollo con quinoa y aguacate",
+   "orden": 2,
+   "id_alimento": "AL0222",
+   "nombre_alimento": "Quinoa (en grano, seca)",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_receta": "Bowl de pollo con quinoa y aguacate",
+   "orden": 3,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_receta": "Bowl de pollo con quinoa y aguacate",
+   "orden": 4,
+   "id_alimento": "AL0210",
+   "nombre_alimento": "Verduras congeladas para saltear",
+   "gramos": 150,
+   "nota": "verduras variadas"
+  },
+  {
+   "id_receta": "RE221",
+   "nombre_receta": "Bowl de pollo con quinoa y aguacate",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE222",
+   "nombre_receta": "Requesón con frutos rojos y nueces",
+   "orden": 1,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE222",
+   "nombre_receta": "Requesón con frutos rojos y nueces",
+   "orden": 2,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE222",
+   "nombre_receta": "Requesón con frutos rojos y nueces",
+   "orden": 3,
+   "id_alimento": "AL0160",
+   "nombre_alimento": "Nueces",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE223",
+   "nombre_receta": "Salmón al horno con verduras y ensalada",
+   "orden": 1,
+   "id_alimento": "AL0035",
+   "nombre_alimento": "Salmón de piscifactoría",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE223",
+   "nombre_receta": "Salmón al horno con verduras y ensalada",
+   "orden": 2,
+   "id_alimento": "AL0210",
+   "nombre_alimento": "Verduras congeladas para saltear",
+   "gramos": 200,
+   "nota": "asadas"
+  },
+  {
+   "id_receta": "RE223",
+   "nombre_receta": "Salmón al horno con verduras y ensalada",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 50,
+   "nota": "ensalada variada"
+  },
+  {
+   "id_receta": "RE223",
+   "nombre_receta": "Salmón al horno con verduras y ensalada",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE224",
+   "nombre_receta": "Tostada de aguacate con huevos revueltos",
+   "orden": 1,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE224",
+   "nombre_receta": "Tostada de aguacate con huevos revueltos",
+   "orden": 2,
+   "id_alimento": "AL0080",
+   "nombre_alimento": "Pan integral (molde)",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE224",
+   "nombre_receta": "Tostada de aguacate con huevos revueltos",
+   "orden": 3,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE224",
+   "nombre_receta": "Tostada de aguacate con huevos revueltos",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 50,
+   "nota": "cherry"
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_receta": "Batido de proteína con plátano y avena",
+   "orden": 1,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_receta": "Batido de proteína con plátano y avena",
+   "orden": 2,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_receta": "Batido de proteína con plátano y avena",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_receta": "Batido de proteína con plátano y avena",
+   "orden": 4,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE225",
+   "nombre_receta": "Batido de proteína con plátano y avena",
+   "orden": 5,
+   "id_alimento": "AL0166",
+   "nombre_alimento": "Crema de cacahuete",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_receta": "Pasta integral con atún, tomate y aceitunas",
+   "orden": 1,
+   "id_alimento": "AL0069",
+   "nombre_alimento": "Pasta integral seca",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_receta": "Pasta integral con atún, tomate y aceitunas",
+   "orden": 2,
+   "id_alimento": "AL0034",
+   "nombre_alimento": "Atún claro en lata al natural, escurrido",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_receta": "Pasta integral con atún, tomate y aceitunas",
+   "orden": 3,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_receta": "Pasta integral con atún, tomate y aceitunas",
+   "orden": 4,
+   "id_alimento": "AL0297",
+   "nombre_alimento": "Aceitunas negras",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE226",
+   "nombre_receta": "Pasta integral con atún, tomate y aceitunas",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_receta": "Pollo salteado con arroz integral y verduras",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_receta": "Pollo salteado con arroz integral y verduras",
+   "orden": 2,
+   "id_alimento": "AL0066",
+   "nombre_alimento": "Arroz integral",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_receta": "Pollo salteado con arroz integral y verduras",
+   "orden": 3,
+   "id_alimento": "AL0210",
+   "nombre_alimento": "Verduras congeladas para saltear",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_receta": "Pollo salteado con arroz integral y verduras",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE227",
+   "nombre_receta": "Pollo salteado con arroz integral y verduras",
+   "orden": 5,
+   "id_alimento": "AL0217",
+   "nombre_alimento": "Salsa de soja",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_receta": "Pasta con pollo y pesto",
+   "orden": 1,
+   "id_alimento": "AL0069",
+   "nombre_alimento": "Pasta integral seca",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_receta": "Pasta con pollo y pesto",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_receta": "Pasta con pollo y pesto",
+   "orden": 3,
+   "id_alimento": "AL0307",
+   "nombre_alimento": "Salsa pesto",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_receta": "Pasta con pollo y pesto",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": "cherry"
+  },
+  {
+   "id_receta": "RE228",
+   "nombre_receta": "Pasta con pollo y pesto",
+   "orden": 5,
+   "id_alimento": "AL0058",
+   "nombre_alimento": "Queso parmesano rallado",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_receta": "Tortilla de claras con espinacas",
+   "orden": 1,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_receta": "Tortilla de claras con espinacas",
+   "orden": 2,
+   "id_alimento": "AL0144",
+   "nombre_alimento": "Espinacas",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_receta": "Tortilla de claras con espinacas",
+   "orden": 3,
+   "id_alimento": "AL0149",
+   "nombre_alimento": "Champiñones",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_receta": "Tortilla de claras con espinacas",
+   "orden": 4,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE229",
+   "nombre_receta": "Tortilla de claras con espinacas",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_receta": "Salmón con quinoa y verduras",
+   "orden": 1,
+   "id_alimento": "AL0035",
+   "nombre_alimento": "Salmón de piscifactoría",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_receta": "Salmón con quinoa y verduras",
+   "orden": 2,
+   "id_alimento": "AL0222",
+   "nombre_alimento": "Quinoa (en grano, seca)",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_receta": "Salmón con quinoa y verduras",
+   "orden": 3,
+   "id_alimento": "AL0125",
+   "nombre_alimento": "Brócoli",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_receta": "Salmón con quinoa y verduras",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": "cherry"
+  },
+  {
+   "id_receta": "RE230",
+   "nombre_receta": "Salmón con quinoa y verduras",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_receta": "Fajitas de pollo",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_receta": "Fajitas de pollo",
+   "orden": 2,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_receta": "Fajitas de pollo",
+   "orden": 3,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_receta": "Fajitas de pollo",
+   "orden": 4,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE231",
+   "nombre_receta": "Fajitas de pollo",
+   "orden": 5,
+   "id_alimento": "AL0306",
+   "nombre_alimento": "Guacamole",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE232",
+   "nombre_receta": "Yogur skyr con granola",
+   "orden": 1,
+   "id_alimento": "AL0185",
+   "nombre_alimento": "Skyr natural",
+   "gramos": 170,
+   "nota": null
+  },
+  {
+   "id_receta": "RE232",
+   "nombre_receta": "Yogur skyr con granola",
+   "orden": 2,
+   "id_alimento": "AL0298",
+   "nombre_alimento": "Granola",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE232",
+   "nombre_receta": "Yogur skyr con granola",
+   "orden": 3,
+   "id_alimento": "AL0103",
+   "nombre_alimento": "Plátano",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE232",
+   "nombre_receta": "Yogur skyr con granola",
+   "orden": 4,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE233",
+   "nombre_receta": "Hamburguesa de pavo con boniato",
+   "orden": 1,
+   "id_alimento": "AL0004",
+   "nombre_alimento": "Carne picada de pavo (93 % magra)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE233",
+   "nombre_receta": "Hamburguesa de pavo con boniato",
+   "orden": 2,
+   "id_alimento": "AL0085",
+   "nombre_alimento": "Boniato",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE233",
+   "nombre_receta": "Hamburguesa de pavo con boniato",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 100,
+   "nota": "ensalada variada"
+  },
+  {
+   "id_receta": "RE233",
+   "nombre_receta": "Hamburguesa de pavo con boniato",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE234",
+   "nombre_receta": "Huevos revueltos con pavo y tomate",
+   "orden": 1,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE234",
+   "nombre_receta": "Huevos revueltos con pavo y tomate",
+   "orden": 2,
+   "id_alimento": "AL0020",
+   "nombre_alimento": "Pechuga de pavo en lonchas (fiambre)",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE234",
+   "nombre_receta": "Huevos revueltos con pavo y tomate",
+   "orden": 3,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE234",
+   "nombre_receta": "Huevos revueltos con pavo y tomate",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_receta": "Tacos de pollo saludables",
+   "orden": 1,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_receta": "Tacos de pollo saludables",
+   "orden": 2,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_receta": "Tacos de pollo saludables",
+   "orden": 3,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_receta": "Tacos de pollo saludables",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE235",
+   "nombre_receta": "Tacos de pollo saludables",
+   "orden": 5,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE236",
+   "nombre_receta": "Pizza en pan pita de pollo",
+   "orden": 1,
+   "id_alimento": "AL0224",
+   "nombre_alimento": "Pan de pita",
+   "gramos": 60,
+   "nota": "integral"
+  },
+  {
+   "id_receta": "RE236",
+   "nombre_receta": "Pizza en pan pita de pollo",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE236",
+   "nombre_receta": "Pizza en pan pita de pollo",
+   "orden": 3,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE236",
+   "nombre_receta": "Pizza en pan pita de pollo",
+   "orden": 4,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_receta": "Ternera salteada con arroz y verduras",
+   "orden": 1,
+   "id_alimento": "AL0006",
+   "nombre_alimento": "Carne picada de ternera (90 % magra)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_receta": "Ternera salteada con arroz y verduras",
+   "orden": 2,
+   "id_alimento": "AL0066",
+   "nombre_alimento": "Arroz integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_receta": "Ternera salteada con arroz y verduras",
+   "orden": 3,
+   "id_alimento": "AL0125",
+   "nombre_alimento": "Brócoli",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_receta": "Ternera salteada con arroz y verduras",
+   "orden": 4,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE237",
+   "nombre_receta": "Ternera salteada con arroz y verduras",
+   "orden": 5,
+   "id_alimento": "AL0217",
+   "nombre_alimento": "Salsa de soja",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE238",
+   "nombre_receta": "Tostada de ricotta y frutos rojos",
+   "orden": 1,
+   "id_alimento": "AL0080",
+   "nombre_alimento": "Pan integral (molde)",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE238",
+   "nombre_receta": "Tostada de ricotta y frutos rojos",
+   "orden": 2,
+   "id_alimento": "AL0304",
+   "nombre_alimento": "Ricotta light",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE238",
+   "nombre_receta": "Tostada de ricotta y frutos rojos",
+   "orden": 3,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE238",
+   "nombre_receta": "Tostada de ricotta y frutos rojos",
+   "orden": 4,
+   "id_alimento": "AL0258",
+   "nombre_alimento": "Miel",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_receta": "Tostada fit de jamón y queso",
+   "orden": 1,
+   "id_alimento": "AL0080",
+   "nombre_alimento": "Pan integral (molde)",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_receta": "Tostada fit de jamón y queso",
+   "orden": 2,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_receta": "Tostada fit de jamón y queso",
+   "orden": 3,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_receta": "Tostada fit de jamón y queso",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE239",
+   "nombre_receta": "Tostada fit de jamón y queso",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_receta": "Pasta boloñesa de pavo",
+   "orden": 1,
+   "id_alimento": "AL0069",
+   "nombre_alimento": "Pasta integral seca",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_receta": "Pasta boloñesa de pavo",
+   "orden": 2,
+   "id_alimento": "AL0004",
+   "nombre_alimento": "Carne picada de pavo (93 % magra)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_receta": "Pasta boloñesa de pavo",
+   "orden": 3,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_receta": "Pasta boloñesa de pavo",
+   "orden": 4,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE240",
+   "nombre_receta": "Pasta boloñesa de pavo",
+   "orden": 5,
+   "id_alimento": "AL0058",
+   "nombre_alimento": "Queso parmesano rallado",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_receta": "Wrap de salmón y aguacate",
+   "orden": 1,
+   "id_alimento": "AL0300",
+   "nombre_alimento": "Tortilla de trigo integral",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_receta": "Wrap de salmón y aguacate",
+   "orden": 2,
+   "id_alimento": "AL0267",
+   "nombre_alimento": "Salmón ahumado",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_receta": "Wrap de salmón y aguacate",
+   "orden": 3,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_receta": "Wrap de salmón y aguacate",
+   "orden": 4,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE241",
+   "nombre_receta": "Wrap de salmón y aguacate",
+   "orden": 5,
+   "id_alimento": "AL0303",
+   "nombre_alimento": "Queso crema light",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 1,
+   "id_alimento": "AL0006",
+   "nombre_alimento": "Carne picada de ternera (90 % magra)",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 2,
+   "id_alimento": "AL0301",
+   "nombre_alimento": "Queso light",
+   "gramos": 30,
+   "nota": "rallado"
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 3,
+   "id_alimento": "AL0305",
+   "nombre_alimento": "Mayonesa light",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 4,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 5,
+   "id_alimento": "AL0082",
+   "nombre_alimento": "Tortilla de trigo",
+   "gramos": 36,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 6,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 7,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE242",
+   "nombre_receta": "Burritos de ternera",
+   "orden": 8,
+   "id_alimento": "AL0145",
+   "nombre_alimento": "Lechuga romana",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE243",
+   "nombre_receta": "Tortilla de claras con avena y frutos rojos",
+   "orden": 1,
+   "id_alimento": "AL0044",
+   "nombre_alimento": "Claras de huevo pasteurizadas (brick)",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE243",
+   "nombre_receta": "Tortilla de claras con avena y frutos rojos",
+   "orden": 2,
+   "id_alimento": "AL0063",
+   "nombre_alimento": "Copos de avena",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE243",
+   "nombre_receta": "Tortilla de claras con avena y frutos rojos",
+   "orden": 3,
+   "id_alimento": "AL0296",
+   "nombre_alimento": "Frutos rojos",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE243",
+   "nombre_receta": "Tortilla de claras con avena y frutos rojos",
+   "orden": 4,
+   "id_alimento": "AL0202",
+   "nombre_alimento": "Canela molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE244",
+   "nombre_receta": "Salmón al horno con boniato y espárragos",
+   "orden": 1,
+   "id_alimento": "AL0035",
+   "nombre_alimento": "Salmón de piscifactoría",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE244",
+   "nombre_receta": "Salmón al horno con boniato y espárragos",
+   "orden": 2,
+   "id_alimento": "AL0085",
+   "nombre_alimento": "Boniato",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE244",
+   "nombre_receta": "Salmón al horno con boniato y espárragos",
+   "orden": 3,
+   "id_alimento": "AL0143",
+   "nombre_alimento": "Espárragos verdes",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE244",
+   "nombre_receta": "Salmón al horno con boniato y espárragos",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_receta": "Ternera salteada con verduras y quinoa",
+   "orden": 1,
+   "id_alimento": "AL0006",
+   "nombre_alimento": "Carne picada de ternera (90 % magra)",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_receta": "Ternera salteada con verduras y quinoa",
+   "orden": 2,
+   "id_alimento": "AL0222",
+   "nombre_alimento": "Quinoa (en grano, seca)",
+   "gramos": 70,
+   "nota": null
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_receta": "Ternera salteada con verduras y quinoa",
+   "orden": 3,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_receta": "Ternera salteada con verduras y quinoa",
+   "orden": 4,
+   "id_alimento": "AL0131",
+   "nombre_alimento": "Calabacín",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE245",
+   "nombre_receta": "Ternera salteada con verduras y quinoa",
+   "orden": 5,
+   "id_alimento": "AL0217",
+   "nombre_alimento": "Salsa de soja",
+   "gramos": 10,
+   "nota": null
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_receta": "Ensalada de garbanzos con atún",
+   "orden": 1,
+   "id_alimento": "AL0091",
+   "nombre_alimento": "Garbanzos cocidos (bote), escurridos",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_receta": "Ensalada de garbanzos con atún",
+   "orden": 2,
+   "id_alimento": "AL0034",
+   "nombre_alimento": "Atún claro en lata al natural, escurrido",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_receta": "Ensalada de garbanzos con atún",
+   "orden": 3,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_receta": "Ensalada de garbanzos con atún",
+   "orden": 4,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE246",
+   "nombre_receta": "Ensalada de garbanzos con atún",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_receta": "Gambas al ajillo con noodles de calabacín",
+   "orden": 1,
+   "id_alimento": "AL0038",
+   "nombre_alimento": "Gambas / langostinos",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_receta": "Gambas al ajillo con noodles de calabacín",
+   "orden": 2,
+   "id_alimento": "AL0131",
+   "nombre_alimento": "Calabacín",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_receta": "Gambas al ajillo con noodles de calabacín",
+   "orden": 3,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_receta": "Gambas al ajillo con noodles de calabacín",
+   "orden": 4,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": "cherry"
+  },
+  {
+   "id_receta": "RE247",
+   "nombre_receta": "Gambas al ajillo con noodles de calabacín",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
    "nota": null
   }
  ]
