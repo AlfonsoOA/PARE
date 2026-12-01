@@ -119,9 +119,12 @@
     <p class="sec peq">{fmtNum(total.kcal)} kcal · {fmtNum(total.p)} g proteína · {fmtNum(total.hc)} g hidratos · {fmtNum(total.g)} g grasa{r.tipo === 'lote' ? ' por porción' : ''}</p>
     {#if c100}<p class="sec peq">Por 100 g {c100.cocinado ? 'de lo cocinado' : 'de la mezcla en crudo'}: {fmtNum(c100.kcal)} kcal · {fmtNum(c100.p, 1)} g proteína · {fmtNum(c100.hc, 1)} g hidratos · {fmtNum(c100.g, 1)} g grasa{c100.cocinado ? ` (pesa ${fmtNum(c100.total)} g hecho)` : ''}</p>{/if}
     {#if r.tipo === 'plato' && objetivo}
-      <p class="sec peq">Ajustada a tu {c.nombre.toLowerCase()}: {['P', 'HC', 'G'].filter((g) => objetivo[g] > 0).map((g) => `${fmtNum(objetivo[g], 1)} ${NOMBRE_RACION[g].toLowerCase()}`).join(' · ')}. Verdura, especias, rebozado y aceite de freír, igual; el resto se mueve sin desfigurar el plato. Se cuentan todos los macros de cada ingrediente.</p>
+      <p class="sec peq">Ajustada a tu {c.nombre.toLowerCase()} ({['P', 'HC', 'G'].filter((g) => objetivo[g] > 0).map((g) => `${fmtNum(objetivo[g], 1)} ${NOMBRE_RACION[g].toLowerCase()}`).join(' · ')}): {aj.factor === 1 ? 'una ración de la receta' : `${fmtNum(aj.factor, 2)} veces la receta`}. Las proporciones son las de la receta; cambia solo cuánto plato te sirves.</p>
       {#each Object.entries(aj.faltan) as [g, n]}
-        <p class="peq aviso-t">Tu {c.nombre.toLowerCase()} lleva además {fmtNum(n, 1)} {n === 1 ? 'ración' : 'raciones'} de {NOMBRE_RACION[g].toLowerCase()} que no caben en este plato sin desfigurarlo: {g === 'HC' ? 'pan, arroz, patata o fruta' : (r.etq || []).includes('vegano') ? 'tofu, soja texturizada o un yogur de soja' : 'huevo, atún, pollo o un lácteo proteico'} aparte.</p>
+        <p class="peq aviso-t">Para completar tu {c.nombre.toLowerCase()}: {fmtNum(n, 1)} {n === 1 ? 'ración' : 'raciones'} de {NOMBRE_RACION[g].toLowerCase()} aparte ({g === 'HC' ? 'pan, arroz, patata o fruta' : (r.etq || []).includes('vegano') ? 'tofu, soja texturizada o un yogur de soja' : 'huevo, atún, pollo o un lácteo proteico'}).</p>
+      {/each}
+      {#each Object.entries(aj.sobran || {}) as [g, n]}
+        <p class="peq sec">Este plato trae unas {fmtNum(n, 1)} {n === 1 ? 'ración' : 'raciones'} de {NOMBRE_RACION[g].toLowerCase()} más de lo que te toca en esta comida: compénsalo en otra del día (menos aceite, una fruta en lugar de un lácteo…) o sírvete algo menos.</p>
       {/each}
     {:else if r.tipo === 'lote'}
       <p class="sec peq">{r.cuenta}</p>

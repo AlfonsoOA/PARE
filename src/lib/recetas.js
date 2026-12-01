@@ -40,46 +40,39 @@ const ingredientesBase = (r) => r.ingredientes.map((i) => ({ aid: i.id, g: i.g, 
  * cuadren; verdura, fruta y condimentos se quedan igual. Si el plato no tiene hidratos (o proteína…) y la
  * comida sí los pide, lo devuelve en `faltan` para completarlo aparte.
  */
-// Lo que no depende del tamaño de la ración: el rebozado, el aceite que absorbe la fritura… (por la nota del ingrediente)
-export const esFijo = (it) => /reboz|empan|fritura|para fre[ií]r|absorbid/i.test(it.nota || '');
-// Cuánto puede crecer o encoger cada grupo de ingredientes para no desfigurar el plato (un flamenquín sin tocino
-// o con medio kilo de pan rallado ya no es un flamenquín): lo que no cabe se completa aparte.
-const F_MIN = 0.5, F_MAX = 1.6;
+/**
+ * Ajusta un plato a una comida SIN cambiar sus proporciones: la receta es la de verdad (un flamenquín lleva
+ * su tocino y su rebozado) y lo que cambia es cuánto plato te sirves. El tamaño se fija con la proteína de la
+ * comida (o, si el plato apenas tiene, con los hidratos, o con las kcal), entre media ración y ración doble.
+ * Lo que la comida pide y el plato no trae va en `faltan` (pan, patata… aparte); lo que trae de más, en `sobran`.
+ */
+const F_MIN = 0.5, F_MAX = 2;
 export function ajustarReceta(r, objetivo = null) {
   const base = ingredientesBase(r);
-  if (!objetivo || r.tipo !== 'plato') return { items: base, faltan: {}, factores: { P: 1, HC: 1, G: 1 } };
-  const fijos = racionesDe(base.filter(esFijo));
-  const c = racionesDe(base.filter((it) => !esFijo(it)));
-  const factores = {}, resto = {};
-  for (const g of ['P', 'HC', 'G']) {
-    const obj = Math.max(0, (+objetivo[g] || 0) - fijos[g]);
-    const f = c[g] > 0.05 ? obj / c[g] : 1;
-    factores[g] = c[g] > 0.05 ? Math.min(F_MAX, Math.max(F_MIN, f)) : 1;
-    if (c[g] > 0.05 && f > F_MAX) resto[g] = obj - c[g] * F_MAX;
-  }
+  if (!objetivo || r.tipo !== 'plato') return { items: base, faltan: {}, sobran: {}, factor: 1 };
+  const c = racionesDe(base);
+  const obj = (g) => +objetivo[g] || 0;
+  const ancla = ['P', 'HC', 'G'].find((g) => c[g] >= 0.5 && obj(g) > 0);
+  let f = ancla ? obj(ancla) / c[ancla] : 1;
+  // ni medio kilo de boniato: ningún ingrediente pasa de lo razonable para una comida (si la receta ya lo pasaba, se respeta)
+  for (const it of base) { const t = topeGramos(alimento(it.aid)); if (f > 1 && it.g * f > t && t >= it.g) f = t / it.g; }
+  f = Math.min(F_MAX, Math.max(F_MIN, f));
   const items = [];
-  const sobra = { ...resto };
   for (const it of base) {
     const a = alimento(it.aid);
-    if (esFijo(it)) { items.push({ ...it, g0: it.g, fijo: true }); continue; }
-    const f = a && BASE[a.cc] ? factores[a.cc] : 1;
-    if (f === 1) { items.push({ ...it, g0: it.g }); continue; }
     let g = it.g * f;
-    // si escalar deja una cantidad desproporcionada, se queda en el tope y lo que falta va aparte
-    if (a && BASE[a.cc] && g > topeGramos(a)) {
-      const [k, b] = BASE[a.cc];
-      sobra[a.cc] = (sobra[a.cc] || 0) + (((g - topeGramos(a)) * (a[k] || 0)) / 100 / b);
-      g = topeGramos(a);
-    }
-    // huevos enteros: unidades completas
-    if (/^1 huevo/.test(a?.medida || '') && a.gm) g = Math.round(g / a.gm) * a.gm;
-    g = g > 0 ? redondearG(g) : 0;
-    if (g > 0) items.push({ ...it, g, g0: g, nota: /\d/.test(it.nota || '') ? null : it.nota });
+    if (/^1 huevo/.test(a?.medida || '') && a.gm) g = Math.max(a.gm, Math.round(g / a.gm) * a.gm); // huevos enteros
+    g = redondearG(g);
+    // todo el plato va fijo: al cuadrar la comida solo se mueven los alimentos sueltos, no las proporciones del plato
+    if (g > 0) items.push({ ...it, g, fijo: true, nota: f !== 1 && /\d/.test(it.nota || '') ? null : it.nota });
   }
-  const faltan = {};
-  for (const g of ['P', 'HC']) { const o = Math.max(0, (+objetivo[g] || 0) - fijos[g]); if (o >= 0.5 && c[g] <= 0.05) faltan[g] = Math.round(o * 2) / 2; }
-  for (const [g, n] of Object.entries(sobra)) if (n >= 0.25) faltan[g] = Math.round(((faltan[g] || 0) + n) * 2) / 2 || 0.5;
-  return { items, faltan, factores };
+  const faltan = {}, sobran = {};
+  for (const g of ['P', 'HC', 'G']) {
+    const d = obj(g) - c[g] * f;
+    if (d >= 0.5 && g !== 'G') faltan[g] = Math.round(d * 2) / 2;
+    if (d <= -0.75) sobran[g] = Math.round(-d * 2) / 2;
+  }
+  return { items, faltan, sobran, factor: f };
 }
 
 /** Unidades caseras para orientar: «≈ 2 huevos», «≈ 1 lata pequeña». */
@@ -128,7 +121,7 @@ export function calcularReceta(r) {
   const n = r.tipo === 'lote' ? Math.max(1, +r.porciones || 1) : 1;
   Object.assign(r, { kcal: Math.round(t.kcal / n), p: +(t.p / n).toFixed(1), hc: +(t.hc / n).toFixed(1), g: +(t.g / n).toFixed(1), alerg: [...alerg].sort() });
   if (r.tipo === 'lote') r.cuenta = `${r.porciones} porciones; cada una: ${Math.round(r.p / 25 * 10) / 10} P · ${Math.round(r.hc / 40 * 10) / 10} HC · ${Math.round(r.g / 10 * 10) / 10} G`;
-  else r.cuenta = 'Plato completo: se ajusta a las raciones de tu comida';
+  else r.cuenta = 'Plato completo: con sus proporciones, en la cantidad que te toca';
   metricas.delete(r.id);
   return r;
 }
