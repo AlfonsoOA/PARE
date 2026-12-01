@@ -48,6 +48,23 @@ export function borrarSesion(id) {
   const ultimaDeRutina = !ss.some((y) => y.sesionId && (y.inicio ?? y.fecha) > (x.inicio ?? x.fecha));
   if (x.secuenciaAntes && x.sesionId && ultimaDeRutina) app.datos.secuencia = x.secuenciaAntes;
 }
+/**
+ * Corrige el ejercicio de una sesión ya hecha (p. ej., hiciste dominadas normales y estaba apuntado «lastradas»):
+ * esas series pasan al historial del ejercicio correcto. Si era la última vez que se hizo ese día, el ejercicio
+ * de la rutina recupera los pesos de la vez anterior (los de hoy eran de otro ejercicio).
+ */
+export function corregirEjercicioSesion(sesion, x, nuevoId) {
+  const viejo = x.ej;
+  if (!nuevoId || nuevoId === viejo) return;
+  x.ej = nuevoId;
+  const it = app.datos.rutina?.sesiones.find((s) => s.id === sesion.sesionId)?.items.find((y) => y.uid === x.uid && y.ej === viejo);
+  if (!it) return;
+  const posteriores = app.datos.sesiones.some((s) => s !== sesion && s.sesionId === sesion.sesionId && (s.inicio ?? s.fecha) > (sesion.inicio ?? sesion.fecha));
+  if (posteriores) return;
+  const previa = ultimaVez(viejo, app.datos, sesion.sesionId);
+  const hechas = previa?.series.filter((z) => z.carga != null) ?? [];
+  if (hechas.length) { it.cargas = hechas.map((z) => z.carga); it.carga = Math.max(...it.cargas); }
+}
 export function retomarDesdeElPrincipio() {
   app.datos.secuencia = { siguiente: 0, pendientes: [], saltos: {} };
 }

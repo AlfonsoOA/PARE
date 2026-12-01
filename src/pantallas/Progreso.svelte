@@ -1,8 +1,11 @@
 <script>
-  import { borrarSesion } from '../lib/sesiones.js';
+  import { borrarSesion, corregirEjercicioSesion } from '../lib/sesiones.js';
+  import Buscador from '../componentes/Buscador.svelte';
+  import { alternativasDe } from '../lib/entreno.js';
+  let corregir = $state(null);
   import PorQue from '../componentes/PorQue.svelte';
   import { wodsHechos, mejoresWod, resumenWod, textoResultado, ESCALAS } from '../lib/wods.js';
-  import { app, hoyISO } from '../lib/estado.svelte.js';
+  import { app, hoyISO, aviso } from '../lib/estado.svelte.js';
   import { ej, GRUPOS, NOMBRE_GRUPO } from '../lib/catalogo.js';
   import { volumenSemana, volumenPlanificado, lunes, BANDA, banda, mejorSerie, usaPesoCorporal, deltoidesSemana, MIN_CABEZA } from '../lib/entreno.js';
   import { estadosEjercicios } from '../lib/avisos.js';
@@ -214,7 +217,7 @@
   <Hoja titulo="{detalle.nombre} · {fmtFecha(detalle.fecha)}" cerrar={() => (detalle = null)}>
     {#each detalle.ejercicios as x}
       <div class="col" style="gap:6px">
-        <b>{ej(x.ej)?.n}</b>
+        <div class="fila entre" style="gap:8px"><b>{ej(x.ej)?.n}</b>{#if !lectura}<button class="chip" onclick={() => (corregir = x)}>No fue este</button>{/if}</div>
         {#each x.series as z, k}
           <div class="fila">
             <span class="sec" style="width:18px">{k + 1}</span>
@@ -235,6 +238,7 @@
     {/if}
   </Hoja>
 {/if}
+{#if corregir}<Buscador titulo="¿Qué hiciste en lugar de {ej(corregir.ej)?.n ?? ''}?" ids={alternativasDe(corregir.ej, d.perfil.molestias)} cerrar={() => (corregir = null)} elegir={(id) => { corregirEjercicioSesion(detalle, corregir, id); aviso('Corregido: esas series pasan a ' + (ej(id)?.n ?? id)); corregir = null; }} />{/if}
 {#if medir}<AnotarMedida cerrar={() => (medir = false)} />{/if}
 {#if comoMedir}<Hoja titulo="Cómo y dónde medir" cerrar={() => (comoMedir = false)}><GuiaMedidas /></Hoja>{/if}
 
