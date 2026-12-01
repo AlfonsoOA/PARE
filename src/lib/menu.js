@@ -125,7 +125,10 @@ export function cuadrarComida(items, obj) {
     else if (e.tipo === 'plato') piezas.push(...e.items);
   }
   const macro = (k, lista = piezas) => lista.reduce((s, x) => s + ((alimento(x.aid)?.[k] || 0) * x.g) / 100, 0);
-  const grupo = (cc) => piezas.filter((x) => alimento(x.aid)?.cc === cc);
+  // ingredientes de un plato: los fijos (rebozado, aceite de freír) no se tocan y el resto se mueve poco
+  // respecto a la receta ya ajustada (g0), para que el plato siga siendo el mismo
+  const grupo = (cc) => piezas.filter((x) => !x.fijo && alimento(x.aid)?.cc === cc);
+  const acotar = (x, g) => (x.g0 ? Math.min(x.g0 * 1.3, Math.max(x.g0 * 0.75, g)) : g);
   const K = { P: 'p', G: 'g', HC: 'hc' };
   for (let vuelta = 0; vuelta < 6; vuelta++) {
     for (const cc of ['P', 'G', 'HC']) {
@@ -134,13 +137,13 @@ export function cuadrarComida(items, obj) {
       if (propio <= 0.5) continue;
       const falta = obj[k] - macro(k);
       const f = Math.min(1.6, Math.max(cc === 'G' ? 0.3 : 0.4, (propio + falta) / propio));
-      for (const x of ps) x.g = Math.min(topeGramos(alimento(x.aid)), x.g * f);
+      for (const x of ps) x.g = acotar(x, Math.min(topeGramos(alimento(x.aid)), x.g * f));
     }
     // al final, las kcal: lo que falte o sobre lo absorben los hidratos (sin tocar la proteína)
     const hcs = grupo('HC'), kHC = macro('kcal', hcs);
     if (kHC > 20) {
       const f = Math.min(1.3, Math.max(0.6, (kHC + obj.kcal - macro('kcal')) / kHC));
-      for (const x of hcs) x.g = Math.min(topeGramos(alimento(x.aid)), x.g * f);
+      for (const x of hcs) x.g = acotar(x, Math.min(topeGramos(alimento(x.aid)), x.g * f));
     }
   }
   for (const x of piezas) {

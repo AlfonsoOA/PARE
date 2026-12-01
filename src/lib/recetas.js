@@ -40,22 +40,30 @@ const ingredientesBase = (r) => r.ingredientes.map((i) => ({ aid: i.id, g: i.g, 
  * cuadren; verdura, fruta y condimentos se quedan igual. Si el plato no tiene hidratos (o proteína…) y la
  * comida sí los pide, lo devuelve en `faltan` para completarlo aparte.
  */
+// Lo que no depende del tamaño de la ración: el rebozado, el aceite que absorbe la fritura… (por la nota del ingrediente)
+export const esFijo = (it) => /reboz|empan|fritura|para fre[ií]r|absorbid/i.test(it.nota || '');
+// Cuánto puede crecer o encoger cada grupo de ingredientes para no desfigurar el plato (un flamenquín sin tocino
+// o con medio kilo de pan rallado ya no es un flamenquín): lo que no cabe se completa aparte.
+const F_MIN = 0.5, F_MAX = 1.6;
 export function ajustarReceta(r, objetivo = null) {
   const base = ingredientesBase(r);
   if (!objetivo || r.tipo !== 'plato') return { items: base, faltan: {}, factores: { P: 1, HC: 1, G: 1 } };
-  const c = racionesDe(base);
-  const factores = {};
+  const fijos = racionesDe(base.filter(esFijo));
+  const c = racionesDe(base.filter((it) => !esFijo(it)));
+  const factores = {}, resto = {};
   for (const g of ['P', 'HC', 'G']) {
-    const obj = +objetivo[g] || 0;
-    factores[g] = c[g] > 0.05 ? obj / c[g] : 1;
-    if (g === 'G') factores[g] = Math.max(0.3, factores[g]); // algo de aceite para cocinar siempre
+    const obj = Math.max(0, (+objetivo[g] || 0) - fijos[g]);
+    const f = c[g] > 0.05 ? obj / c[g] : 1;
+    factores[g] = c[g] > 0.05 ? Math.min(F_MAX, Math.max(F_MIN, f)) : 1;
+    if (c[g] > 0.05 && f > F_MAX) resto[g] = obj - c[g] * F_MAX;
   }
   const items = [];
-  const sobra = {};
+  const sobra = { ...resto };
   for (const it of base) {
     const a = alimento(it.aid);
+    if (esFijo(it)) { items.push({ ...it, g0: it.g, fijo: true }); continue; }
     const f = a && BASE[a.cc] ? factores[a.cc] : 1;
-    if (f === 1) { items.push(it); continue; }
+    if (f === 1) { items.push({ ...it, g0: it.g }); continue; }
     let g = it.g * f;
     // si escalar deja una cantidad desproporcionada, se queda en el tope y lo que falta va aparte
     if (a && BASE[a.cc] && g > topeGramos(a)) {
@@ -66,10 +74,10 @@ export function ajustarReceta(r, objetivo = null) {
     // huevos enteros: unidades completas
     if (/^1 huevo/.test(a?.medida || '') && a.gm) g = Math.round(g / a.gm) * a.gm;
     g = g > 0 ? redondearG(g) : 0;
-    if (g > 0) items.push({ ...it, g, nota: /\d/.test(it.nota || '') ? null : it.nota });
+    if (g > 0) items.push({ ...it, g, g0: g, nota: /\d/.test(it.nota || '') ? null : it.nota });
   }
   const faltan = {};
-  for (const g of ['P', 'HC']) if ((+objetivo[g] || 0) >= 0.5 && c[g] <= 0.05) faltan[g] = +objetivo[g];
+  for (const g of ['P', 'HC']) { const o = Math.max(0, (+objetivo[g] || 0) - fijos[g]); if (o >= 0.5 && c[g] <= 0.05) faltan[g] = Math.round(o * 2) / 2; }
   for (const [g, n] of Object.entries(sobra)) if (n >= 0.25) faltan[g] = Math.round(((faltan[g] || 0) + n) * 2) / 2 || 0.5;
   return { items, faltan, factores };
 }
