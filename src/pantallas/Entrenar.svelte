@@ -3,7 +3,7 @@
   import { app } from '../lib/estado.svelte.js';
   import { ej } from '../lib/catalogo.js';
   import { duracionSesion, etiquetasBloque, restriccion, bloques } from '../lib/entreno.js';
-  import { sesionPropuesta, iniciarSesion } from '../lib/sesiones.js';
+  import { sesionPropuesta, iniciarSesion, hacerQueToque } from '../lib/sesiones.js';
   import { fmt, fmtMin, fmtReloj } from '../lib/unidades.js';
   import { archivoRutina, compartir } from '../lib/archivo.js';
   import { aviso } from '../lib/estado.svelte.js';
@@ -64,6 +64,7 @@
               <span class="col" style="gap:1px;min-width:0;align-items:flex-start">
                 <span class="nom">{e?.n ?? it.ej}</span>
                 <span class="sec peq">{it.series} × {it.repMin === it.repMax ? it.repMin : `${it.repMin}-${it.repMax}`}{e?.ud === 'tiempo' ? ' s' : ''} · {e?.carga === 'sin_carga' ? (e.tipo === 'estiramiento' || e.tipo === 'automasaje' ? 'estiramiento' : 'sin carga') : it.carga != null ? fmt(it.carga) : 'carga el primer día'} · descanso {fmtReloj(it.descanso)}</span>
+                {#if it.alt}<span class="peq" style="color:var(--entrenar)">⇄ Alterna con {ej(it.alt.ej)?.n ?? it.alt.ej}{it.rotarAhora ? ' (la próxima vez toca esa)' : ''}</span>{/if}
                 {#if it.nota}<span class="sec peq nota">{it.nota}</span>{/if}
               </span>
               {#if r?.nivel === 'precaucion'}<span class="insignia aviso">!</span>{/if}
@@ -72,6 +73,9 @@
           </div>
           {/each}
           <button class="boton ancho" onclick={() => iniciarSesion(i)}>Empezar {s.nombre}</button>
+        {/if}
+        {#if abierta === i && prop?.idx !== i}
+          <button class="enlace peq" onclick={() => { hacerQueToque(i); aviso(`Ahora toca ${s.nombre}`); }}>No me toca la que marca PARE: que toque esta</button>
         {/if}
       </div>
     {/each}

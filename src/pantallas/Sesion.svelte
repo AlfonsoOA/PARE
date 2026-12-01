@@ -129,7 +129,7 @@
   function quitar(i) { sa.ejercicios.splice(i, 1); abierto = Math.min(abierto, sa.ejercicios.length - 1); hoja = null; }
   function anadir(id) {
     const it = { uid: uuid(), ej: id, series: 3, repMin: 8, repMax: 12, carga: null, descanso: descansoPorDefecto(id, objetivo) };
-    const previa = ultimaVez(id);
+    const previa = ultimaVez(id, app.datos, sa.sesionId);
     sa.ejercicios.push({ uid: it.uid, ej: id, unir: false, descanso: it.descanso, objetivo: { series: 3, repMin: 8, repMax: 12, carga: null }, series: Array.from({ length: 3 }, (_, k) => nuevaSerie(it, previa, k)) });
     abierto = sa.ejercicios.length - 1; hoja = null;
   }
@@ -172,7 +172,8 @@
       {@const e = ej(x.ej)}
       {@const r = restriccion(x.ej, app.datos.perfil.molestias)}
       {@const hechasX = x.series.filter((z) => z.hecha).length}
-      {@const prev = ultimaVez(x.ej)}
+      {@const prev = ultimaVez(x.ej, app.datos, sa.sesionId)}
+      {@const rot = app.datos.rutina?.sesiones.find((z) => z.id === sa.sesionId)?.items.find((z) => z.uid === x.uid && z.ej === x.ej)?.alt}
       {@const ss = avisosSS.find((a) => a.i === i)}
       {#if ss}
         <div class="ss-aviso" class:etq={ss.nivel === 'etiqueta'}>{#if ss.nivel === 'aviso'}<Icono n="aviso" tam={16} />{/if}{ss.texto}</div>
@@ -183,6 +184,7 @@
             {#if et[i]}<span class="ssl">{et[i]}</span>{/if}
             <span class="col" style="gap:0;min-width:0;align-items:flex-start">
               <b>{e?.n ?? x.ej}</b>
+              {#if rot}<span class="peq rot">⇄ Rotación: la próxima vez, {ej(rot.ej)?.n ?? rot.ej}</span>{/if}
               <span class="sec peq">{hechasX}/{x.series.length} series · {x.objetivo.repMin === x.objetivo.repMax ? x.objetivo.repMin : `${x.objetivo.repMin}-${x.objetivo.repMax}`}{e?.ud === 'tiempo' ? ' s' : ' reps'} · descanso {fmtReloj(x.descanso)}</span>
             </span>
             {#if hechasX === x.series.length}<span class="ok"><Icono n="check" tam={20} /></span>{/if}
@@ -383,4 +385,5 @@
   .grande { width: 60px; height: 60px; }
   details summary { cursor: pointer; min-height: 32px; }
   .bloque-ss .ssl { color: var(--ss); }
+  .rot { color: var(--entrenar); }
 </style>

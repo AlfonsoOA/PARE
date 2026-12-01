@@ -34,6 +34,20 @@ export function marcarHecha(j) {
   }
   sec.saltos[r.sesiones[j].id] = 0;
 }
+/** «Que toque esta»: la sesión i pasa a ser la siguiente y se olvidan las pendientes. */
+export function hacerQueToque(i) {
+  const sec = app.datos.secuencia;
+  app.datos.secuencia = { siguiente: i, pendientes: [], saltos: sec?.saltos || {} };
+}
+/** Borra una sesión hecha; si era la última de la rutina, «lo que toca» vuelve a como estaba antes de hacerla. */
+export function borrarSesion(id) {
+  const ss = app.datos.sesiones;
+  const i = ss.findIndex((y) => y.id === id);
+  if (i < 0) return;
+  const [x] = ss.splice(i, 1);
+  const ultimaDeRutina = !ss.some((y) => y.sesionId && (y.inicio ?? y.fecha) > (x.inicio ?? x.fecha));
+  if (x.secuenciaAntes && x.sesionId && ultimaDeRutina) app.datos.secuencia = x.secuenciaAntes;
+}
 export function retomarDesdeElPrincipio() {
   app.datos.secuencia = { siguiente: 0, pendientes: [], saltos: {} };
 }
@@ -65,12 +79,29 @@ export function pesoEnFecha(fecha, d = app.datos) {
   const ms = d.medidas.filter((m) => m.peso && m.fecha <= fecha);
   return (ms.at(-1) ?? d.medidas.find((m) => m.peso))?.peso ?? null;
 }
-export function ultimaVez(idEj, d = app.datos) {
-  for (let i = d.sesiones.length - 1; i >= 0; i--) {
-    const x = d.sesiones[i].ejercicios.find((e) => e.ej === idEj && e.series.some((z) => z.hecha));
-    if (x) return { fecha: d.sesiones[i].fecha, series: x.series.filter((z) => z.hecha) };
-  }
-  return null;
+/** Última vez que se hizo el ejercicio. Con `sesionId`, primero la última vez en ese mismo día de la rutina
+ *  (mismo orden, mismo cansancio previo); si nunca se hizo ese día, la última vez en cualquier día. */
+export function ultimaVez(idEj, d = app.datos, sesionId = null) {
+  const buscar = (mismoDia) => {
+    for (let i = d.sesiones.length - 1; i >= 0; i--) {
+      if (mismoDia && d.sesiones[i].sesionId !== sesionId) continue;
+      const x = d.sesiones[i].ejercicios.find((e) => e.ej === idEj && e.series.some((z) => z.hecha));
+      if (x) return { fecha: d.sesiones[i].fecha, series: x.series.filter((z) => z.hecha), mismoDia: !!mismoDia };
+    }
+    return null;
+  };
+  return (sesionId && buscar(true)) || buscar(false);
+}
+// ---------- Rotación A/B de accesorios ----------
+// Un ejercicio con `alt` alterna con él cada vez que toca ese día; cada versión guarda su propio peso.
+// Tras hacer una versión se marca `rotarAhora` y el cambio se aplica al empezar la siguiente sesión de ese día
+// (así la propuesta «para la próxima» de hoy se guarda en la versión que se ha hecho).
+export function intercambiarRotacion(it) {
+  if (!it?.alt) return;
+  const { ej: e, carga, cargas } = it.alt;
+  it.alt = { ej: it.ej, carga: it.carga ?? null, cargas: it.cargas };
+  it.ej = e; it.carga = carga ?? null; it.cargas = cargas;
+  it.rotarAhora = false;
 }
 /**
  * Peso con el que empieza la serie k: el de esa misma serie guardado en la rutina (pirámides incluidas);
@@ -95,13 +126,14 @@ export function iniciarSesion(idx, items = null, nombre = null) {
   const r = app.datos.rutina;
   const s = idx != null ? r.sesiones[idx] : null;
   if (s?.tipo === 'wod') { app.vista = { nombre: 'wod', sesionIdx: idx, acento: 'entrenar' }; return; }
+  if (!items && s) for (const it of s.items) if (it.alt && it.rotarAhora) intercambiarRotacion(it);
   const base = items ?? s?.items ?? [];
   app.sesionActiva = {
     id: uuid(), fecha: hoyISO(), inicio: Date.now(), sesionIdx: idx, sesionId: s?.id ?? null,
     nombre: nombre ?? s?.nombre ?? 'Sesión libre', rutinaVersion: r?.version ?? null,
     estimada: duracionSesion(base, app.datos.ajustes),
     ejercicios: base.map((it) => {
-      const previa = ultimaVez(it.ej);
+      const previa = ultimaVez(it.ej, app.datos, s?.id ?? null);
       return {
         uid: it.uid ?? uuid(), ej: it.ej, unir: !!it.unir, descanso: it.descanso, nota: it.nota ?? '',
         objetivo: { series: it.series, repMin: it.repMin, repMax: it.repMax, carga: it.carga, rpe: it.rpe ?? null, rir: it.rir ?? null, topSet: !!it.topSet },
@@ -120,6 +152,8 @@ export function terminarSesion() {
     estimada: sa.estimada, sesionId: sa.sesionId, nombre: sa.nombre, rutinaVersion: sa.rutinaVersion,
     ejercicios: sa.ejercicios.map((x) => ({ uid: x.uid, ej: x.ej, unir: x.unir, descanso: x.descanso, objetivo: x.objetivo, series: x.series.map((z) => ({ ...z })) })),
     nota: '', sensacion: null,
+    // para poder deshacer «lo que toca» si se borra esta sesión
+    secuenciaAntes: app.datos.secuencia ? JSON.parse(JSON.stringify(app.datos.secuencia)) : null,
   };
   app.datos.sesiones.push(hecha);
   app.datos.sesiones.sort((a, b) => a.fecha.localeCompare(b.fecha));
@@ -132,6 +166,7 @@ export function terminarSesion() {
     // Series añadidas o quitadas de la lista durante la sesión: cambio a propósito, se queda en la rutina (las que solo quedan sin marcar, no)
     if (it && x.series.length && x.objetivo?.series != null && x.series.length !== x.objetivo.series) it.series = x.series.length;
     const hechas = x.series.filter((z) => z.hecha && z.carga != null);
+    if (it && it.alt && it.ej === x.ej && x.series.some((z) => z.hecha)) it.rotarAhora = true;
     if (!it || !hechas.length) continue;
     it.cargas = hechas.map((z) => z.carga);
     it.carga = Math.max(...it.cargas);

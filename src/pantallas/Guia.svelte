@@ -40,6 +40,9 @@
     ['rutina', 'Cambiar tu rutina', [
       'Para un día: en la sesión, menú ··· del ejercicio → «Sustituir por otro». PARE te propone alternativas que respetan tus molestias.',
       'Para siempre: Entrenar → Editar rutina. Cambias ejercicios (con «Sustituir» se cambia uno por otro en su sitio, sin descolocar las superseries), series, repeticiones, pesos, descansos o el reparto entero. También puedes sustituirlo desde su ficha técnica, con «Sustituir en mi rutina». Nada se guarda hasta que pulsas Guardar.',
+      'Rotar accesorios: en Editar rutina, «⇄ Rotar accesorios cada semana» empareja cada accesorio con una variante (o elige tú la pareja con «⇄ Rotar» en cada ejercicio). Cada vez que toca ese día se alterna: semana A, semana B. Los básicos no rotan y cada versión guarda su propio peso.',
+      'El «antes» de cada serie y las repeticiones que te propone salen de la última vez que hiciste ese ejercicio en ese mismo día de la rutina (mismo orden, mismo cansancio); si nunca lo hiciste ese día, de la última vez en cualquier día.',
+      'Si PARE marca que toca un día que no es: en Entrenar, abre el que sí toca y pulsa «que toque esta». Si borras una sesión que acabas de hacer (Progreso → sesión → Borrar), lo que toca vuelve a como estaba.',
       'Si te molesta una articulación, apúntalo en Yo → Molestias: los ejercicios a evitar salen marcados.',
     ]],
     ['intensidad', 'RPE, RIR y top set', [

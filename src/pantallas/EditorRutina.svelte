@@ -1,7 +1,7 @@
 <script>
   import { app, uuid, aviso } from '../lib/estado.svelte.js';
   import { ej, GRUPOS, NOMBRE_GRUPO } from '../lib/catalogo.js';
-  import { duracionSesion, etiquetasBloque, bloques, avisosSuperseries, restriccion, volumenPlanificado, BANDA, banda, deltoidesPlanificado, MIN_CABEZA, alternativasDe } from '../lib/entreno.js';
+  import { duracionSesion, etiquetasBloque, bloques, avisosSuperseries, restriccion, volumenPlanificado, BANDA, banda, deltoidesPlanificado, MIN_CABEZA, alternativasDe, esBasico, esMovilidad } from '../lib/entreno.js';
   import { nuevoItem, generarRutina, repartosPara, REPARTO_POR_DEFECTO } from '../lib/plan.js';
   import Hoja from '../componentes/Hoja.svelte';
   import { fmtMin, fmtNum, mostrar, guardar, ud } from '../lib/unidades.js';
@@ -77,6 +77,27 @@
     const it = sustituirEn;
     it.ej = id; it.carga = null; it._carga = ''; delete it.cargas;
     sustituirEn = null;
+  }
+  // Rotación A/B: el ejercicio alterna con otro cada vez que toca ese día (los básicos no rotan)
+  let rotarEn = $state(null);
+  function ponerRotacion(id) { rotarEn.alt = { ej: id, carga: null }; rotarEn.rotarAhora = false; rotarEn = null; }
+  const rota = (e) => e && !esBasico(e) && !esMovilidad(e);
+  // Para cada accesorio sin rotación: la variante más parecida que no esté ya en la rutina
+  function proponerRotaciones() {
+    const usados = new Set(r.sesiones.flatMap((s) => s.items.flatMap((it) => [it.ej, it.alt?.ej]).filter(Boolean)));
+    let n = 0;
+    for (const s of r.sesiones) for (const it of s.items) {
+      if (it.alt || !rota(ej(it.ej))) continue;
+      const e0 = ej(it.ej);
+      // la más parecida: mismo material y mismo tipo de carga (un crunch en polea con otro con carga, no con uno a pelo)
+      const nota = (x) => (x.eq === e0.eq ? 2 : 0) + (x.carga === e0.carga ? 2 : 0) + (x.fam && x.fam === e0.fam ? 1 : 0) + (x.mec === e0.mec ? 1 : 0);
+      const alt = alternativasDe(it.ej, perfil.molestias).map(ej)
+        .filter((x) => x && !usados.has(x.id) && rota(x) && x.tipo === e0.tipo && (x.niv ?? 1) <= (e0.niv ?? 3))
+        .sort((x, y) => nota(y) - nota(x))[0]?.id;
+      if (!alt) continue;
+      it.alt = { ej: alt, carga: null }; it.rotarAhora = false; usados.add(alt); n++;
+    }
+    aviso(n ? `${n} accesorios rotarán cada semana. Revisa las parejas y cambia la que no te guste.` : 'No encuentro más parejas para rotar.');
   }
   function anadir(id) {
     const it = { ...nuevoItem(id, r.objetivo), _carga: '' };
@@ -180,12 +201,17 @@
               <label class="campo" style="flex:1">RIR<input type="text" inputmode="decimal" bind:value={it.rir} placeholder="p. ej. 1" /></label>
               <label class="fila" style="gap:6px;min-height:44px;flex:1"><input type="checkbox" bind:checked={it.topSet} style="width:22px;height:22px" /> <span class="peq">Top set</span></label>
             </div>
+            {#if it.alt}
+              <div class="fila entre peq rotacion"><span>⇄ Alterna cada semana con <b>{ej(it.alt.ej)?.n ?? it.alt.ej}</b>{it.rotarAhora ? ' · la próxima vez toca esa' : ''}</span>
+                <span class="fila" style="gap:6px"><button class="chip" onclick={() => (rotarEn = it)}>Cambiar</button><button class="chip" onclick={() => { delete it.alt; delete it.rotarAhora; }}>Quitar</button></span></div>
+            {/if}
             <input type="text" bind:value={it.nota} placeholder="Nota (técnica, banco…), opcional" aria-label="Nota del ejercicio" style="min-height:40px;font-size:14px" />
             <div class="fila acciones">
               <button class="icono-b" onclick={() => moverI(s, k, -1)} aria-label="Subir"><Icono n="arriba" /></button>
               <button class="icono-b" onclick={() => moverI(s, k, 1)} aria-label="Bajar"><Icono n="abajo" /></button>
               {#if k < s.items.length - 1}<button class="chip" class:on={it.unir} onclick={() => (it.unir = !it.unir)}>{it.unir ? 'Unido al siguiente' : 'Unir con el siguiente'}</button>{/if}
-              <button class="chip" style="margin-left:auto" onclick={() => (sustituirEn = it)}>Sustituir</button>
+              {#if !it.alt && rota(e)}<button class="chip" style="margin-left:auto" onclick={() => (rotarEn = it)}>⇄ Rotar</button>{/if}
+              <button class="chip" style:margin-left={!it.alt && rota(e) ? null : 'auto'} onclick={() => (sustituirEn = it)}>Sustituir</button>
               <button class="icono-b" onclick={() => s.items.splice(k, 1)} aria-label="Quitar ejercicio"><Icono n="papelera" /></button>
             </div>
           </div>
@@ -198,6 +224,8 @@
       {/if}
     </div>
   {/each}
+  <button class="boton sec2 ancho" onclick={proponerRotaciones}>⇄ Rotar accesorios cada semana</button>
+  <p class="sec peq">Los accesorios alternan con una variante cada vez que toca ese día (semana A, semana B); los básicos no se tocan. Cada versión guarda su propio peso, así que cada dos semanas repites la misma y ves si progresas.</p>
   <div class="fila" style="gap:8px">
     <button class="boton sec2" style="flex:1" onclick={nuevaSesion}><Icono n="mas" /> Añadir sesión</button>
     <button class="boton sec2" style="flex:1" onclick={() => { r.sesiones.push({ id: uuid(), nombre: 'WOD', tipo: 'wod', exigente: true, items: [], wod: null }); abierta = r.sesiones.length - 1; }}><Icono n="mas" /> Añadir día de WOD</button>
@@ -223,6 +251,7 @@
 </div>
 
 {#if buscar != null}<Buscador cerrar={() => (buscar = null)} elegir={anadir} />{/if}
+{#if rotarEn}<Buscador titulo="Alternar {ej(rotarEn.ej)?.n ?? ''} con…" ids={alternativasDe(rotarEn.ej, perfil.molestias).filter((x) => rota(ej(x)))} cerrar={() => (rotarEn = null)} elegir={ponerRotacion} />{/if}
 {#if sustituirEn}<Buscador titulo="Sustituir {ej(sustituirEn.ej)?.n ?? ''}" ids={alternativasDe(sustituirEn.ej, perfil.molestias)} cerrar={() => (sustituirEn = null)} elegir={sustituir} />{/if}
 {#if reparto}
   <Hoja titulo="Cambiar reparto" cerrar={() => (reparto = null)}>
@@ -259,4 +288,5 @@
   .avisos { border-color: #5a4316; }
   .opcion { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; min-height: 60px; cursor: pointer; }
   .bloque-ss .ssl { color: var(--ss); }
+  .rotacion { color: var(--entrenar); gap: 8px; flex-wrap: wrap; }
 </style>

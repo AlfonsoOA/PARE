@@ -18,7 +18,7 @@ export function archivoDeportista(incluye, autorizaCentro) {
 /** Una rutina para compartir (por ejemplo, con quien entrenas): sin cargas, cada uno pone las suyas. */
 export function archivoRutina(rutina, nota = '') {
   const limpia = JSON.parse(JSON.stringify(rutina));
-  for (const s of limpia.sesiones) for (const it of s.items) it.carga = null;
+  for (const s of limpia.sesiones) for (const it of s.items) { it.carga = null; delete it.cargas; if (it.alt) it.alt = { ej: it.alt.ej, carga: null }; }
   return cabecera('rutina', { datos: { rutina: limpia }, nota });
 }
 /** La dieta para compartir (con quien entrenas, tu pareja…): raciones por comida y menús. */

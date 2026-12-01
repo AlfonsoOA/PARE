@@ -1,4 +1,5 @@
 <script>
+  import { borrarSesion } from '../lib/sesiones.js';
   import PorQue from '../componentes/PorQue.svelte';
   import { wodsHechos, mejoresWod, resumenWod, textoResultado, ESCALAS } from '../lib/wods.js';
   import { app, hoyISO } from '../lib/estado.svelte.js';
@@ -230,7 +231,7 @@
     {/each}
     {#if detalle.nota}<p class="sec">{detalle.nota}</p>{/if}
     {#if !lectura}
-      <button class="boton peligro ancho" onclick={() => { const i = app.datos.sesiones.findIndex((y) => y.id === detalle.id); if (i >= 0) app.datos.sesiones.splice(i, 1); detalle = null; }}>Borrar esta sesión</button>
+      <button class="boton peligro ancho" onclick={() => { borrarSesion(detalle.id); detalle = null; }}>Borrar esta sesión</button>
     {/if}
   </Hoja>
 {/if}
