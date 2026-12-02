@@ -99191,6 +99191,37 @@
    "notas": null,
    "activo": "SI",
    "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0310",
+   "nombre_en": null,
+   "nombre_es": "Leche desnatada High Protein Milbona",
+   "tipo": "Productos proteicos",
+   "grupo": "producto_proteico",
+   "cuenta_como": "P",
+   "estado": "listo",
+   "kcal_100g": 44,
+   "proteina_100g": 6,
+   "hidratos_100g": 4.8,
+   "azucares_100g": 4.8,
+   "fibra_100g": 0,
+   "grasa_100g": 0.1,
+   "grasa_saturada_100g": 0.1,
+   "sal_100g": 0.13,
+   "racion_g": 250,
+   "medida_casera": "1 vaso",
+   "g_medida": 250,
+   "alergenos": [
+    "leche"
+   ],
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "fuente": "Etiqueta (Lidl, Milbona High Protein, por 100 ml)",
+   "notas": "Con vitamina D. Por 100 ml; 1 ml ≈ 1 g.",
+   "activo": "SI",
+   "id_fuente": null
   }
  ],
  "recetas": [

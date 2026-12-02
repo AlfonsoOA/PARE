@@ -7102,6 +7102,33 @@
     "crustaceos"
    ],
    "coste_porcion": 2.7
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_es": "Crema densa de vainilla y avena",
+   "tipo": "lote",
+   "porciones": 6,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 20,
+   "estilo": "fit",
+   "peso_final_g": 1090,
+   "notas": "Receta de Alfonso. Para que sepa a chocolate: 20 g de cacao puro desgrasado en la base de yogur (unas 12 kcal más por ración). Con gelatina vegetal (4-5 g de agar) sirve para vegetarianos. Etiquetas: proteica, saciante.",
+   "pasos": "Avena: cuece la harina de avena con unos 400 ml de la leche, removiendo, hasta que espese. Deja que temple por debajo de 50 °C (se puede tocar el cazo sin quemarse). | Base fría: mientras, saca el yogur de la nevera y mézclalo con la proteína, la vainilla y el edulcorante hasta que no queden grumos. | Gelatina: hidrata la gelatina en los 200 ml de leche restantes unos 5 minutos y caliéntala sin que hierva hasta disolverla. | Mezcla: une la avena templada con la base de yogur y, enseguida, la gelatina disuelta, removiendo bien. Si la mezcla estuviera fría, la gelatina cuajaría en hilos. | Frío: reparte en 6 recipientes y a la nevera al menos 3-4 horas.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "6 porciones; cada una: 1.3 P · 0.6 HC · 0.3 G",
+   "kcal_porcion": 262,
+   "proteina_porcion": 31.6,
+   "hidratos_porcion": 23.7,
+   "grasa_porcion": 3.2,
+   "fibra_porcion": 2.8,
+   "peso_total_g": 1153,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 1.17
   }
  ],
  "receta_ingredientes": [
@@ -21243,6 +21270,69 @@
    "nombre_alimento": "Aceite de oliva virgen extra",
    "gramos": 5,
    "nota": null
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 1,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 250,
+   "nota": "2 yogures"
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 2,
+   "id_alimento": "AL0064",
+   "nombre_alimento": "Harina de avena",
+   "gramos": 160,
+   "nota": null
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 3,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 120,
+   "nota": "de vainilla"
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 4,
+   "id_alimento": "AL0243",
+   "nombre_alimento": "Gelatina neutra en polvo",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 5,
+   "id_alimento": "AL0310",
+   "nombre_alimento": "Leche desnatada High Protein Milbona",
+   "gramos": 600,
+   "nota": null
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 6,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 2,
+   "nota": "extracto"
+  },
+  {
+   "id_receta": "RE248",
+   "nombre_receta": "Crema densa de vainilla y avena",
+   "orden": 7,
+   "id_alimento": "AL0198",
+   "nombre_alimento": "Sacarina líquida",
+   "gramos": 1,
+   "nota": "o el edulcorante líquido que uses"
   }
  ]
 }
