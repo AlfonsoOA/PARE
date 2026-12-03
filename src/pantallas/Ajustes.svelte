@@ -24,6 +24,8 @@
   <div class="tarjeta">
     <span class="etiqueta">Sesión</span>
     <label class="fila entre"><span>Segundos por serie (para estimar la duración)</span><input type="number" inputmode="numeric" bind:value={a.segPorSerie} style="max-width:90px;text-align:center" /></label>
+    <label class="fila entre"><span>Máximo de repeticiones que quieres hacer</span><input type="number" inputmode="numeric" placeholder="20" bind:value={a.repsMax} style="max-width:90px;text-align:center" /></label>
+    <p class="sec peq">Al tope de una máquina, PARE sube repeticiones en vez de peso; pasado este número te propone cambiar a un ejercicio más duro. Ningún rango de un ejercicio con peso te pedirá más. Vacío: 20 (15 en multiarticulares).</p>
     <label class="fila entre"><span>Mantener la pantalla encendida</span><input type="checkbox" bind:checked={a.pantallaEncendida} style="width:26px;height:26px" /></label>
     <p class="sec peq">El descanso se ve en pantalla: sin sonidos ni vibraciones.</p>
   </div>

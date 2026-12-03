@@ -1,7 +1,7 @@
 // Secuencia de sesiones, sesión en curso y cierre de sesión.
 import { app, uuid, hoyISO } from './estado.svelte.js';
 import { ej } from './catalogo.js';
-import { duracionSesion, proponerSiguiente, usaPesoCorporal, esMovilidad } from './entreno.js';
+import { duracionSesion, proponerSiguiente, usaPesoCorporal, esMovilidad, alternativasDe } from './entreno.js';
 
 // ---------- Secuencia: lo que toca ----------
 export function sesionPropuesta(d = app.datos) {
@@ -183,6 +183,9 @@ export function terminarSesion() {
     // Series añadidas o quitadas de la lista durante la sesión: cambio a propósito, se queda en la rutina (las que solo quedan sin marcar, no)
     if (it && x.series.length && x.objetivo?.series != null && x.series.length !== x.objetivo.series) it.series = x.series.length;
     const hechas = x.series.filter((z) => z.hecha && z.carga != null);
+    // ¿Has movido más que el «máximo de la máquina» (otra máquina, otra pila)? Entonces no era el máximo: se quita
+    const tp = app.datos.topes?.[x.ej];
+    if (tp != null && hechas.some((z) => z.carga > tp + 0.01)) delete app.datos.topes[x.ej];
     if (it && it.alt && it.ej === x.ej && x.series.some((z) => z.hecha)) it.rotarAhora = true;
     if (!it || !hechas.length) continue;
     it.cargas = hechas.map((z) => z.carga);
@@ -246,6 +249,21 @@ export function sospechaTope(it, hecho) {
   const datos = previas.map((s) => { const x = s.ejercicios.find((y) => y.ej === it.ej); const hs = x.series.filter((z) => z.hecha); return { max: Math.max(...hs.map((z) => z.carga ?? 0)), llega: hs.some((z) => (z.reps || 0) >= (x.objetivo?.repMax ?? it.repMax)) }; });
   return datos[0].max > 0 && datos.every((x) => Math.abs(x.max - datos[0].max) < 0.01) && datos.slice(0, -1).every((x) => x.llega);
 }
+/** Variantes más duras para un ejercicio que ya no puede progresar (al tope de la máquina): mismo patrón y
+ *  músculo, que no estén ya en la rutina; primero las de otro material (más peso disponible), a una mano o con peso libre. */
+export function masDuros(idEj, rutina = app.datos.rutina) {
+  const e0 = ej(idEj);
+  const usados = new Set(rutina?.sesiones.flatMap((s) => s.items.map((it) => it.ej)) ?? []);
+  const NIV = { principiante: 1, intermedio: 2, avanzado: 3 };
+  const niv = (x) => NIV[x.niv] ?? 1;
+  const uni = (x) => /una (mano|pierna)|unilateral|a un brazo|a una/i.test(x.n);
+  // más duro de verdad: de más nivel, o con carga en otra máquina/material (más peso disponible), o a una mano/pierna
+  const duro = (x) => niv(x) > niv(e0) || (x.carga === 'externa' && x.eq !== e0.eq) || (uni(x) && !uni(e0));
+  const nota = (x) => (niv(x) - niv(e0)) * 2 + (x.carga === 'externa' ? 2 : 0) + (uni(x) ? 1 : 0);
+  return alternativasDe(idEj, app.datos.perfil?.molestias ?? []).map(ej)
+    .filter((x) => x && !usados.has(x.id) && x.tipo === e0.tipo && !esMovilidad(x) && duro(x))
+    .sort((a, b) => nota(b) - nota(a)).slice(0, 3).map((x) => x.id);
+}
 /** Recalcula la propuesta de un ejercicio (p. ej., al marcar o quitar el tope de la máquina). */
 export function propuestaDe(sesionHecha, uid) { return propuestasPara(sesionHecha).find((p) => p.uid === uid); }
 export function propuestasPara(sesionHecha) {
@@ -254,8 +272,11 @@ export function propuestasPara(sesionHecha) {
   if (!ses) return [];
   return ses.items.filter((it) => !esMovilidad(ej(it.ej))).map((it) => {
     const hecho = sesionHecha.ejercicios.find((x) => x.uid === it.uid) ?? sesionHecha.ejercicios.find((x) => x.ej === it.ej);
-    const tope = app.datos.topes?.[it.ej] ?? null;
+    let tope = app.datos.topes?.[it.ej] ?? null;
+    // si hoy moviste más que ese «máximo» (otra máquina), no era el máximo
+    if (tope != null && hecho?.series.some((z) => z.hecha && (z.carga ?? 0) > tope + 0.01)) tope = null;
     const { prop, motivo, sube, cambiar } = proponerSiguiente(it, hecho, app.datos.ajustes, tope);
-    return { uid: it.uid, ej: it.ej, prop: { ...prop }, motivo, sube, cambiar, tope, sospechaTope: !tope && sospechaTope(it, hecho), bw: usaPesoCorporal(ej(it.ej)) };
+    return { uid: it.uid, ej: it.ej, prop: { ...prop }, motivo, sube, cambiar, tope, sospechaTope: !tope && sospechaTope(it, hecho), bw: usaPesoCorporal(ej(it.ej)),
+      masDuros: cambiar ? masDuros(it.ej, r) : [] };
   });
 }

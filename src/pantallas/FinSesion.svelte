@@ -46,6 +46,21 @@
     const n = propuestaDe(s, p.uid);
     if (n) Object.assign(p, n, { cargas: (n.prop.cargas?.length ? n.prop.cargas : [n.prop.carga]).map((c) => mostrar(c) ?? '') });
   }
+  // Al tope y sin más repeticiones que hacer: cambiar el ejercicio de la rutina por uno más duro (empieza sin peso)
+  function cambiarPor(p, id) {
+    const it = app.datos.rutina?.sesiones.find((y) => y.id === s.sesionId)?.items.find((y) => y.uid === p.uid);
+    if (!it) return;
+    p.antes = { ej: it.ej, carga: it.carga, cargas: it.cargas };
+    it.ej = id; it.carga = null; delete it.cargas;
+    p.prop.repMin = Math.min(+p.prop.repMin, 10); p.prop.repMax = Math.max(+p.prop.repMin, Math.min(+p.prop.repMax, 15));
+    p.cambiadoPor = id; p.cambiar = false;
+    aviso(`Cambiado por ${ej(id)?.n}`);
+  }
+  function deshacerCambio(p) {
+    const it = app.datos.rutina?.sesiones.find((y) => y.id === s.sesionId)?.items.find((y) => y.uid === p.uid);
+    if (it && p.antes) Object.assign(it, p.antes);
+    p.cambiadoPor = null; p.cambiar = true;
+  }
   let nota = $state(s?.nota ?? '');
   let sensacion = $state(s?.sensacion ?? null);
 
@@ -55,6 +70,7 @@
     if (ses) {
       for (const p of prox) {
         const it = ses.items.find((y) => y.uid === p.uid);
+        if (it && p.cambiadoPor && it.ej === p.cambiadoPor) { it.repMin = +p.prop.repMin; it.repMax = +p.prop.repMax; it.series = +p.prop.series; continue; }
         if (!it || it.ej !== p.ej) continue; // deshiciste el cambio de ejercicio: no se le aplica la propuesta
         it.series = +p.prop.series; it.repMin = +p.prop.repMin; it.repMax = +p.prop.repMax;
         it.descanso = +p.prop.descanso;
@@ -127,6 +143,10 @@
       <div class="tarjeta">
         <div class="fila entre"><b>{e?.n}</b>{#if p.cambiar}<span class="insignia aviso">Cámbialo</span>{:else if p.sube}<span class="insignia bien">Sube</span>{/if}</div>
         <p class="sec peq">{p.motivo}{#if p.tope != null} <PorQue id="tope" />{/if}</p>
+        {#if p.cambiar && p.masDuros?.length && !p.cambiadoPor}
+          <div class="fila" style="gap:6px;flex-wrap:wrap">{#each p.masDuros as id}<button class="chip" onclick={() => cambiarPor(p, id)}>Cambiar por {ej(id)?.n}</button>{/each}</div>
+        {/if}
+        {#if p.cambiadoPor}<p class="peq cambio">En tu rutina ya está {ej(p.cambiadoPor)?.n}: la primera vez, busca un peso con el que llegues a {p.prop.repMin}-{p.prop.repMax} repeticiones. <button class="enlace" onclick={() => deshacerCambio(p)}>Deshacer</button></p>{/if}
         {#if !p.bw}
           {#if p.sospechaTope}<p class="peq aviso">Llevas 3 sesiones con el mismo peso aunque te tocaba subir. ¿Es el máximo de la máquina?</p>{/if}
           <label class="fila tope"><input type="checkbox" checked={p.tope != null} onchange={(ev) => cambiarTope(p, ev.currentTarget.checked)} /> <span class="peq">Es el máximo de la máquina{p.tope != null ? ` (${fmt(p.tope)})` : ''}</span></label>

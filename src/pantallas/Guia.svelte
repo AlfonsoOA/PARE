@@ -43,6 +43,7 @@
       'Rotar accesorios: en Editar rutina, «⇄ Rotar accesorios cada semana» empareja cada accesorio con una variante (o elige tú la pareja con «⇄ Rotar» en cada ejercicio). Cada vez que toca ese día se alterna: semana A, semana B. Los básicos no rotan y cada versión guarda su propio peso.',
       'El «antes» de cada serie y las repeticiones que te propone salen de la última vez que hiciste ese ejercicio en ese mismo día de la rutina (mismo orden, mismo cansancio); si nunca lo hiciste ese día, de la última vez en cualquier día.',
       'Si PARE marca que toca un día que no es: en Entrenar, abre el que sí toca y pulsa «que toque esta». Si borras una sesión que acabas de hacer (Progreso → sesión → Borrar), lo que toca vuelve a como estaba.',
+      'Al tope de una máquina (marca «Es el máximo de la máquina» al terminar), PARE sube repeticiones en vez de peso hasta tu máximo (Yo → Ajustes → «Máximo de repeticiones que quieres hacer»); a partir de ahí te propone 2-3 ejercicios más duros y lo cambias con un toque. Si un día mueves más peso (otra máquina), el tope se quita solo.',
       '¿Apuntaste un ejercicio que no era (dominadas normales en lugar de lastradas, por ejemplo)? Progreso → la sesión → «No fue este» en ese ejercicio: las series pasan al historial del correcto y la rutina recupera los pesos de la vez anterior.',
       'Si te molesta una articulación, apúntalo en Yo → Molestias: los ejercicios a evitar salen marcados.',
     ]],

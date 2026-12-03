@@ -339,6 +339,10 @@ export function estadoEjercicio(hist, nivel, faseDieta, hoy, tope = null) {
 
 /** Doble progresión: propuesta para la próxima vez a partir de lo hecho hoy. */
 export function proponerSiguiente(item, hecho, ajustes, tope = null) {
+  // tu máximo de repeticiones (Ajustes): ningún rango pide más que eso
+  // (solo con peso: una plancha en segundos o un bicho muerto a 19 repeticiones de control no se tocan)
+  const rmax = +ajustes?.repsMax || 0;
+  if (rmax && item.repMax > rmax && ej(item.ej)?.carga === 'externa') item = { ...item, repMax: rmax, repMin: Math.min(item.repMin, rmax) };
   const e = ej(item.ej);
   if (esMovilidad(e)) return { prop: { ...item }, motivo: 'Estiramiento: se mantiene igual.' };
   const series = (hecho?.series || []).filter((z) => z.hecha);
@@ -373,12 +377,14 @@ export function proponerSiguiente(item, hecho, ajustes, tope = null) {
     if (topadas.length === suben.length) {
       if (!completas) return { prop, motivo: `Al tope de la máquina: mismo peso hasta que todas las series lleguen a ${item.repMax} repeticiones.` };
       // techo de repeticiones: 20 en aislamiento; 15 en multiarticulares (a 20, una hack o un remo pesado son más ahogo que músculo)
-      const techo = e?.mec === 'compuesto' ? 15 : 20;
+      // y nunca por encima del máximo que la persona quiere hacer (Ajustes): pasado ese punto se aburre y no las hace
+      const techo = Math.min(e?.mec === 'compuesto' ? 15 : 20, +ajustes?.repsMax || 99);
       if (item.repMax < techo) {
         prop.repMax = Math.min(techo, item.repMax + 2); prop.repMin = Math.min(item.repMin + 2, prop.repMax);
         return { prop, motivo: `Al tope de la máquina: en vez de peso, sube repeticiones (rango ${prop.repMin}-${prop.repMax}). Haz la bajada lenta, en 3 segundos.`, sube: true };
       }
-      return { prop, motivo: `Al tope de la máquina y ya llegas a ${techo} repeticiones: cámbialo por una variante más dura (a una mano o una pierna, con pausa de 2 s u otro ejercicio). En la sesión: ··· → Sustituir por otro.`, cambiar: true };
+      prop.repMax = Math.min(item.repMax, techo); prop.repMin = Math.min(item.repMin, prop.repMax);
+      return { prop, motivo: `Al tope de la máquina y ya llegas a ${techo} repeticiones: toca cambiarlo por un ejercicio más duro. Elige uno abajo o, en la sesión, ··· → Sustituir por otro.`, cambiar: true };
     }
     suben = suben.filter((k) => !topadas.includes(k)); // las que ya están al tope no suben
   }
