@@ -7129,6 +7129,95 @@
     "leche"
    ],
    "coste_porcion": 0.88
+  },
+  {
+   "id_receta": "RE249",
+   "nombre_es": "Cheesecake fit de chocolate y avellanas en airfryer",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 30,
+   "estilo": "fit",
+   "peso_final_g": 260,
+   "notas": "Es una tarta pequeña para una persona: una merienda completa más que un postre. Etiquetas: postre, chocolate, proteica, airfryer.",
+   "pasos": "Mezcla: bate el cottage, el huevo y la crema a velocidad media, sin airear demasiado. Si no quieres notar los grumos del cottage, tritúralo antes. | Molde: viértelo en un molde pequeño (10-12 cm) forrado con papel. | Airfryer: 175 °C, 20 minutos tapado con papel de aluminio perforado y 3 minutos más destapado. | Frío: deja enfriar, a la nevera al menos 2 horas (mejor de un día para otro) y sácalo 30 minutos antes de comerlo.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 411,
+   "proteina_porcion": 31.9,
+   "hidratos_porcion": 21.2,
+   "grasa_porcion": 21.1,
+   "fibra_porcion": 2.1,
+   "peso_total_g": 293,
+   "alergenos": [
+    "frutos_cascara",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 1.63
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_es": "Helado casero de cottage y chocolate 100 %",
+   "tipo": "lote",
+   "porciones": 3,
+   "momento": "merienda;postre",
+   "tiempo_min": 15,
+   "estilo": "fit",
+   "peso_final_g": 665,
+   "notas": "Más chocolate, más kcal: cada 10 g de chocolate 100 % son 60 kcal. Etiquetas: postre, helado, proteica.",
+   "pasos": "Crema: tritura el cottage con la proteína, el sirope y la vainilla hasta que quede muy fina. | Congelado: pásalo a un recipiente, añade el chocolate troceado y congela al menos 3 horas. Para que no salgan cristales, remueve con un tenedor cada 30-40 minutos la primera hora y media (o congela en 3 recipientes individuales). | Servicio: sácalo 20 minutos antes para poder hacer bolas.",
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "3 porciones; cada una: 1.2 P · 0.2 HC · 0.8 G",
+   "kcal_porcion": 237,
+   "proteina_porcion": 30.2,
+   "hidratos_porcion": 9.8,
+   "grasa_porcion": 7.8,
+   "fibra_porcion": 1.5,
+   "peso_total_g": 665,
+   "alergenos": [
+    "leche"
+   ],
+   "coste_porcion": 1.62
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_es": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "tipo": "lote",
+   "porciones": 3,
+   "momento": "comida;cena",
+   "tiempo_min": 40,
+   "estilo": "fit",
+   "peso_final_g": 1490,
+   "notas": "Sin sal añadida: la soja, el feta, las aceitunas y la mostaza ya salan bastante. Etiquetas: saciante, ensalada completa, para llevar.",
+   "pasos": "Pollo: cuécelo en agua con la salsa de soja y el ajo en polvo hasta que esté hecho; escúrrelo y córtalo en dados. | Garbanzos: escúrrelos bien, sécalos y tuéstalos 5 minutos en sartén muy caliente con el aceite y el pimentón, hasta que crujan. | Bol: corta el tomate, el pepino, el aguacate, la cebolla, las aceitunas y el feta, y mézclalo con el pollo y los garbanzos. | Salsa: tritura el yogur, la miel, la mostaza, el perejil, el limón, la cúrcuma y el orégano, y mézclala con todo. Para que los garbanzos sigan crujientes, guarda la salsa aparte hasta servir.",
+   "etiquetas": [],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "3 porciones; cada una: 1.7 P · 0.9 HC · 2 G",
+   "kcal_porcion": 531,
+   "proteina_porcion": 43.3,
+   "hidratos_porcion": 36.2,
+   "grasa_porcion": 20.3,
+   "fibra_porcion": 11.6,
+   "peso_total_g": 1561,
+   "alergenos": [
+    "gluten",
+    "leche",
+    "mostaza",
+    "soja"
+   ],
+   "coste_porcion": 2.34
   }
  ],
  "receta_ingredientes": [
@@ -21333,6 +21422,249 @@
    "nombre_alimento": "Sacarina líquida",
    "gramos": 1,
    "nota": "o el edulcorante líquido que uses"
+  },
+  {
+   "id_receta": "RE249",
+   "nombre_receta": "Cheesecake fit de chocolate y avellanas en airfryer",
+   "orden": 1,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 200,
+   "nota": "0 %"
+  },
+  {
+   "id_receta": "RE249",
+   "nombre_receta": "Cheesecake fit de chocolate y avellanas en airfryer",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 63,
+   "nota": "1 huevo L"
+  },
+  {
+   "id_receta": "RE249",
+   "nombre_receta": "Cheesecake fit de chocolate y avellanas en airfryer",
+   "orden": 3,
+   "id_alimento": "AL0311",
+   "nombre_alimento": "Crema de cacao y avellanas sin azúcar",
+   "gramos": 30,
+   "nota": "2 cucharadas"
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_receta": "Helado casero de cottage y chocolate 100 %",
+   "orden": 1,
+   "id_alimento": "AL0052",
+   "nombre_alimento": "Requesón / cottage bajo en grasa",
+   "gramos": 600,
+   "nota": "0 %"
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_receta": "Helado casero de cottage y chocolate 100 %",
+   "orden": 2,
+   "id_alimento": "AL0188",
+   "nombre_alimento": "Proteína de suero (whey concentrada)",
+   "gramos": 30,
+   "nota": "de vainilla"
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_receta": "Helado casero de cottage y chocolate 100 %",
+   "orden": 3,
+   "id_alimento": "AL0309",
+   "nombre_alimento": "Sirope de chocolate 0 %",
+   "gramos": 15,
+   "nota": "o el sirope sin azúcar que uses"
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_receta": "Helado casero de cottage y chocolate 100 %",
+   "orden": 4,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 5,
+   "nota": "extracto"
+  },
+  {
+   "id_receta": "RE250",
+   "nombre_receta": "Helado casero de cottage y chocolate 100 %",
+   "orden": 5,
+   "id_alimento": "AL0312",
+   "nombre_alimento": "Chocolate 100 % cacao",
+   "gramos": 15,
+   "nota": "troceado"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 1,
+   "id_alimento": "AL0091",
+   "nombre_alimento": "Garbanzos cocidos (bote), escurridos",
+   "gramos": 400,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 2,
+   "id_alimento": "AL0001",
+   "nombre_alimento": "Pechuga de pollo sin piel",
+   "gramos": 300,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 3,
+   "id_alimento": "AL0217",
+   "nombre_alimento": "Salsa de soja",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 5,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 150,
+   "nota": "cherry"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 6,
+   "id_alimento": "AL0138",
+   "nombre_alimento": "Pepino",
+   "gramos": 250,
+   "nota": "con piel"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 7,
+   "id_alimento": "AL0123",
+   "nombre_alimento": "Aguacate",
+   "gramos": 70,
+   "nota": "medio"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 8,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 60,
+   "nota": "morada"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 9,
+   "id_alimento": "AL0297",
+   "nombre_alimento": "Aceitunas negras",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 10,
+   "id_alimento": "AL0059",
+   "nombre_alimento": "Queso feta",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 11,
+   "id_alimento": "AL0051",
+   "nombre_alimento": "Yogur tipo griego 0 % (estilo americano)",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 12,
+   "id_alimento": "AL0258",
+   "nombre_alimento": "Miel",
+   "gramos": 18,
+   "nota": "1 cucharada"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 13,
+   "id_alimento": "AL0175",
+   "nombre_alimento": "Mostaza",
+   "gramos": 30,
+   "nota": "2 cucharadas"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 14,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 5,
+   "nota": "perejil"
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 15,
+   "id_alimento": "AL0203",
+   "nombre_alimento": "Zumo de limón",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 16,
+   "id_alimento": "AL0275",
+   "nombre_alimento": "Ajo en polvo",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 17,
+   "id_alimento": "AL0212",
+   "nombre_alimento": "Pimentón",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 18,
+   "id_alimento": "AL0313",
+   "nombre_alimento": "Cúrcuma molida",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE251",
+   "nombre_receta": "Bol de garbanzos tostados con pollo y salsa verde de yogur",
+   "orden": 19,
+   "id_alimento": "AL0221",
+   "nombre_alimento": "Orégano seco",
+   "gramos": 2,
+   "nota": null
   }
  ]
 }
