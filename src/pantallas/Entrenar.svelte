@@ -7,6 +7,7 @@
   import { fmt, fmtMin, fmtReloj } from '../lib/unidades.js';
   import { archivoRutina, compartir } from '../lib/archivo.js';
   import { aviso } from '../lib/estado.svelte.js';
+  import { carrerasDurasAntes, esDiaPierna, nombreTipo } from '../lib/carrera.js';
   async function compartirRutina() {
     const r = await compartir(archivoRutina(app.datos.rutina), app.datos.perfil.nombre);
     if (r !== 'cancelado') aviso(r === 'compartido' ? 'Rutina enviada' : 'Archivo descargado: mándalo por WhatsApp');
@@ -16,6 +17,9 @@
   const prop = $derived(sesionPropuesta(d));
   let abierta = $state(null);
   $effect(() => { if (abierta == null && prop) abierta = prop.idx; });
+  // Carrera dura en las últimas 36 h y hoy toca pierna: aviso
+  const duraReciente = $derived(carrerasDurasAntes()[0] ?? null);
+  const tocaPierna = $derived(prop && d.rutina?.sesiones[prop.idx]?.tipo !== 'wod' && esDiaPierna(d.rutina?.sesiones[prop.idx]?.items));
 </script>
 
 <div class="pantalla">
@@ -23,6 +27,9 @@
     {#if d.rutina}<button class="enlace" onclick={() => (app.vista = { nombre: 'editor', acento: 'entrenar' })}>Editar rutina</button>{/if}
   </div>
 
+  {#if duraReciente && tocaPierna}
+    <div class="tarjeta"><p class="peq aviso-t">Hace poco hiciste {nombreTipo(duraReciente.subtipo).toLowerCase()} y hoy toca pierna: irás algo más vacío. Mantén los pesos y no te preocupes si no llegas a las repeticiones; PARE no lo contará como bajón. Si puedes, cambia el orden y haz hoy otro día.</p></div>
+  {/if}
   {#if app.sesionActiva}
     <button class="boton ancho" onclick={() => (app.vista = { nombre: 'sesion', acento: 'entrenar' })}>Continuar la sesión en curso</button>
   {/if}
@@ -81,6 +88,7 @@
     {/each}
     <button class="boton sec2 ancho" onclick={() => iniciarSesion(null, [], 'Sesión libre')}>Sesión libre</button>
     <button class="boton sec2 ancho" onclick={() => (app.vista = { nombre: 'wod', acento: 'entrenar' })}>WOD suelto (CrossFit)</button>
+    <button class="boton sec2 ancho" onclick={() => (app.vista = { nombre: 'carrera', acento: 'entrenar' })}>Carrera (rodaje, series, cuestas…)</button>
     <button class="boton sec2 ancho" onclick={compartirRutina}>Compartir mi rutina con quien entreno</button>
     <p class="sec peq">Se envía sin cargas: cada uno pone las suyas. La otra persona la abre en Yo → Archivo PARE → Abrir un archivo.</p>
   {/if}

@@ -264,7 +264,8 @@ export function historialEjercicio(sesiones, idEj, pesoEn) {
       const pc = pesoEn ? pesoEn(s.fecha) : 0;
       const series = x.series.filter((z) => z.hecha && z.reps > 0)
         .map((z) => ({ carga: z.carga, reps: z.reps, efectiva: cargaEfectiva(e, z, pc) }));
-      if (series.length) out.push({ fecha: s.fecha, sesion: s.id, series });
+      // sesión hecha tras una carrera dura: en pierna, no se lee como bajón
+      if (series.length) out.push({ fecha: s.fecha, sesion: s.id, series, fatiga: !!s.trasCarrera && (e?.gp || []).includes('piernas') });
     }
   }
   return out.sort((a, b) => a.fecha.localeCompare(b.fecha));
@@ -325,7 +326,7 @@ export function estadoEjercicio(hist, nivel, faseDieta, hoy, tope = null) {
     mejor = Math.max(mejor, m);
   }
   const dias = (new Date(hoy) - new Date(ultimaMejora)) / 864e5;
-  const ultimas = hist.slice(-3).map((h) => mejorSerie(h.series).e1rm);
+  const ultimas = hist.filter((h) => !h.fatiga).slice(-3).map((h) => mejorSerie(h.series).e1rm);
   const bajando = ultimas.every((v) => v < mejor * 0.95);
   if (bajando) return { estado: 'bajando', dias };
   if (alTope && dias >= 14) return { estado: 'tope', dias };

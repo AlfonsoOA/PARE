@@ -199,9 +199,11 @@
     {/each}
   {:else}
     {#each [...d.sesiones].reverse() as s (s.id)}
-      <button class="tarjeta pulsable" onclick={() => (s.tipo === 'wod' ? (app.vista = { nombre: 'progresoWod', clave: s.clave, acento: 'progreso', datos: lectura ? datos : null }) : (detalle = s))}>
+      <button class="tarjeta pulsable" onclick={() => (s.tipo === 'carrera' ? (app.vista = { nombre: 'carrera', acento: 'entrenar' }) : s.tipo === 'wod' ? (app.vista = { nombre: 'progresoWod', clave: s.clave, acento: 'progreso', datos: lectura ? datos : null }) : (detalle = s))}>
         <div class="fila entre"><b>{s.nombre}</b><span class="sec peq">{fmtFecha(s.fecha)}</span></div>
-        {#if s.tipo === 'wod'}
+        {#if s.tipo === 'carrera'}
+          <span class="sec peq">Carrera · {s.min} min{s.km ? ` · ${s.km} km` : ''}{s.kcal ? ` · ${s.kcal} kcal` : ''}{s.detalle ? ` · ${s.detalle}` : ''}</span>
+        {:else if s.tipo === 'wod'}
           <span class="sec peq">WOD · {ESCALAS[s.escala]} · {textoResultado(s.wod, s.resultado)}</span>
         {:else}
           <span class="sec peq">{fmtMin(s.duracion)} · {s.ejercicios.reduce((t, x) => t + x.series.filter((z) => z.hecha).length, 0)} series · {s.ejercicios.map((x) => ej(x.ej)?.n).join(', ')}</span>

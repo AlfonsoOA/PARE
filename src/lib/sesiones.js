@@ -2,6 +2,7 @@
 import { app, uuid, hoyISO } from './estado.svelte.js';
 import { ej } from './catalogo.js';
 import { duracionSesion, proponerSiguiente, usaPesoCorporal, esMovilidad, alternativasDe } from './entreno.js';
+import { carrerasDurasAntes, esDiaPierna, nombreTipo } from './carrera.js';
 
 // ---------- Secuencia: lo que toca ----------
 export function sesionPropuesta(d = app.datos) {
@@ -159,6 +160,9 @@ export function iniciarSesion(idx, items = null, nombre = null) {
     }),
     descanso: null,
   };
+  // ¿Vienes de una carrera dura (series, cuestas, tirada larga…) en las últimas 36 h? Se avisa y no se lee como bajón
+  const dura = carrerasDurasAntes()[0];
+  if (dura) app.sesionActiva.trasCarrera = { subtipo: dura.subtipo, fecha: dura.fecha, nombre: nombreTipo(dura.subtipo) };
   app.vista = { nombre: 'sesion', acento: 'entrenar' };
 }
 export function terminarSesion() {
@@ -169,6 +173,7 @@ export function terminarSesion() {
     estimada: sa.estimada, sesionId: sa.sesionId, nombre: sa.nombre, rutinaVersion: sa.rutinaVersion,
     ejercicios: sa.ejercicios.map((x) => ({ uid: x.uid, ej: x.ej, unir: x.unir, descanso: x.descanso, objetivo: x.objetivo, series: x.series.map((z) => ({ ...z })) })),
     nota: '', sensacion: null,
+    ...(sa.trasCarrera ? { trasCarrera: sa.trasCarrera } : {}),
     // para poder deshacer «lo que toca» si se borra esta sesión
     secuenciaAntes: app.datos.secuencia ? JSON.parse(JSON.stringify(app.datos.secuencia)) : null,
   };
@@ -275,8 +280,11 @@ export function propuestasPara(sesionHecha) {
     let tope = app.datos.topes?.[it.ej] ?? null;
     // si hoy moviste más que ese «máximo» (otra máquina), no era el máximo
     if (tope != null && hecho?.series.some((z) => z.hecha && (z.carga ?? 0) > tope + 0.01)) tope = null;
-    const { prop, motivo, sube, cambiar } = proponerSiguiente(it, hecho, app.datos.ajustes, tope);
-    return { uid: it.uid, ej: it.ej, prop: { ...prop }, motivo, sube, cambiar, tope, sospechaTope: !tope && sospechaTope(it, hecho), bw: usaPesoCorporal(ej(it.ej)),
+    let { prop, motivo, sube, cambiar } = proponerSiguiente(it, hecho, app.datos.ajustes, tope);
+    // tras una carrera dura, en pierna no llegar es lo esperable: mismos pesos y sin sospechas de estancamiento
+    const fatiga = sesionHecha.trasCarrera && (ej(it.ej)?.gp || []).includes('piernas');
+    if (fatiga && !sube) motivo += ` Venías de ${sesionHecha.trasCarrera.nombre.toLowerCase()}: con las piernas cargadas es normal no llegar; no cuenta como bajón.`;
+    return { uid: it.uid, ej: it.ej, prop: { ...prop }, motivo, sube, cambiar, tope, sospechaTope: !tope && !fatiga && sospechaTope(it, hecho), bw: usaPesoCorporal(ej(it.ej)),
       masDuros: cambiar ? masDuros(it.ej, r) : [] };
   });
 }

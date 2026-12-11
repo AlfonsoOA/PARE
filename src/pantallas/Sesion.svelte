@@ -145,7 +145,8 @@
 </script>
 
 {#if !sa}
-  <div class="pantalla"><p class="vacio">No hay ninguna sesión en curso.</p><button class="boton" onclick={() => (app.vista = null)}>Volver</button></div>
+  <div class="pantalla">
+  {#if sa?.trasCarrera}<p class="peq aviso-t" style="margin:0 0 8px">Vienes de {sa.trasCarrera.nombre.toLowerCase()}: en pierna irás algo más vacío. Mantén los pesos; si no llegas a las repeticiones, PARE no lo cuenta como bajón.</p>{/if}<p class="vacio">No hay ninguna sesión en curso.</p><button class="boton" onclick={() => (app.vista = null)}>Volver</button></div>
 {:else}
 <div class="sesion">
   <header>
