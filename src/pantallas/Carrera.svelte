@@ -4,6 +4,7 @@
   import { TIPOS_CARRERA, nombreTipo, kcalCarrera, ritmo, fmtRitmo, esDura, guardarCarrera, semanasCarrera, mejoresRitmos, avisosCarrera, completarTiempos, leerParciales, esSenderismo } from '../lib/carrera.js';
   import { fmtNum } from '../lib/unidades.js';
   import Icono from '../componentes/Icono.svelte';
+  import PorQue from '../componentes/PorQue.svelte';
 
   const d = app.datos;
   const vacio = (subtipo) => ({ subtipo, fecha: hoyISO(), min: '', km: '', ritmo: '', parciales: '', desnivel: '', fc: '', rpe: 6, kcalReloj: '', detalle: '', nota: '' });
@@ -42,7 +43,7 @@
   <div class="fila"><button class="icono-b" data-atras onclick={() => (app.vista = null)} aria-label="Atrás"><Icono n="atras" /></button><span class="etiqueta">Carrera</span></div>
   <h1>{senda ? 'Apuntar una ruta' : 'Apuntar una carrera'}</h1>
   <div class="fila" style="gap:6px"><button class="chip" class:on={!senda} onclick={() => (actividad = 'correr')}>Correr</button><button class="chip" class:on={senda} onclick={() => (actividad = 'senderismo')}>Senderismo</button></div>
-  <p class="sec peq">Para el entrenamiento híbrido: gimnasio más resistencia. Copia los datos del reloj si los tienes; si no, PARE calcula el gasto con tu peso, el ritmo y el desnivel.</p>
+  <p class="sec peq">Para el entrenamiento híbrido: gimnasio más resistencia. Copia los datos del reloj si los tienes; si no, PARE calcula el gasto con tu peso, el ritmo y el desnivel. <PorQue id="hibrido" /></p>
 
   <div class="tarjeta">
     {#if !senda}

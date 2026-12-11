@@ -207,5 +207,45 @@ export const REFS = {
  "REF52": {
   "apa": "Spiering, B. A., Mujika, I., Sharp, M. A., & Foulis, S. A. (2021). Maintaining physical performance: The minimal dose of exercise needed to preserve endurance and strength over time. *Journal of Strength and Conditioning Research, 35*(5), 1449–1458.",
   "url": "https://doi.org/10.1519/JSC.0000000000003964"
+ },
+ "REF53": {
+  "apa": "Hickson, R. C. (1980). Interference of strength development by simultaneously training for strength and endurance. *European Journal of Applied Physiology and Occupational Physiology, 45*(2–3), 255–263.",
+  "url": "https://doi.org/10.1007/BF00421333"
+ },
+ "REF54": {
+  "apa": "Wilson, J. M., Marin, P. J., Rhea, M. R., Wilson, S. M. C., Loenneke, J. P., & Anderson, J. C. (2012). Concurrent training: A meta-analysis examining interference of aerobic and resistance exercises. *Journal of Strength and Conditioning Research, 26*(8), 2293–2307.",
+  "url": "https://doi.org/10.1519/JSC.0b013e31823a3e2d"
+ },
+ "REF55": {
+  "apa": "Fyfe, J. J., Bishop, D. J., & Stepto, N. K. (2014). Interference between concurrent resistance and endurance exercise: Molecular bases and the role of individual training variables. *Sports Medicine, 44*(6), 743–762.",
+  "url": "https://doi.org/10.1007/s40279-014-0162-1"
+ },
+ "REF56": {
+  "apa": "Schumann, M., Feuerbacher, J. F., Sünkeler, M., Freitag, N., Rønnestad, B. R., Doma, K., & Lundberg, T. R. (2022). Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: An updated systematic review and meta-analysis. *Sports Medicine, 52*(3), 601–612.",
+  "url": "https://doi.org/10.1007/s40279-021-01587-7"
+ },
+ "REF57": {
+  "apa": "Petré, H., Hemmingsson, E., Rosdahl, H., & Psilander, N. (2021). Development of maximal dynamic strength during concurrent resistance and endurance training in untrained, moderately trained, and trained individuals: A systematic review and meta-analysis. *Sports Medicine, 51*(5), 991–1010.",
+  "url": "https://doi.org/10.1007/s40279-021-01426-9"
+ },
+ "REF58": {
+  "apa": "Eddens, L., van Someren, K., & Howatson, G. (2018). The role of intra-session exercise sequence in the interference effect: A systematic review with meta-analysis. *Sports Medicine, 48*(1), 177–188.",
+  "url": "https://doi.org/10.1007/s40279-017-0784-1"
+ },
+ "REF59": {
+  "apa": "Robineau, J., Babault, N., Piscione, J., Lacome, M., & Bigard, A. X. (2016). Specific training effects of concurrent aerobic and strength exercises depend on recovery duration. *Journal of Strength and Conditioning Research, 30*(3), 672–683.",
+  "url": "https://doi.org/10.1519/JSC.0000000000000798"
+ },
+ "REF60": {
+  "apa": "Doma, K., Deakin, G. B., & Bentley, D. J. (2017). Implications of impaired endurance performance following single bouts of resistance training: An alternate concurrent training perspective. *Sports Medicine, 47*(11), 2187–2200.",
+  "url": "https://doi.org/10.1007/s40279-017-0758-3"
+ },
+ "REF61": {
+  "apa": "Willis, L. H., Slentz, C. A., Bateman, L. A., Shields, A. T., Piner, L. W., Bales, C. W., Houmard, J. A., & Kraus, W. E. (2012). Effects of aerobic and/or resistance training on body mass and fat mass in overweight or obese adults. *Journal of Applied Physiology, 113*(12), 1831–1837.",
+  "url": "https://doi.org/10.1152/japplphysiol.01370.2011"
+ },
+ "REF62": {
+  "apa": "Methenitis, S. (2018). A brief review on concurrent training: From laboratory to the field. *Sports, 6*(4), 127.",
+  "url": "https://doi.org/10.3390/sports6040127"
  }
 };

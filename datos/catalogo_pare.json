@@ -87921,6 +87921,96 @@
    "uso_en_pare": "Mantenimiento: la intensidad es la variable clave; 1 sesión y 1 serie por ejercicio en jóvenes, 2 sesiones y 2-3 series en mayores.",
    "verificado": "SI (comprobado, nov. 2026)",
    "apa7": "Spiering, B. A., Mujika, I., Sharp, M. A., & Foulis, S. A. (2021). Maintaining physical performance: The minimal dose of exercise needed to preserve endurance and strength over time. *Journal of Strength and Conditioning Research, 35*(5), 1449–1458."
+  },
+  {
+   "id_referencia": "REF53",
+   "referencia": "Hickson, R. C. (1980). Interference of strength development by simultaneously training for strength and endurance. European Journal of Applied Physiology and Occupational Physiology, 45(2–3), 255–263.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/BF00421333",
+   "uso_en_pare": "Híbrido: estudio original del «efecto interferencia» (la resistencia frena la fuerza).",
+   "verificado": "SI (referencia conocida; DOI no comprobado en línea)",
+   "apa7": "Hickson, R. C. (1980). Interference of strength development by simultaneously training for strength and endurance. *European Journal of Applied Physiology and Occupational Physiology, 45*(2–3), 255–263."
+  },
+  {
+   "id_referencia": "REF54",
+   "referencia": "Wilson, J. M., Marin, P. J., Rhea, M. R., Wilson, S. M. C., Loenneke, J. P., & Anderson, J. C. (2012). Concurrent training: A meta-analysis examining interference of aerobic and resistance exercises. Journal of Strength and Conditioning Research, 26(8), 2293–2307.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1519/JSC.0b013e31823a3e2d",
+   "uso_en_pare": "Híbrido: la interferencia crece con la frecuencia y la duración de la resistencia; correr interfiere más que la bici.",
+   "verificado": "SI (referencia conocida; DOI no comprobado en línea)",
+   "apa7": "Wilson, J. M., Marin, P. J., Rhea, M. R., Wilson, S. M. C., Loenneke, J. P., & Anderson, J. C. (2012). Concurrent training: A meta-analysis examining interference of aerobic and resistance exercises. *Journal of Strength and Conditioning Research, 26*(8), 2293–2307."
+  },
+  {
+   "id_referencia": "REF55",
+   "referencia": "Fyfe, J. J., Bishop, D. J., & Stepto, N. K. (2014). Interference between concurrent resistance and endurance exercise: Molecular bases and the role of individual training variables. Sports Medicine, 44(6), 743–762.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/s40279-014-0162-1",
+   "uso_en_pare": "Híbrido: bases moleculares y variables (volumen, intensidad, modo, recuperación) que modulan la interferencia.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Fyfe, J. J., Bishop, D. J., & Stepto, N. K. (2014). Interference between concurrent resistance and endurance exercise: Molecular bases and the role of individual training variables. *Sports Medicine, 44*(6), 743–762."
+  },
+  {
+   "id_referencia": "REF56",
+   "referencia": "Schumann, M., Feuerbacher, J. F., Sünkeler, M., Freitag, N., Rønnestad, B. R., Doma, K., & Lundberg, T. R. (2022). Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: An updated systematic review and meta-analysis. Sports Medicine, 52(3), 601–612.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/s40279-021-01587-7",
+   "uso_en_pare": "Híbrido: añadir resistencia no frena la hipertrofia ni la fuerza máxima en conjunto; sí la fuerza explosiva, sobre todo en la misma sesión.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Schumann, M., Feuerbacher, J. F., Sünkeler, M., Freitag, N., Rønnestad, B. R., Doma, K., & Lundberg, T. R. (2022). Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: An updated systematic review and meta-analysis. *Sports Medicine, 52*(3), 601–612."
+  },
+  {
+   "id_referencia": "REF57",
+   "referencia": "Petré, H., Hemmingsson, E., Rosdahl, H., & Psilander, N. (2021). Development of maximal dynamic strength during concurrent resistance and endurance training in untrained, moderately trained, and trained individuals: A systematic review and meta-analysis. Sports Medicine, 51(5), 991–1010.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/s40279-021-01426-9",
+   "uso_en_pare": "Híbrido: en personas entrenadas sí aparece interferencia sobre la fuerza máxima; en no entrenadas, apenas.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Petré, H., Hemmingsson, E., Rosdahl, H., & Psilander, N. (2021). Development of maximal dynamic strength during concurrent resistance and endurance training in untrained, moderately trained, and trained individuals: A systematic review and meta-analysis. *Sports Medicine, 51*(5), 991–1010."
+  },
+  {
+   "id_referencia": "REF58",
+   "referencia": "Eddens, L., van Someren, K., & Howatson, G. (2018). The role of intra-session exercise sequence in the interference effect: A systematic review with meta-analysis. Sports Medicine, 48(1), 177–188.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/s40279-017-0784-1",
+   "uso_en_pare": "Híbrido: en la misma sesión, la fuerza antes de la resistencia favorece la fuerza dinámica de piernas.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Eddens, L., van Someren, K., & Howatson, G. (2018). The role of intra-session exercise sequence in the interference effect: A systematic review with meta-analysis. *Sports Medicine, 48*(1), 177–188."
+  },
+  {
+   "id_referencia": "REF59",
+   "referencia": "Robineau, J., Babault, N., Piscione, J., Lacome, M., & Bigard, A. X. (2016). Specific training effects of concurrent aerobic and strength exercises depend on recovery duration. Journal of Strength and Conditioning Research, 30(3), 672–683.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1519/JSC.0000000000000798",
+   "uso_en_pare": "Híbrido: separar fuerza y resistencia 24 h protege mejor la fuerza que hacerlas seguidas o a 6 h.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Robineau, J., Babault, N., Piscione, J., Lacome, M., & Bigard, A. X. (2016). Specific training effects of concurrent aerobic and strength exercises depend on recovery duration. *Journal of Strength and Conditioning Research, 30*(3), 672–683."
+  },
+  {
+   "id_referencia": "REF60",
+   "referencia": "Doma, K., Deakin, G. B., & Bentley, D. J. (2017). Implications of impaired endurance performance following single bouts of resistance training: An alternate concurrent training perspective. Sports Medicine, 47(11), 2187–2200.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1007/s40279-017-0758-3",
+   "uso_en_pare": "Híbrido: tras una sesión de fuerza de piernas, el rendimiento en carrera baja durante 24-48 h.",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Doma, K., Deakin, G. B., & Bentley, D. J. (2017). Implications of impaired endurance performance following single bouts of resistance training: An alternate concurrent training perspective. *Sports Medicine, 47*(11), 2187–2200."
+  },
+  {
+   "id_referencia": "REF61",
+   "referencia": "Willis, L. H., Slentz, C. A., Bateman, L. A., Shields, A. T., Piner, L. W., Bales, C. W., Houmard, J. A., & Kraus, W. E. (2012). Effects of aerobic and/or resistance training on body mass and fat mass in overweight or obese adults. Journal of Applied Physiology, 113(12), 1831–1837.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.1152/japplphysiol.01370.2011",
+   "uso_en_pare": "Híbrido y pérdida de grasa: la resistencia baja más la grasa; combinada con fuerza, además se gana masa magra.",
+   "verificado": "SI (referencia conocida; DOI no comprobado en línea)",
+   "apa7": "Willis, L. H., Slentz, C. A., Bateman, L. A., Shields, A. T., Piner, L. W., Bales, C. W., Houmard, J. A., & Kraus, W. E. (2012). Effects of aerobic and/or resistance training on body mass and fat mass in overweight or obese adults. *Journal of Applied Physiology, 113*(12), 1831–1837."
+  },
+  {
+   "id_referencia": "REF62",
+   "referencia": "Methenitis, S. (2018). A brief review on concurrent training: From laboratory to the field. Sports, 6(4), 127.",
+   "tipo": "Artículo",
+   "doi_url": "https://doi.org/10.3390/sports6040127",
+   "uso_en_pare": "Híbrido: recomendaciones prácticas (orden, separación, tipo y dosis de la resistencia).",
+   "verificado": "SI (comprobado, dic. 2026)",
+   "apa7": "Methenitis, S. (2018). A brief review on concurrent training: From laboratory to the field. *Sports, 6*(4), 127."
   }
  ],
  "recomendaciones": [
