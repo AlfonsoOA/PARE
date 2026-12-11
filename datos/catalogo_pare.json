@@ -99316,6 +99316,101 @@
    "notas": null,
    "activo": "SI",
    "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0314",
+   "nombre_en": null,
+   "nombre_es": "Aguardiente de orujo",
+   "tipo": "Bebidas",
+   "grupo": "bebida",
+   "cuenta_como": "libre",
+   "estado": "listo",
+   "kcal_100g": 231,
+   "proteina_100g": 0,
+   "hidratos_100g": 0,
+   "azucares_100g": 0,
+   "fibra_100g": 0,
+   "grasa_100g": 0,
+   "grasa_saturada_100g": 0,
+   "sal_100g": 0,
+   "racion_g": 30,
+   "medida_casera": "1 chupito",
+   "g_medida": 30,
+   "alergenos": [],
+   "etiquetas": [
+    "vegano",
+    "vegetariano",
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "fuente": "USDA FoodData Central, SR Legacy (destilado de 40 % vol., 80 proof)",
+   "notas": "Todas las kcal vienen del alcohol (7 kcal por gramo). 100 ml pesan unos 95 g.",
+   "activo": "SI",
+   "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0315",
+   "nombre_en": null,
+   "nombre_es": "Chocolate blanco",
+   "tipo": "Dulces, bollería y edulcorantes",
+   "grupo": "grasa",
+   "cuenta_como": "G",
+   "estado": "listo",
+   "kcal_100g": 539,
+   "proteina_100g": 5.9,
+   "hidratos_100g": 59.2,
+   "azucares_100g": 59,
+   "fibra_100g": 0.2,
+   "grasa_100g": 32.1,
+   "grasa_saturada_100g": 19.4,
+   "sal_100g": 0.23,
+   "racion_g": 20,
+   "medida_casera": "1 onza",
+   "g_medida": 10,
+   "alergenos": [
+    "leche",
+    "soja"
+   ],
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "fuente": "USDA FoodData Central, SR Legacy (white chocolate)",
+   "notas": null,
+   "activo": "SI",
+   "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0316",
+   "nombre_en": null,
+   "nombre_es": "Crema de pistacho",
+   "tipo": "Dulces, bollería y edulcorantes",
+   "grupo": "grasa",
+   "cuenta_como": "G",
+   "estado": "listo",
+   "kcal_100g": 560,
+   "proteina_100g": 9,
+   "hidratos_100g": 47,
+   "azucares_100g": 44,
+   "fibra_100g": 2,
+   "grasa_100g": 37,
+   "grasa_saturada_100g": 8,
+   "sal_100g": 0.2,
+   "racion_g": 15,
+   "medida_casera": "1 cucharada",
+   "g_medida": 15,
+   "alergenos": [
+    "frutos_cascara",
+    "leche"
+   ],
+   "etiquetas": [
+    "vegetariano",
+    "sin_gluten"
+   ],
+   "fuente": "Valor típico de etiqueta en España (crema untable dulce de pistacho, orientativo)",
+   "notas": "La pasta de pistacho 100 % (sin azúcar) ronda las 600 kcal y lleva unos 20 g de proteína.",
+   "activo": "SI",
+   "id_fuente": null
   }
  ],
  "recetas": [
