@@ -2791,31 +2791,31 @@
   },
   {
    "id_receta": "RE099",
-   "nombre_es": "Croquetas de rabo de toro (ración)",
-   "tipo": "plato",
-   "porciones": 1,
+   "nombre_es": "Croquetas caseras de rabo de toro",
+   "tipo": "lote",
+   "porciones": 6,
    "momento": "comida;cena",
-   "tiempo_min": 35,
+   "tiempo_min": 45,
    "estilo": "española",
-   "peso_final_g": 290,
-   "notas": "Calculado para una ración estándar de bar de 8 unidades.",
-   "pasos": "Relleno: desmiga la carne de rabo de toro guisado e intégrala en una bechamel ligada con parte de su propia salsa reducida; deja enfriar por completo. | Fritura: bolea 8 unidades, empana en huevo y pan rallado, y fríe en aceite abundante caliente hasta dejar crujientes por fuera.",
+   "peso_final_g": null,
+   "notas": "Entrante o tapa; se aprovecha el rabo de toro a la cordobesa. Más 3-4 horas de nevera para la masa. Los 100 ml de salsa del guiso no cuentan en los macros (aportan poco).",
+   "pasos": "Desmigar finamente la carne del rabo ya guisado, quitando huesos, cartílagos y el exceso de grasa. | En una sartén o cazuela amplia, fundir la mantequilla con el aceite; añadir la harina y tostarla 2-3 minutos removiendo para quitarle el sabor a crudo. | Añadir un chorreón (unos 100 ml) de la salsa del rabo y, poco a poco, la leche caliente sin dejar de remover hasta tener una bechamel cremosa y ligada; salar y añadir la nuez moscada. | Incorporar la carne desmigada, mezclar bien y cocinar unos minutos hasta que la masa se despegue de las paredes. | Pasar la masa a una fuente, cubrir con film a piel para que no haga costra y enfriar en la nevera al menos 3-4 horas (mejor de un día para otro). | Formar las croquetas, pasarlas por huevo batido y pan rallado y freírlas en aceite de oliva bien caliente hasta que estén doradas; escurrir sobre papel absorbente.",
    "etiquetas": [],
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
-   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 956,
-   "proteina_porcion": 37.4,
-   "hidratos_porcion": 36.1,
-   "grasa_porcion": 73.6,
-   "fibra_porcion": 1.6,
-   "peso_total_g": 460,
+   "cuenta_como": "6 porciones; cada una: 0.8 P · 0.7 HC · 3.2 G",
+   "kcal_porcion": 477,
+   "proteina_porcion": 19.8,
+   "hidratos_porcion": 26.6,
+   "grasa_porcion": 32.3,
+   "fibra_porcion": 1.2,
+   "peso_total_g": 1357,
    "alergenos": [
     "gluten",
     "huevo",
     "leche"
    ],
-   "coste_porcion": 2.36
+   "coste_porcion": 1.27
   },
   {
    "id_receta": "RE100",
@@ -3395,32 +3395,32 @@
   },
   {
    "id_receta": "RE120",
-   "nombre_es": "Rabo de toro estofado a la cordobesa",
-   "tipo": "plato",
-   "porciones": 1,
+   "nombre_es": "Rabo de toro a la cordobesa",
+   "tipo": "lote",
+   "porciones": 4,
    "momento": "comida;cena",
-   "tiempo_min": 180,
+   "tiempo_min": 205,
    "estilo": "española",
-   "peso_final_g": 400,
-   "notas": "Clásico cordobés gelatinoso y potente .",
-   "pasos": "Guiso tradicional: dora los trozos de rabo enharinados ligeramente, sofríe la bresa de verduras, cubre con vino y agua y cuece 2,5-3 horas hasta que la carne se separe sola del hueso. | Salsa y servicio: tritura la salsa hasta que quede brillante y acompaña con patatas fritas.",
+   "peso_final_g": null,
+   "notas": "Guiso tradicional cordobés. Los gramos de rabo son de carne sin hueso: de 1,2 kg con hueso salen unos 690 g. Guarda la salsa que sobre para las croquetas de rabo de toro.",
+   "pasos": "Salpimentar los trozos de rabo y enharinarlos ligeramente, sacudiendo el exceso. | En una cazuela amplia con el aceite, dorar el rabo por todas sus caras a fuego medio-alto; retirar y reservar. | En el mismo aceite, pochar la cebolla, los ajos, la zanahoria y el pimiento troceados hasta que estén bien blandos; añadir el tomate triturado y cocinar unos minutos más. | Volver a meter la carne con el laurel, echar el vino y dejar hervir unos 10 minutos para que se evapore el alcohol. | Cubrir con el caldo o agua, tapar y cocer a fuego suave 2,5-3 horas (o 50-60 minutos en olla a presión), hasta que la carne se desprenda sola del hueso. | Sacar el rabo, triturar o colar la salsa y reducirla unos minutos hasta que quede densa y brillante. Servir la carne cubierta con la salsa y rectificar de sal.",
    "etiquetas": [
     "sin_lactosa"
    ],
    "activo": "SI",
    "fuente": "Recetario maestro (GitHub)",
-   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
-   "kcal_porcion": 909,
-   "proteina_porcion": 49.7,
-   "hidratos_porcion": 37.6,
-   "grasa_porcion": 51.8,
-   "fibra_porcion": 5,
-   "peso_total_g": 640,
+   "cuenta_como": "4 porciones; cada una: 1.5 P · 0.4 HC · 2.9 G",
+   "kcal_porcion": 541,
+   "proteina_porcion": 37.1,
+   "hidratos_porcion": 15.9,
+   "grasa_porcion": 29.3,
+   "fibra_porcion": 3.5,
+   "peso_total_g": 1957,
    "alergenos": [
     "gluten",
     "sulfitos"
    ],
-   "coste_porcion": 4.66
+   "coste_porcion": 3.53
   },
   {
    "id_receta": "RE121",
@@ -15146,96 +15146,6 @@
    "nota": null
   },
   {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 1,
-   "id_alimento": "AL0008",
-   "nombre_alimento": "Ternera, falda (flank steak)",
-   "gramos": 220,
-   "nota": "carne limpia deshuesada de ~350 g de rabo con hueso"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 2,
-   "id_alimento": "AL0140",
-   "nombre_alimento": "Cebolla",
-   "gramos": 70,
-   "nota": null
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 3,
-   "id_alimento": "AL0136",
-   "nombre_alimento": "Tomate",
-   "gramos": 60,
-   "nota": null
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 4,
-   "id_alimento": "AL0139",
-   "nombre_alimento": "Zanahoria",
-   "gramos": 40,
-   "nota": null
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 5,
-   "id_alimento": "AL0141",
-   "nombre_alimento": "Ajo",
-   "gramos": 8,
-   "nota": "2 dientes"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 6,
-   "id_alimento": "AL0207",
-   "nombre_alimento": "Vino tinto",
-   "gramos": 100,
-   "nota": "o Montilla-Moriles"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 7,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 10,
-   "nota": "para enharinar"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 8,
-   "id_alimento": "AL0084",
-   "nombre_alimento": "Patata",
-   "gramos": 100,
-   "nota": "frita"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 9,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 30,
-   "nota": "guiso + patatas"
-  },
-  {
-   "id_receta": "RE120",
-   "nombre_receta": "Rabo de toro estofado a la cordobesa",
-   "orden": 10,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 2,
-   "nota": null
-  },
-  {
    "id_receta": "RE121",
    "nombre_receta": "Entrecot de ternera a la brasa/plancha con guarnición",
    "orden": 1,
@@ -18137,60 +18047,6 @@
    "id_receta": "RE098",
    "nombre_receta": "Croquetas cremosas de jamón ibérico (ración)",
    "orden": 7,
-   "id_alimento": "AL0157",
-   "nombre_alimento": "Aceite de girasol",
-   "gramos": 25,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 1,
-   "id_alimento": "AL0062",
-   "nombre_alimento": "Mantequilla",
-   "gramos": 30,
-   "nota": null
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 2,
-   "id_alimento": "AL0048",
-   "nombre_alimento": "Leche entera",
-   "gramos": 220,
-   "nota": null
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 3,
-   "id_alimento": "AL0252",
-   "nombre_alimento": "Rabo de toro",
-   "gramos": 90,
-   "nota": "deshilachado, del rabo guisado"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 60,
-   "nota": "1 huevo para rebozar"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 5,
-   "id_alimento": "AL0270",
-   "nombre_alimento": "Pan rallado",
-   "gramos": 35,
-   "nota": "rallado para rebozar"
-  },
-  {
-   "id_receta": "RE099",
-   "nombre_receta": "Croquetas de rabo de toro (ración)",
-   "orden": 6,
    "id_alimento": "AL0157",
    "nombre_alimento": "Aceite de girasol",
    "gramos": 25,
@@ -23010,6 +22866,213 @@
    "nombre_alimento": "Levadura química (impulsor)",
    "gramos": 2,
    "nota": "una pizca"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 1,
+   "id_alimento": "AL0252",
+   "nombre_alimento": "Rabo de toro",
+   "gramos": 690,
+   "nota": "1,2 kg de rabo troceado con hueso"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 2,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 200,
+   "nota": "2 medianas"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 3,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 150,
+   "nota": "2 unidades"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 4,
+   "id_alimento": "AL0135",
+   "nombre_alimento": "Pimiento verde",
+   "gramos": 80,
+   "nota": "1 unidad"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 5,
+   "id_alimento": "AL0137",
+   "nombre_alimento": "Tomate triturado en conserva",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 6,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 15,
+   "nota": "4 dientes"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 7,
+   "id_alimento": "AL0207",
+   "nombre_alimento": "Vino tinto",
+   "gramos": 300,
+   "nota": "o Montilla-Moriles"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 8,
+   "id_alimento": "AL0214",
+   "nombre_alimento": "Caldo de verduras o de pollo (brick)",
+   "gramos": 300,
+   "nota": "o caldo de carne, o agua"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 9,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 46,
+   "nota": "50 ml"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 10,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 20,
+   "nota": "para enharinar"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 11,
+   "id_alimento": "AL0230",
+   "nombre_alimento": "Hierbas secas (romero, tomillo, laurel)",
+   "gramos": 1,
+   "nota": "1 hoja de laurel"
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 12,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE120",
+   "nombre_receta": "Rabo de toro a la cordobesa",
+   "orden": 13,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 1,
+   "id_alimento": "AL0252",
+   "nombre_alimento": "Rabo de toro",
+   "gramos": 300,
+   "nota": "unos 250 g ya guisado y desmigado, sin huesos ni ternillas"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 2,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 620,
+   "nota": "600 ml"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 3,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 4,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 28,
+   "nota": "30 ml, para la bechamel"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 5,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 60,
+   "nota": "para la bechamel"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 6,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 7,
+   "id_alimento": "AL0274",
+   "nombre_alimento": "Nuez moscada molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 8,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 120,
+   "nota": "2 huevos, para rebozar"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 9,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 120,
+   "nota": "para rebozar"
+  },
+  {
+   "id_receta": "RE099",
+   "nombre_receta": "Croquetas caseras de rabo de toro",
+   "orden": 10,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 55,
+   "nota": "absorbido en fritura"
   }
  ]
 }
