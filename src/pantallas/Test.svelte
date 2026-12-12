@@ -2,14 +2,16 @@
   import { marcarVigencia } from '../lib/dieta.js';
   import { tick } from 'svelte';
   import { app, hoyISO, aviso } from '../lib/estado.svelte.js';
-  let { soloDieta = false } = $props();
+  // modo: 'completo' (7 bloques), 'rapido' (arranque en 2 pantallas con valores por defecto), 'afinar' (lo que el rápido se saltó)
+  let { soloDieta = false, rapido = false, afinar = false } = $props();
+  const modoPedido = soloDieta ? 'dieta' : afinar ? 'afinar' : rapido ? 'rapido' : 'completo';
   import { ZONAS } from '../lib/catalogo.js';
   import { generarRutina, generarDieta, faseDeObjetivo, repartosPara, REPARTO_POR_DEFECTO } from '../lib/plan.js';
   import { nivelActual } from '../lib/entreno.js';
   import { proponerMenu } from '../lib/menu.js';
   import Icono from '../componentes/Icono.svelte';
 
-  const BLOQUES = ['Sobre ti', 'Salud', 'Objetivo', 'Entreno', 'Tu día', 'Comida', 'Constancia'];
+  const BLOQUES = ['Sobre ti', 'Salud', 'Objetivo', 'Entreno', 'Tu día', 'Comida', 'Constancia', 'Tu plan'];
   const PARQ = [
     '¿Te ha dicho un médico que tienes un problema de corazón o la tensión alta?',
     '¿Sientes dolor en el pecho en reposo, en tu día a día o al hacer ejercicio?',
@@ -22,6 +24,12 @@
   const ALERGENOS = [['gluten', 'Gluten'], ['leche', 'Leche / lactosa'], ['huevo', 'Huevo'], ['pescado', 'Pescado'], ['crustaceos', 'Crustáceos'], ['moluscos', 'Moluscos'], ['frutos_cascara', 'Frutos de cáscara'], ['cacahuete', 'Cacahuete'], ['soja', 'Soja'], ['sesamo', 'Sésamo'], ['apio', 'Apio'], ['mostaza', 'Mostaza'], ['sulfitos', 'Sulfitos'], ['altramuces', 'Altramuces']];
 
   const p = app.datos.perfil;
+  if (p.borradorTest && (p.borradorTest.modo || 'completo') !== modoPedido && !(p.borradorTest.saltoCompleto && modoPedido === 'rapido')) delete p.borradorTest;
+  if (!p.borradorTest && modoPedido === 'afinar' && p.test) {
+    // Afinar: parte de lo que ya contestó y deja en blanco lo que el arranque rápido rellenó por defecto
+    p.borradorTest = { ...JSON.parse(JSON.stringify(p.test)), modo: 'afinar', paso: 1, parq: PARQ.map(() => null), experiencia: '', trabajo: '', pasos: '', hambre: '' };
+    p.borradorTest.peso = app.datos.medidas.at(-1)?.peso ?? p.borradorTest.peso;
+  }
   if (!p.borradorTest) {
     p.borradorTest = {
       paso: 0, nombre: p.nombre || '', sexo: p.sexo || '', edad: p.edad, altura: p.altura, peso: app.datos.medidas.at(-1)?.peso ?? null,
@@ -29,7 +37,7 @@
       alergenos: [...(p.alergenos || [])], objetivo: '', plazo: '', experiencia: '', diasSemana: 4, diasWod: p.diasWod || 0, minutos: 60, horaEntreno: p.horaEntreno || '',
       lugar: 'gimnasio', material: [], cargas: { sentadilla: null, banca: null, muerto: null, dominadas: null },
       trabajo: '', pasos: '', otrosDeportes: 0, comidasDia: 4, hambre: '', registro: 'raciones', aversiones: '', cocinaTiempo: p.cocina?.tiempo || 'normal', tipoDieta: p.cocina?.dieta || 'omnivora', presupuesto: p.cocina?.presupuesto || 'normal',
-      cuesta: [],
+      cuesta: [], modo: modoPedido, lesion: null,
     };
   }
   const t = p.borradorTest;
@@ -46,6 +54,7 @@
       case 3: return t.experiencia && t.diasSemana && t.minutos && t.lugar;
       case 4: return t.trabajo && t.pasos;
       case 5: return t.comidasDia && t.hambre;
+      case 7: return t.objetivo && t.diasSemana && t.lugar && t.lesion !== null;
       default: return true;
     }
   });
@@ -59,13 +68,28 @@
     document.documentElement.scrollTop = 0;
   }
   // Solo la dieta (quien ya tiene rutina): sobre ti, objetivo, tu día y comida.
-  const ORDEN = soloDieta ? [0, 2, 4, 5] : BLOQUES.map((_, i) => i);
-  if (!ORDEN.includes(t.paso)) t.paso = ORDEN[0];
+  // Rápido: sobre ti + lo básico del plan. Afinar: salud, entreno, tu día, comida y constancia.
+  const ORDENES = { dieta: [0, 2, 4, 5], rapido: [0, 7], afinar: [1, 3, 4, 5, 6], completo: [0, 1, 2, 3, 4, 5, 6] };
+  const ORDEN = $derived(ORDENES[t.modo] ?? ORDENES.completo);
+  if (!ORDENES[t.modo]?.includes(t.paso)) t.paso = (ORDENES[t.modo] ?? ORDENES.completo)[0];
   if (soloDieta && app.datos.rutina) t.diasSemana = app.datos.rutina.sesiones.filter((s) => s.tipo !== 'wod').length || t.diasSemana;
   const pos = $derived(ORDEN.indexOf(t.paso));
   function siguiente() {
+    // Con una lesión o un problema de salud, el plan no se monta a ciegas: al test completo, desde Salud
+    if (t.paso === 7 && t.lesion === true) {
+      t.modo = 'completo'; t.saltoCompleto = true; t.paso = 1; arriba();
+      aviso('Con una lesión o un problema de salud, mejor el test completo: así PARE lo tiene en cuenta.');
+      return;
+    }
     if (pos < ORDEN.length - 1) { t.paso = ORDEN[pos + 1]; arriba(); return; }
-    soloDieta ? terminarDieta() : terminar();
+    if (soloDieta) return terminarDieta();
+    if (t.modo === 'rapido') {
+      // Lo que no se ha preguntado, con valores neutros (se afinan después)
+      t.experiencia ||= '6a24m'; t.minutos ||= 60; t.trabajo ||= 'sentado'; t.pasos ||= '5a8k';
+      t.comidasDia ||= 4; t.hambre ||= 'igual'; t.plazo ||= 'sin';
+      if (t.lugar === 'gimnasio') t.material = [];
+    }
+    terminar();
   }
   function atras() {
     if (pos > 0) { t.paso = ORDEN[pos - 1]; arriba(); } else app.vista = null;
@@ -100,7 +124,10 @@
       cocina: { tiempo: t.cocinaTiempo || 'normal', presupuesto: t.presupuesto || 'normal', dieta: t.tipoDieta || 'omnivora' },
     });
     perfil.test = JSON.parse(JSON.stringify(t));
+    delete perfil.test.paso;
     perfil.testFecha = hoyISO();
+    if (t.modo === 'rapido') perfil.testRapido = true; else delete perfil.testRapido;
+    delete perfil.afinarPospuesto;
     perfil.nivel = nivelActual(perfil, app.datos.sesiones);
     const hoy = hoyISO();
     const m = app.datos.medidas.find((x) => x.fecha === hoy);
@@ -118,7 +145,7 @@
 <div class="pantalla">
   <div class="fila entre">
     <button class="icono-b" data-atras onclick={atras} aria-label="Atrás"><Icono n="atras" /></button>
-    <span class="sec peq">{soloDieta ? 'Tu dieta · ' : ''}Bloque {pos + 1} de {ORDEN.length}</span>
+    <span class="sec peq">{soloDieta ? 'Tu dieta · ' : t.modo === 'rapido' ? 'Arranque rápido · ' : t.modo === 'afinar' ? 'Afina tu plan · ' : ''}{t.modo === 'rapido' ? 'Paso' : 'Bloque'} {pos + 1} de {ORDEN.length}</span>
   </div>
   <div class="avance" aria-hidden="true"><i style="width: {((pos + 1) / ORDEN.length) * 100}%"></i></div>
   <h1>{BLOQUES[t.paso]}</h1>
@@ -132,11 +159,14 @@
       <label class="campo">Edad<input type="number" inputmode="numeric" bind:value={t.edad} /></label>
       <label class="campo">Altura (cm)<input type="number" inputmode="decimal" placeholder="170" bind:value={t.altura} onblur={() => { if (t.altura > 0 && t.altura < 3) t.altura = alturaCm(t.altura); }} /></label>
       <label class="campo">Peso (kg)<input type="number" inputmode="decimal" step="0.1" bind:value={t.peso} /></label>
+      {#if t.modo !== 'rapido'}
       <label class="campo">Cintura (cm)<input type="number" inputmode="decimal" bind:value={t.cintura} /></label>
       <label class="campo">Cuello (cm, opcional)<input type="number" inputmode="decimal" bind:value={t.cuello} /></label>
       {#if t.sexo === 'mujer'}<label class="campo">Cadera (cm, opcional)<input type="number" inputmode="decimal" bind:value={t.cadera} /></label>{/if}
+      {/if}
     </div>
-    <p class="sec peq">Cintura a la altura del ombligo, de pie y sin apretar. Con el cuello, la app estima tu % de grasa.</p>
+    {#if t.modo === 'rapido'}<p class="sec peq">Dos pantallas y tienes rutina y dieta. Lo demás (salud, experiencia, tu día, comidas) lo afinas luego desde Hoy.</p>
+    {:else}<p class="sec peq">Cintura a la altura del ombligo, de pie y sin apretar. Con el cuello, la app estima tu % de grasa.</p>{/if}
 
   {:else if t.paso === 1}
     <p class="sec">Siete preguntas del cuestionario PAR-Q+ y tus molestias.</p>
@@ -243,6 +273,29 @@
       <p class="sec peq">Sirve para ordenar las recetas que te propone PARE; puedes ver todas igualmente.</p>
     </div>
 
+  {:else if t.paso === 7}
+    <div class="col"><span class="etiqueta">Tu objetivo</span>
+      {#each [['perder_grasa', 'Perder grasa'], ['recomposicion', 'Recomposición (perder grasa y ganar músculo)'], ['ganar_musculo', 'Ganar músculo'], ['fuerza', 'Ganar fuerza'], ['salud', 'Salud y sentirme mejor (mantenimiento)']] as [v, l]}
+        <button class="chip grande" class:on={t.objetivo === v} onclick={() => (t.objetivo = v)}>{l}</button>
+      {/each}
+    </div>
+    <div class="col"><span class="etiqueta">Días por semana que puedes entrenar</span>
+      <div class="fila envolver">{#each [2, 3, 4, 5, 6] as d}<button class="chip" class:on={+t.diasSemana === d} onclick={() => (t.diasSemana = d)}>{d}</button>{/each}</div>
+    </div>
+    <div class="col"><span class="etiqueta">¿Dónde entrenas?</span>
+      <div class="fila">{#each [['gimnasio', 'Gimnasio'], ['casa', 'Casa']] as [v, l]}<button class="chip" class:on={t.lugar === v} onclick={() => (t.lugar = v)}>{l}</button>{/each}</div>
+    </div>
+    {#if t.lugar === 'casa'}
+      <div class="col"><span class="etiqueta">Material que tienes</span>
+        <div class="fila envolver">{#each [['mancuernas', 'Mancuernas'], ['barra', 'Barra y discos'], ['kettlebell', 'Kettlebell'], ['bandas', 'Bandas'], ['dominadas', 'Barra de dominadas'], ['fitball', 'Fitball']] as [v, l]}<button class="chip" class:on={t.material.includes(v)} onclick={() => toggle(t.material, v)}>{l}</button>{/each}</div>
+      </div>
+    {/if}
+    <div class="col"><span class="etiqueta">¿Tienes alguna lesión, dolor o problema de salud?</span>
+      <p class="sec peq">Corazón, tensión, mareos, una enfermedad crónica, medicación, o una molestia en huesos o articulaciones.</p>
+      <div class="fila"><button class="chip" class:on={t.lesion === false} onclick={() => (t.lesion = false)}>No</button><button class="chip" class:on={t.lesion === true} onclick={() => (t.lesion = true)}>Sí</button></div>
+      {#if t.lesion}<p class="sec peq">Te llevo al test completo para que PARE lo tenga en cuenta (unos 4 minutos más).</p>{/if}
+    </div>
+
   {:else}
     <div class="col"><span class="etiqueta">¿Qué es lo que más te cuesta?</span>
       <div class="fila envolver">{#each [['cenas', 'Las cenas'], ['finde', 'Los fines de semana'], ['picoteo', 'El picoteo'], ['dulce', 'El dulce'], ['alcohol', 'El alcohol'], ['constancia', 'Ser constante entrenando']] as [v, l]}<button class="chip" class:on={t.cuesta.includes(v)} onclick={() => toggle(t.cuesta, v)}>{l}</button>{/each}</div>
@@ -251,7 +304,7 @@
   {/if}
 
   {#if t.paso === 0 && !valido && falta0.length}<p class="sec peq" style="margin:0">Falta: {falta0.join(', ')}.</p>{/if}
-  <button class="boton ancho" disabled={!valido} onclick={siguiente}>{pos < ORDEN.length - 1 ? 'Siguiente' : soloDieta ? 'Calcular mi dieta' : 'Ver mi plan'}</button>
+  <button class="boton ancho" disabled={!valido} onclick={siguiente}>{t.paso === 7 && t.lesion ? 'Ir al test completo' : pos < ORDEN.length - 1 ? 'Siguiente' : soloDieta ? 'Calcular mi dieta' : 'Ver mi plan'}</button>
 </div>
 
 <style>

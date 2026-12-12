@@ -20,7 +20,7 @@
   </div>
   <div class="col">
     <h1>Entrena, come y progresa con cabeza.</h1>
-    <p class="sec">Un test de 7 bloques y PARE te monta la rutina y la dieta. Después mandas tú.</p>
+    <p class="sec">Unas pocas preguntas, menos de un minuto, y PARE te monta la rutina y la dieta. Lo afinas cuando quieras; después mandas tú.</p>
   </div>
 
   <div class="tarjeta">
@@ -34,7 +34,7 @@
 
   <p class="sec peq privado">Todo se guarda en tu móvil. Solo sale si tú lo envías.</p>
 
-  <button class="boton ancho" onclick={() => (app.vista = { nombre: 'test' })}>Empezar</button>
+  <button class="boton ancho" onclick={() => (app.vista = { nombre: 'test', rapido: true })}>Empezar</button>
   <button class="boton sec2 ancho" onclick={() => entrada.click()}>Tengo un archivo PARE</button>
   <button class="enlace" style="align-self:center" onclick={() => (app.vista = { nombre: 'guia', acento: 'hoy' })}>¿Cómo funciona? Ver la guía</button>
   {#if !instalada()}<button class="enlace" style="align-self:center" onclick={() => (app.vista = { nombre: 'instalar', acento: 'hoy' })}>Instalarla como app en el móvil</button>{/if}

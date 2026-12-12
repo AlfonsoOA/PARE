@@ -86,6 +86,14 @@
     </div>
   {/if}
 
+  {#if d.perfil.testRapido && d.perfil.test && d.rutina && !app.sesionActiva && !(d.perfil.afinarPospuesto && d.perfil.afinarPospuesto > hoy)}
+    <div class="tarjeta">
+      <span class="etiqueta acento">Afina tu plan · 3 min</span>
+      <p class="peq">Tu plan salió del arranque rápido, con valores por defecto. Cuéntale a PARE tu salud, tu experiencia, cómo es tu día y cómo comes, y lo ajusta a ti.</p>
+      <div class="fila" style="gap:8px"><button class="boton" style="flex:1" onclick={() => (app.vista = { nombre: 'test', afinar: true })}>Afinar</button><button class="boton sec2" style="flex:1" onclick={() => { const f = new Date(); f.setDate(f.getDate() + 3); d.perfil.afinarPospuesto = f.toISOString().slice(0, 10); }}>Más tarde</button></div>
+    </div>
+  {/if}
+
   {#if !app.sesionActiva && encuestaPendiente(d)}
     <div class="tarjeta">
       <span class="etiqueta acento">Revisión quincenal</span>

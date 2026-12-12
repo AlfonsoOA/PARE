@@ -11,7 +11,9 @@
   const SECCIONES = [
     ['empezar', 'Empezar en 5 minutos', [
       'Instálala como app: en Android, abre el enlace en Chrome → menú ⋮ → «Instalar aplicación». En iPhone, en Safari → Compartir → «Añadir a pantalla de inicio». Si la abres desde WhatsApp o el lector de QR, pásala antes a Chrome o Safari.',
-      'Haz el test de inicio (unos 5 minutos): tus datos, molestias, objetivo, días de entreno y comidas. Con eso PARE te monta la rutina y la dieta.',
+      'Pulsa Empezar: dos pantallas (tus datos, objetivo, días, dónde entrenas y si tienes alguna lesión o problema de salud) y PARE te monta la rutina y la dieta con valores por defecto.',
+      'Después, en Hoy, la tarjeta «Afina tu plan (3 min)» completa el resto: salud, experiencia, tu día, comidas y lo que más te cuesta. PARE recalcula el plan y te lo enseña antes de cambiar nada.',
+      'Si marcas una lesión o un problema de salud, PARE te lleva directamente al test completo (unos 5 minutos), para tenerlo en cuenta desde el principio. Desde Yo → Repetir el test puedes hacerlo entero cuando quieras.',
       'En «Tu plan» ves la rutina, las calorías y el porqué de cada cosa. Pulsa Empezar y llegas a Hoy, tu pantalla de cada día.',
     ]],
     ['sesion', 'Entrenar: apuntar una sesión', [
