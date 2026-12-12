@@ -3505,14 +3505,14 @@
   },
   {
    "id_receta": "RE124",
-   "nombre_es": "Churros caseros de madre (por cada 10 cm)",
+   "nombre_es": "Churros caseros de MARE (por cada 10 cm)",
    "tipo": "plato",
    "porciones": 1,
    "momento": "desayuno;merienda",
    "tiempo_min": 15,
    "estilo": "española",
    "peso_final_g": 9,
-   "notas": "Calculado por cada tramo de 10 cm de churro fino. Si comes 20 cm, duplica la ración o los gramos en PARE.",
+   "notas": "Calculado por cada tramo de 10 cm de churro fino. Si comes 20 cm, duplica la ración o los gramos en PARE. Receta de MARE, la madre de Alfonso.",
    "pasos": "Masa densa: mezcla la harina de trigo, el agua y la sal trabajando bien hasta obtener una masa más firme y menos líquida que la de churrería tradicional. | Fritura: forma los churros (unos 1 cm de diámetro) y fríe en aceite de girasol caliente hasta dorar. | Porción: escurre muy bien sobre papel absorbente y mide tramos de 10 cm (1 unidad = 10 cm).",
    "etiquetas": [
     "vegano",
@@ -4374,14 +4374,14 @@
   },
   {
    "id_receta": "RE154",
-   "nombre_es": "Patata rellena (La Original, de Bujalance)",
+   "nombre_es": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
    "tipo": "plato",
    "porciones": 1,
    "momento": "comida;cena",
    "tiempo_min": 35,
    "estilo": "española",
    "peso_final_g": 260,
-   "notas": "Hacer el aliño de la carne la víspera intensifica el sabor; cantidades orientativas para 1 ración.",
+   "notas": "Hacer el aliño de la carne la víspera intensifica el sabor; cantidades orientativas para 1 ración. Receta de MARE, la madre de Alfonso.",
    "pasos": "Aliño previo: aliña la carne picada con ajo molido, perejil, nuez moscada, sal, pimienta molida y un poco de vino blanco; déjala reposar preferiblemente desde la noche anterior. | Patatas y relleno: pela las patatas, córtalas en rodajas ni muy finas ni muy gordas, fríelas ligeramente y, cuando estén algo frías, coloca carne sobre una rodaja y tapa con otra. | Rebozado y fritura: pasa cada patata rellena primero por harina, luego por huevo batido y por último por pan rallado, y fríe en aceite caliente hasta dorar.",
    "etiquetas": [
     "sin_lactosa"
@@ -4404,14 +4404,14 @@
   },
   {
    "id_receta": "RE155",
-   "nombre_es": "San Jacobos caseros de madre",
+   "nombre_es": "San Jacobos caseros (receta casera de MARE)",
    "tipo": "plato",
    "porciones": 1,
    "momento": "comida;cena",
    "tiempo_min": 20,
    "estilo": "española",
    "peso_final_g": 240,
-   "notas": "Doble rebozado con pan rallado en primer y último paso para sellar bien el queso al freír.",
+   "notas": "Doble rebozado con pan rallado en primer y último paso para sellar bien el queso al freír. Receta de MARE, la madre de Alfonso.",
    "pasos": "Relleno y doblado: estira un poco el filete de lomo, ponle una pizca de sal, coloca sobre la mitad del filete jamón de york y queso en lonchas, y dobla la otra mitad por encima. | Doble empanado y fritura: pasa primero por pan rallado, después por huevo batido y por último otra vez por pan rallado, y fríe en aceite caliente hasta dorar.",
    "etiquetas": [],
    "activo": "SI",
@@ -4432,14 +4432,14 @@
   },
   {
    "id_receta": "RE156",
-   "nombre_es": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
+   "nombre_es": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
    "tipo": "plato",
    "porciones": 1,
    "momento": "comida;cena",
    "tiempo_min": 20,
    "estilo": "española",
    "peso_final_g": 250,
-   "notas": "El tocino salado ya aporta salinidad, por lo que conviene moderar la sal añadida.",
+   "notas": "El tocino salado ya aporta salinidad, por lo que conviene moderar la sal añadida. Receta de MARE, la madre de Alfonso.",
    "pasos": "Relleno y enrollado: estira un poco los filetes de lomo, coloca encima una tira de jamón serrano y otra de tocino salado, y enróllalos como un rollo. | Doble empanado y fritura: pásalos primero por pan rallado, después por huevo batido y por último de nuevo por pan rallado, y fríe en aceite caliente hasta dorar.",
    "etiquetas": [
     "sin_lactosa"
@@ -7337,6 +7337,296 @@
    "peso_total_g": 2070,
    "alergenos": [],
    "coste_porcion": 0.37
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_es": "Gofres tradicionales de Lieja (MARE)",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 95,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Diluir bien la levadura fresca en los 150 ml de leche templada y añadir la vainilla y la canela. | En un cuenco amplio, poner la harina y la sal; hacer un hueco en el centro, incorporar los huevos, el azúcar moreno y la leche con la levadura, y amasar bien hasta integrar. | Cubrir el cuenco y dejar levar la masa en un lugar templado durante aproximadamente 1 hora hasta que suba. | Incorporar la mantequilla pomada y amasar bien hasta que se absorba por completo. | Añadir el azúcar perlado y volver a amasar suavemente para repartirlo por toda la masa. | Dividir en 8 porciones y cocinar en la gofrera caliente hasta que estén bien dorados y caramelizados por fuera.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.4 P · 1.7 HC · 1.6 G",
+   "kcal_porcion": 451,
+   "proteina_porcion": 9.1,
+   "hidratos_porcion": 67.3,
+   "grasa_porcion": 16,
+   "fibra_porcion": 2,
+   "peso_total_g": 1071,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.38
+  },
+  {
+   "id_receta": "RE257",
+   "nombre_es": "Galletas de mantequilla clásicas (MARE)",
+   "tipo": "lote",
+   "porciones": 16,
+   "momento": "desayuno;merienda;postre",
+   "tiempo_min": 37,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Mezclar la mantequilla ablandada con el azúcar hasta obtener una crema homogénea. | Añadir el huevo mediano e integrar muy bien en la mezcla. | Incorporar la mitad de la harina y mezclar; añadir después la otra mitad y terminar de unir hasta formar una masa lisa. | Formar una bola con la masa y meter 15 minutos en el congelador para que tome firmeza. | Precalentar el horno a 180 °C. Colocar la masa sobre papel de horno y estirarla con un rodillo hasta dejarla del grosor deseado. | Cortar las galletas con moldes o un vaso, disponerlas en la bandeja y hornear unos 10-12 minutos a 180 °C hasta que los bordes empiecen a dorarse ligeramente. Dejar enfriar sobre rejilla.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "16 porciones; cada una: 0.1 P · 0.4 HC · 0.7 G",
+   "kcal_porcion": 139,
+   "proteina_porcion": 2,
+   "hidratos_porcion": 16.8,
+   "grasa_porcion": 7,
+   "fibra_porcion": 0.4,
+   "peso_total_g": 510,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.11
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_es": "Bolitas de huevo, ajo y perejil (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "comida;cena",
+   "tiempo_min": 25,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. También se pueden servir en caldo o en salsa. El aceite cuenta entero: si escurres bien, son algo menos. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Batir los 3 huevos en un bol junto con la sal, el ajo muy picado, el perejil fresco picado y una pizca de levadura química o bicarbonato. | Ir incorporando pan rallado poco a poco mientras se mezcla hasta conseguir una masa moldeable que no se pegue en exceso a las manos. | Formar bolitas pequeñas con las manos. | Freír las bolitas en abundante aceite de oliva caliente hasta que estén bien doradas por fuera y esponjosas por dentro, y escurrir sobre papel absorbente (también pueden servirse después en caldo o salsa).",
+   "etiquetas": [
+    "vegetariano",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 0.3 P · 0.4 HC · 1.6 G",
+   "kcal_porcion": 237,
+   "proteina_porcion": 8.4,
+   "hidratos_porcion": 15.3,
+   "grasa_porcion": 15.6,
+   "fibra_porcion": 1,
+   "peso_total_g": 314,
+   "alergenos": [
+    "gluten",
+    "huevo"
+   ],
+   "coste_porcion": 0.36
+  },
+  {
+   "id_receta": "RE259",
+   "nombre_es": "Brazo de gitano frío de galleta y chocolate (MARE)",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "merienda;postre",
+   "tiempo_min": 35,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Triturar o moler las galletas hasta reducirlas a polvo fino y mezclarlas con la mantequilla derretida, amasando bien con las manos hasta obtener una pasta compacta y manejable. | Colocar la masa sobre una lámina de papel de horno y estirarla con un rodillo formando un rectángulo uniforme. | Preparar en un cazo un chocolate a la taza espeso cociendo la leche con el chocolate en polvo sin dejar de remover hasta que espese, y dejar templar. | Extender el chocolate espeso por encima de la plancha de galleta y enrollar con cuidado ayudándose del propio papel de horno para darle forma de brazo de gitano. | Envolver bien con el papel y refrigerar en la nevera unas horas hasta que endurezca antes de cortar en rodajas.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.2 P · 1.1 HC · 2.3 G",
+   "kcal_porcion": 416,
+   "proteina_porcion": 5.1,
+   "hidratos_porcion": 44.6,
+   "grasa_porcion": 23.4,
+   "fibra_porcion": 2,
+   "peso_total_g": 880,
+   "alergenos": [
+    "gluten",
+    "leche"
+   ],
+   "coste_porcion": 0.44
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_es": "Magdalenas de yogur y limón (MARE)",
+   "tipo": "lote",
+   "porciones": 8,
+   "momento": "desayuno;merienda",
+   "tiempo_min": 40,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Precalentar el horno a 180 °C y preparar moldes de magdalena (con cápsulas de papel). | Batir los huevos con el azúcar hasta integrar. | Añadir el yogur o kéfir, la ralladura de limón y el aroma de limón y mezclar bien. | Incorporar el aceite de oliva suave vertiéndolo desde el borde del recipiente mientras se mezcla. | Tamizar la harina con levadura e ir añadiéndola poco a poco batiendo a baja velocidad hasta obtener una masa homogénea. | Verter la masa en los moldes llenando solo unos 3/4 de su capacidad y espolvorear un poco de azúcar por encima. | Hornear a 180 °C durante 20-30 minutos hasta que estén doradas y subidas.",
+   "etiquetas": [
+    "vegetariano"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "8 porciones; cada una: 0.2 P · 0.9 HC · 0.8 G",
+   "kcal_porcion": 231,
+   "proteina_porcion": 5.1,
+   "hidratos_porcion": 35.1,
+   "grasa_porcion": 7.9,
+   "fibra_porcion": 0.6,
+   "peso_total_g": 670,
+   "alergenos": [
+    "gluten",
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.26
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_es": "Lentejas caseras de la Isabel (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "comida;cena",
+   "tiempo_min": 95,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Mejor de un día para otro. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Poner las lentejas en remojo con agua desde el día anterior (para lavarlas y ablandarlas). | Colocar las lentejas en la olla junto con los dientes de ajo, la cebolla entera (con una raya a medio hacer), las tiras de pimiento verde y cubrir con agua fría. | Poner a fuego lento e ir añadiendo agua fría si hace falta. | Cuando empiecen a hervir, añadir un chorreón de aceite de oliva virgen extra en crudo y pasar a fuego medio. | Tras unos 15 minutos hirviendo, incorporar el chorizo, la zanahoria, la patata y los trozos de calabaza o acelgas. | Mantener a fuego medio durante aproximadamente 1 hora, removiendo de vez en cuando y añadiendo agua fría si lo pide hasta que todo esté tierno. | Casi al apartar, añadir un poco de colorante y rectificar de sal al gusto.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 1.1 P · 1.5 HC · 2 G",
+   "kcal_porcion": 561,
+   "proteina_porcion": 27.1,
+   "hidratos_porcion": 58.7,
+   "grasa_porcion": 20.4,
+   "fibra_porcion": 11.6,
+   "peso_total_g": 1152,
+   "alergenos": [],
+   "coste_porcion": 0.87
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_es": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "comida;cena",
+   "tiempo_min": 65,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Triturar en crudo con batidora la cebolla, los ajos, el pimiento verde y el tomate junto con el vino blanco. | Poner la carne en la olla con el aceite de oliva, sal y pimienta, y marear hasta marcarla; añadir el triturado del paso 1 y seguir mareando (ajustando si hiciera falta algo de vino). | Incorporar las patatas y las zanahorias troceadas y marear brevemente junto con lo anterior. | Cubrir las patatas con agua, tapar la olla y cocer unos 20 minutos (o si no se tapa, hervir a fuego medio hasta que estén tiernas, añadiendo agua caliente si hiciera falta). | Comprobar pinchando las patatas que estén tiernas y ajustar de sazón antes de servir.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 1 P · 1.2 HC · 1.9 G",
+   "kcal_porcion": 497,
+   "proteina_porcion": 25.4,
+   "hidratos_porcion": 48.6,
+   "grasa_porcion": 19.2,
+   "fibra_porcion": 5.6,
+   "peso_total_g": 1965,
+   "alergenos": [
+    "sulfitos"
+   ],
+   "coste_porcion": 1.36
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_es": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "comida;cena",
+   "tiempo_min": 210,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Se pueden apartar 2 vasos de garbanzos o de caldo para otro día. Los huesos cuentan solo lo que sueltan al caldo (estimado). Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Poner los garbanzos en remojo con sal y un chorrito de agua desde el día anterior. | Poner agua sola a hervir en la olla; cuando hierva, escurrir el agua de remojo y lavar los garbanzos con agua hirviendo (con una poca). | Incorporar los garbanzos a la olla con el agua caliente del paso anterior. | Lavar con el mismo agua caliente anterior los huesos (jamón, blanco salado y añejo) y la carne (pavo o pollo, añadiendo el pollo más tarde para que no se deshaga si es pollo), e incorporarlos a la olla. | Cocer a fuego lento/medio un buen rato, hasta unas 3 horas (tapada unos 20 minutos en el tramo final), hasta que el caldo esté blanquito y los garbanzos estén tiernos. | Cuando estén casi tiernos, añadir la verdura troceada (zanahoria, patatas y habichuelas) y hervir unos 20 minutos hasta que esté tierna. Rectificar de sal al final (se pueden separar 2 vasos de garbanzos o caldo para hacer cocido para dos veces).",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 1.3 P · 1.3 HC · 1.4 G",
+   "kcal_porcion": 506,
+   "proteina_porcion": 33.4,
+   "hidratos_porcion": 53.2,
+   "grasa_porcion": 13.6,
+   "fibra_porcion": 12.9,
+   "peso_total_g": 1434,
+   "alergenos": [],
+   "coste_porcion": 1.14
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_es": "Mousse de limón casera (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "postre;merienda",
+   "tiempo_min": 30,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Lleva gelatina: no es vegetariana (con agar-agar, sí). Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Calentar al baño María (o con un poco de agua) la piel de los limones junto con 2 cucharadas del azúcar durante unos 5-7 minutos. | Exprimir los 5 limones para obtener el zumo. | Mezclar el zumo de limón con la leche condensada batida, incorporar la gelatina previamente hidratada/diluida, las 2 yemas de huevo y el yogur hasta integrar. | Montar las claras a punto de nieve y añadir el resto de la mezcla suavemente y con cuidado de forma envolvente. | Repartir en los envases elegidos y llevar al frigorífico hasta que enfríe y cuaje.",
+   "etiquetas": [
+    "sin_gluten"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 0.5 P · 0.9 HC · 1 G",
+   "kcal_porcion": 277,
+   "proteina_porcion": 13.4,
+   "hidratos_porcion": 34.1,
+   "grasa_porcion": 10.2,
+   "fibra_porcion": 0.1,
+   "peso_total_g": 715,
+   "alergenos": [
+    "huevo",
+    "leche"
+   ],
+   "coste_porcion": 0.7
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_es": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "tipo": "lote",
+   "porciones": 4,
+   "momento": "comida;cena",
+   "tiempo_min": 50,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Receta de MARE, la madre de Alfonso. Etiquetas: MARE, tradicional, casera.",
+   "pasos": "Freír el ajo, la cebolla y el tomate en el perol y pasarlos por el mortero con un poco de vino blanco. | En el perol, con el mismo aceite, freír el pimiento rojo y el pimiento verde y pasarlos también por el mortero junto con el ajo, la cebolla y el tomate. | Volver a llevar la majada/mezcla al perol junto con la carne y marear hasta que la carne esté hecha. | Cubrir todo con agua y llevar a ebullición. | Cuando lleve hirviendo unos 5-7 minutos, añadir el arroz (unos 2 puñados por persona). | Dejar cocer unos 20 minutos (o hasta que el arroz esté tierno y quede al gusto de caldo).",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "4 porciones; cada una: 1 P · 1.7 HC · 2.1 G",
+   "kcal_porcion": 596,
+   "proteina_porcion": 25.1,
+   "hidratos_porcion": 69.6,
+   "grasa_porcion": 21.4,
+   "fibra_porcion": 1.3,
+   "peso_total_g": 1188,
+   "alergenos": [
+    "sulfitos"
+   ],
+   "coste_porcion": 1.16
   }
  ],
  "receta_ingredientes": [
@@ -15063,42 +15353,6 @@
    "nota": "gruesa"
   },
   {
-   "id_receta": "RE124",
-   "nombre_receta": "Churros caseros de madre (por cada 10 cm)",
-   "orden": 1,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 7,
-   "nota": null
-  },
-  {
-   "id_receta": "RE124",
-   "nombre_receta": "Churros caseros de madre (por cada 10 cm)",
-   "orden": 2,
-   "id_alimento": "AL0200",
-   "nombre_alimento": "Agua",
-   "gramos": 6,
-   "nota": null
-  },
-  {
-   "id_receta": "RE124",
-   "nombre_receta": "Churros caseros de madre (por cada 10 cm)",
-   "orden": 3,
-   "id_alimento": "AL0157",
-   "nombre_alimento": "Aceite de girasol",
-   "gramos": 2,
-   "nota": "masa más densa que la de churrería; bien escurrido"
-  },
-  {
-   "id_receta": "RE124",
-   "nombre_receta": "Churros caseros de madre (por cada 10 cm)",
-   "orden": 4,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 0.5,
-   "nota": null
-  },
-  {
    "id_receta": "RE125",
    "nombre_receta": "Tortilla francesa de 2 huevos",
    "orden": 1,
@@ -18148,240 +18402,6 @@
    "nombre_alimento": "Aceite de oliva virgen extra",
    "gramos": 30,
    "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 1,
-   "id_alimento": "AL0017",
-   "nombre_alimento": "Carne picada de cerdo",
-   "gramos": 120,
-   "nota": "o la carne picada preferida, aliñada la noche anterior"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 2,
-   "id_alimento": "AL0084",
-   "nombre_alimento": "Patata",
-   "gramos": 150,
-   "nota": "en rodajas ni muy finas ni muy gordas"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 3,
-   "id_alimento": "AL0141",
-   "nombre_alimento": "Ajo",
-   "gramos": 4,
-   "nota": "ajo molido o picado"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 4,
-   "id_alimento": "AL0225",
-   "nombre_alimento": "Perejil o cilantro fresco",
-   "gramos": 3,
-   "nota": "perejil"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 5,
-   "id_alimento": "AL0274",
-   "nombre_alimento": "Nuez moscada molida",
-   "gramos": 0.5,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 6,
-   "id_alimento": "AL0229",
-   "nombre_alimento": "Pimienta negra molida",
-   "gramos": 1,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 7,
-   "id_alimento": "AL0228",
-   "nombre_alimento": "Vino blanco seco",
-   "gramos": 20,
-   "nota": null
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 8,
-   "id_alimento": "AL0076",
-   "nombre_alimento": "Harina de trigo",
-   "gramos": 25,
-   "nota": "para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 9,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 40,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 10,
-   "id_alimento": "AL0270",
-   "nombre_alimento": "Pan rallado",
-   "gramos": 25,
-   "nota": "pan rallado para rebozar"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 11,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "parte en prefritura de rodajas + fritura final escurrida"
-  },
-  {
-   "id_receta": "RE154",
-   "nombre_receta": "Patata rellena (La Original, de Bujalance)",
-   "orden": 12,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 2,
-   "nota": null
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 140,
-   "nota": "filetes estirados un poco"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 2,
-   "id_alimento": "AL0022",
-   "nombre_alimento": "Jamón cocido extra (96 % magro)",
-   "gramos": 40,
-   "nota": "jamón de york en lonchas"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 3,
-   "id_alimento": "AL0057",
-   "nombre_alimento": "Queso cheddar (curado)",
-   "gramos": 35,
-   "nota": "queso en lonchas fundente"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 45,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 5,
-   "id_alimento": "AL0270",
-   "nombre_alimento": "Pan rallado",
-   "gramos": 50,
-   "nota": "pan rallado para doble rebozado"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 6,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE155",
-   "nombre_receta": "San Jacobos caseros de madre",
-   "orden": 7,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 1.5,
-   "nota": null
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 1,
-   "id_alimento": "AL0015",
-   "nombre_alimento": "Cerdo, cinta de lomo",
-   "gramos": 140,
-   "nota": "filetes estirados un poco"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 2,
-   "id_alimento": "AL0193",
-   "nombre_alimento": "Jamón serrano",
-   "gramos": 40,
-   "nota": "en tira"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 3,
-   "id_alimento": "AL0261",
-   "nombre_alimento": "Tocino de cerdo",
-   "gramos": 30,
-   "nota": "en tira, salado"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 4,
-   "id_alimento": "AL0042",
-   "nombre_alimento": "Huevo entero",
-   "gramos": 45,
-   "nota": "batido para rebozar"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 5,
-   "id_alimento": "AL0270",
-   "nombre_alimento": "Pan rallado",
-   "gramos": 50,
-   "nota": "pan rallado para doble rebozado"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 6,
-   "id_alimento": "AL0156",
-   "nombre_alimento": "Aceite de oliva virgen extra",
-   "gramos": 15,
-   "nota": "absorbido en fritura"
-  },
-  {
-   "id_receta": "RE156",
-   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de madre)",
-   "orden": 7,
-   "id_alimento": "AL0201",
-   "nombre_alimento": "Sal",
-   "gramos": 1,
-   "nota": "moderada, el tocino y el jamón ya aportan sal"
   },
   {
    "id_receta": "RE179",
@@ -21982,6 +22002,1014 @@
    "nombre_alimento": "Agua",
    "gramos": 450,
    "nota": "mineral"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 420,
+   "nota": null
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 120,
+   "nota": "2 unidades"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 150,
+   "nota": "templada"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0317",
+   "nombre_alimento": "Levadura fresca de panadería",
+   "gramos": 25,
+   "nota": null
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 125,
+   "nota": "pomada"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0178",
+   "nombre_alimento": "Azúcar",
+   "gramos": 185,
+   "nota": "perlado"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0319",
+   "nombre_alimento": "Azúcar moreno",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 2,
+   "nota": "una pizca"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 9,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 2,
+   "nota": "una pizca"
+  },
+  {
+   "id_receta": "RE256",
+   "nombre_receta": "Gofres tradicionales de Lieja (MARE)",
+   "orden": 10,
+   "id_alimento": "AL0202",
+   "nombre_alimento": "Canela molida",
+   "gramos": 2,
+   "nota": "una pizca"
+  },
+  {
+   "id_receta": "RE257",
+   "nombre_receta": "Galletas de mantequilla clásicas (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 60,
+   "nota": "1 unidad mediana"
+  },
+  {
+   "id_receta": "RE257",
+   "nombre_receta": "Galletas de mantequilla clásicas (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE257",
+   "nombre_receta": "Galletas de mantequilla clásicas (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 125,
+   "nota": "a temperatura ambiente"
+  },
+  {
+   "id_receta": "RE257",
+   "nombre_receta": "Galletas de mantequilla clásicas (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0178",
+   "nombre_alimento": "Azúcar",
+   "gramos": 125,
+   "nota": null
+  },
+  {
+   "id_receta": "RE259",
+   "nombre_receta": "Brazo de gitano frío de galleta y chocolate (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0280",
+   "nombre_alimento": "Galletas María",
+   "gramos": 400,
+   "nota": "molidas"
+  },
+  {
+   "id_receta": "RE259",
+   "nombre_receta": "Brazo de gitano frío de galleta y chocolate (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0062",
+   "nombre_alimento": "Mantequilla",
+   "gramos": 150,
+   "nota": "derretida"
+  },
+  {
+   "id_receta": "RE259",
+   "nombre_receta": "Brazo de gitano frío de galleta y chocolate (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0048",
+   "nombre_alimento": "Leche entera",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE259",
+   "nombre_receta": "Brazo de gitano frío de galleta y chocolate (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0320",
+   "nombre_alimento": "Chocolate a la taza en polvo",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 160,
+   "nota": "con levadura, bizcochona, bizcochona"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 120,
+   "nota": "2 unidades"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0178",
+   "nombre_alimento": "Azúcar",
+   "gramos": 140,
+   "nota": null
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0050",
+   "nombre_alimento": "Yogur natural entero",
+   "gramos": 175,
+   "nota": "o kéfir"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 40,
+   "nota": "suave"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0203",
+   "nombre_alimento": "Zumo de limón",
+   "gramos": 15,
+   "nota": "ralladura, 1 cucharada"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0204",
+   "nombre_alimento": "Aroma de vainilla",
+   "gramos": 5,
+   "nota": "aroma de limón, 1 cucharada"
+  },
+  {
+   "id_receta": "RE260",
+   "nombre_receta": "Magdalenas de yogur y limón (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0178",
+   "nombre_alimento": "Azúcar",
+   "gramos": 15,
+   "nota": "para espolvorear por encima"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0088",
+   "nombre_alimento": "Lentejas",
+   "gramos": 320,
+   "nota": null
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 150,
+   "nota": "1 unidad"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 15,
+   "nota": "3-4 dientes"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0135",
+   "nombre_alimento": "Pimiento verde",
+   "gramos": 80,
+   "nota": "2-3 tiras"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0024",
+   "nombre_alimento": "Chorizo de cerdo, cocinado",
+   "gramos": 120,
+   "nota": "de guiso"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 120,
+   "nota": null
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 200,
+   "nota": null
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0133",
+   "nombre_alimento": "Calabaza",
+   "gramos": 100,
+   "nota": "o acelgas"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 9,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 40,
+   "nota": "en crudo"
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 10,
+   "id_alimento": "AL0321",
+   "nombre_alimento": "Colorante alimentario",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE261",
+   "nombre_receta": "Lentejas caseras de la Isabel (MARE)",
+   "orden": 11,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 4,
+   "nota": null
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 1000,
+   "nota": null
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0002",
+   "nombre_alimento": "Muslo de pollo deshuesado sin piel",
+   "gramos": 400,
+   "nota": "o la carne que uses, pollo u otra al gusto"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 150,
+   "nota": "2 unidades"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 120,
+   "nota": "1 unidad"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 10,
+   "nota": "2-3 dientes"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0135",
+   "nombre_alimento": "Pimiento verde",
+   "gramos": 60,
+   "nota": "1 unidad"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 100,
+   "nota": "1 unidad"
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 9,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 40,
+   "nota": null
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 10,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE262",
+   "nombre_receta": "Estofado de patatas con carne y zanahoria de la Isabel (MARE)",
+   "orden": 11,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0089",
+   "nombre_alimento": "Garbanzos",
+   "gramos": 320,
+   "nota": null
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0002",
+   "nombre_alimento": "Muslo de pollo deshuesado sin piel",
+   "gramos": 200,
+   "nota": "pavo o pollo, pavo o pollo, el pollo sin echar desde el principio"
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0322",
+   "nombre_alimento": "Huesos para caldo",
+   "gramos": 120,
+   "nota": "de jamón"
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0322",
+   "nombre_alimento": "Huesos para caldo",
+   "gramos": 120,
+   "nota": "blanco salado"
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0322",
+   "nombre_alimento": "Huesos para caldo",
+   "gramos": 120,
+   "nota": "añejo"
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0139",
+   "nombre_alimento": "Zanahoria",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 250,
+   "nota": null
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0130",
+   "nombre_alimento": "Judías verdes",
+   "gramos": 150,
+   "nota": "habichuelas, habichuelas"
+  },
+  {
+   "id_receta": "RE263",
+   "nombre_receta": "Cocido tradicional de garbanzos de la Isabel (MARE)",
+   "orden": 9,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 4,
+   "nota": null
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0050",
+   "nombre_alimento": "Yogur natural entero",
+   "gramos": 125,
+   "nota": null
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0318",
+   "nombre_alimento": "Leche condensada",
+   "gramos": 125,
+   "nota": null
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0203",
+   "nombre_alimento": "Zumo de limón",
+   "gramos": 120,
+   "nota": "unos 5 limones"
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0178",
+   "nombre_alimento": "Azúcar",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 240,
+   "nota": "4 unidades, separadas yemas y claras"
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0243",
+   "nombre_alimento": "Gelatina neutra en polvo",
+   "gramos": 10,
+   "nota": "en polvo o láminas"
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0203",
+   "nombre_alimento": "Zumo de limón",
+   "gramos": 15,
+   "nota": "piel, solo la parte amarilla, solo parte amarilla"
+  },
+  {
+   "id_receta": "RE264",
+   "nombre_receta": "Mousse de limón casera (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0200",
+   "nombre_alimento": "Agua",
+   "gramos": 30,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0065",
+   "nombre_alimento": "Arroz blanco",
+   "gramos": 320,
+   "nota": "unos 2 puñados por persona"
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0002",
+   "nombre_alimento": "Muslo de pollo deshuesado sin piel",
+   "gramos": 400,
+   "nota": "o conejo o cerdo, al gusto"
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0140",
+   "nombre_alimento": "Cebolla",
+   "gramos": 100,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 15,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0136",
+   "nombre_alimento": "Tomate",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0134",
+   "nombre_alimento": "Pimiento rojo",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0135",
+   "nombre_alimento": "Pimiento verde",
+   "gramos": 80,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 8,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 60,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 9,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 50,
+   "nota": null
+  },
+  {
+   "id_receta": "RE265",
+   "nombre_receta": "Arroz de perol con carne y verduras de la Isabel (MARE)",
+   "orden": 10,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 3,
+   "nota": null
+  },
+  {
+   "id_receta": "RE124",
+   "nombre_receta": "Churros caseros de MARE (por cada 10 cm)",
+   "orden": 1,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 7,
+   "nota": null
+  },
+  {
+   "id_receta": "RE124",
+   "nombre_receta": "Churros caseros de MARE (por cada 10 cm)",
+   "orden": 2,
+   "id_alimento": "AL0200",
+   "nombre_alimento": "Agua",
+   "gramos": 6,
+   "nota": null
+  },
+  {
+   "id_receta": "RE124",
+   "nombre_receta": "Churros caseros de MARE (por cada 10 cm)",
+   "orden": 3,
+   "id_alimento": "AL0157",
+   "nombre_alimento": "Aceite de girasol",
+   "gramos": 2,
+   "nota": "masa más densa que la de churrería; bien escurrido"
+  },
+  {
+   "id_receta": "RE124",
+   "nombre_receta": "Churros caseros de MARE (por cada 10 cm)",
+   "orden": 4,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 0.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 1,
+   "id_alimento": "AL0017",
+   "nombre_alimento": "Carne picada de cerdo",
+   "gramos": 120,
+   "nota": "o la carne picada preferida, aliñada la noche anterior"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 2,
+   "id_alimento": "AL0084",
+   "nombre_alimento": "Patata",
+   "gramos": 150,
+   "nota": "en rodajas ni muy finas ni muy gordas"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 3,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 4,
+   "nota": "ajo molido o picado"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 4,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 3,
+   "nota": "perejil"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 5,
+   "id_alimento": "AL0274",
+   "nombre_alimento": "Nuez moscada molida",
+   "gramos": 0.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 6,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 7,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 20,
+   "nota": null
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 8,
+   "id_alimento": "AL0076",
+   "nombre_alimento": "Harina de trigo",
+   "gramos": 25,
+   "nota": "para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 9,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 40,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 10,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 25,
+   "nota": "pan rallado para rebozar"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 11,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "parte en prefritura de rodajas + fritura final escurrida"
+  },
+  {
+   "id_receta": "RE154",
+   "nombre_receta": "Patata rellena (La Original, de Bujalance - receta casera de MARE)",
+   "orden": 12,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 140,
+   "nota": "filetes estirados un poco"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 2,
+   "id_alimento": "AL0022",
+   "nombre_alimento": "Jamón cocido extra (96 % magro)",
+   "gramos": 40,
+   "nota": "jamón de york en lonchas"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 3,
+   "id_alimento": "AL0057",
+   "nombre_alimento": "Queso cheddar (curado)",
+   "gramos": 35,
+   "nota": "queso en lonchas fundente"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 45,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 5,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 50,
+   "nota": "pan rallado para doble rebozado"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE155",
+   "nombre_receta": "San Jacobos caseros (receta casera de MARE)",
+   "orden": 7,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 1,
+   "id_alimento": "AL0015",
+   "nombre_alimento": "Cerdo, cinta de lomo",
+   "gramos": 140,
+   "nota": "filetes estirados un poco"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 2,
+   "id_alimento": "AL0193",
+   "nombre_alimento": "Jamón serrano",
+   "gramos": 40,
+   "nota": "en tira"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 3,
+   "id_alimento": "AL0261",
+   "nombre_alimento": "Tocino de cerdo",
+   "gramos": 30,
+   "nota": "en tira, salado"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 4,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 45,
+   "nota": "batido para rebozar"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 5,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 50,
+   "nota": "pan rallado para doble rebozado"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 15,
+   "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE156",
+   "nombre_receta": "Flamenquín (El Original, de Bujalance - receta casera de MARE)",
+   "orden": 7,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1,
+   "nota": "moderada, el tocino y el jamón ya aportan sal"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 1,
+   "id_alimento": "AL0042",
+   "nombre_alimento": "Huevo entero",
+   "gramos": 180,
+   "nota": "3 unidades"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 2,
+   "id_alimento": "AL0270",
+   "nombre_alimento": "Pan rallado",
+   "gramos": 80,
+   "nota": "aproximadamente, el que admita"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 3,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 5,
+   "nota": "1-2 dientes picados"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 4,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 5,
+   "nota": "perejil, picado"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 5,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 2,
+   "nota": null
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 6,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 40,
+   "nota": "para freír"
+  },
+  {
+   "id_receta": "RE258",
+   "nombre_receta": "Bolitas de huevo, ajo y perejil (MARE)",
+   "orden": 7,
+   "id_alimento": "AL0199",
+   "nombre_alimento": "Levadura química (impulsor)",
+   "gramos": 2,
+   "nota": "una pizca"
   }
  ]
 }
