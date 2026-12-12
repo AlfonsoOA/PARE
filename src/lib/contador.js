@@ -37,3 +37,6 @@ export function contarArranque() {
   const s = semanaISO();
   if (marca('semana') !== s) { contar('activo-semana'); marcar('semana', s); }
 }
+
+/** Un evento suelto, una sola vez por móvil (p. ej. «vio el aviso de instalar»). */
+export function contarUnaVez(evento) { if (!marca(evento)) { contar(evento); marcar(evento); } }

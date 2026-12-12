@@ -1,4 +1,5 @@
 <script>
+  import BannerInstalar from '../componentes/BannerInstalar.svelte';
   import { app } from '../lib/estado.svelte.js';
   import { abrirArchivo } from '../lib/archivo.js';
   import Logo from '../componentes/Logo.svelte';
@@ -12,6 +13,7 @@
 </script>
 
 <div class="pantalla bienvenida">
+  <BannerInstalar />
   <div class="marca">
     <Logo tam={150} />
     <p class="lema">EARN YOUR REWARD</p>

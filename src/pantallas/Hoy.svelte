@@ -1,4 +1,5 @@
 <script>
+  import BannerInstalar from '../componentes/BannerInstalar.svelte';
   import PorQue from '../componentes/PorQue.svelte';
   import { resumenWod } from '../lib/wods.js';
   import { app, ir, hoyISO, aviso } from '../lib/estado.svelte.js';
@@ -56,6 +57,7 @@
 </script>
 
 <div class="pantalla">
+  <BannerInstalar />
   <div class="cabecera">
     <h1>Hoy</h1>
     <span class="sec peq">{fmtFecha(hoy, true)}</span>
