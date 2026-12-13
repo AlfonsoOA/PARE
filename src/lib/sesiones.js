@@ -86,7 +86,57 @@ export function sesionEsquivada(d = app.datos) {
       const nombre = /pierna/i.test(s.nombre) ? 'la pierna' : `«${s.nombre}»`;
       const ella = /pierna/i.test(s.nombre) ? ' Ella no se olvida de ti.' : '';
       const tiempo = dias != null && dias >= 14 ? `${Math.floor(dias / 7)} semanas` : `${n} veces seguidas`;
-      return { id: `esquiva-${s.id}-${n}`, texto: `Llevas ${tiempo} esquivando ${nombre}.${ella}` };
+      return { id: `esquiva-${s.id}-${n}`, texto: `Llevas ${tiempo} esquivando ${nombre}.${ella}`, pierna: esPierna(s) };
+    }
+  }
+  return null;
+}
+
+// ---------- Patas de flamenco ----------
+// Días de pierna: los que se llaman «pierna» o en los que al menos la mitad de los ejercicios son de pierna.
+const esPierna = (s) => s?.tipo !== 'wod' && (/pierna/i.test(s?.nombre || '') || esDiaPierna(s?.items));
+const dePierna = (id) => (ej(id)?.gp || []).includes('piernas');
+/** Series de pierna hechas en una sesión guardada frente a las que pedía su día de la rutina. */
+function seriesPierna(ses, dia) {
+  const plan = (dia?.items || []).filter((it) => dePierna(it.ej)).reduce((a, it) => a + (+it.series || 0), 0);
+  const hechas = (ses.ejercicios || []).filter((x) => dePierna(x.ej)).reduce((a, x) => a + x.series.filter((z) => z.hecha).length, 0);
+  return { plan, hechas };
+}
+/**
+ * El flamenco sale si: (1) dos días de pierna seguidos esquivados; (2) los dos últimos días de pierna,
+ * a medias (menos del 60 % de las series de pierna previstas); (3) con dos o más días de pierna en la rutina,
+ * en las últimas 4 semanas uno se hace y otro casi nunca (≤1 vez frente a ≥3).
+ */
+export function patasDeFlamenco(d = app.datos) {
+  const r = d.rutina;
+  const dias = (r?.sesiones || []).filter(esPierna);
+  if (!dias.length) return null;
+  const hoy = hoyISO();
+  const semana = (() => { const f = new Date(hoy); f.setDate(f.getDate() - ((f.getDay() + 6) % 7)); return f.toISOString().slice(0, 10); })();
+  // 1. Esquivados seguidos
+  for (const s of dias) {
+    const n = d.secuencia?.saltos?.[s.id] || 0;
+    if (n >= 2) return { id: `flamenco-salta-${s.id}-${n}`, motivo: 'salta', sesionId: s.id, texto: `Te has saltado «${s.nombre}» ${n} veces seguidas.` };
+  }
+  // 2. Los dos últimos días de pierna, a medias
+  const ids = new Set(dias.map((s) => s.id));
+  const hechasPierna = d.sesiones.filter((x) => ids.has(x.sesionId) && x.tipo !== 'carrera');
+  const ult = hechasPierna.slice(-2).map((x) => ({ x, ...seriesPierna(x, dias.find((s) => s.id === x.sesionId)) }));
+  if (ult.length === 2 && ult.every((u) => u.plan >= 4 && u.hechas < 0.6 * u.plan)) {
+    const h = ult.reduce((a, u) => a + u.hechas, 0), p = ult.reduce((a, u) => a + u.plan, 0);
+    return { id: `flamenco-medias-${ult[1].x.fecha}`, motivo: 'medias', texto: `Tus dos últimos días de pierna se quedaron a medias: ${h} de ${p} series de pierna.` };
+  }
+  // 3. Uno de los días de pierna, siempre el que cae
+  if (dias.length >= 2) {
+    const desde = new Date(hoy); desde.setDate(desde.getDate() - 28);
+    const recientes = d.sesiones.filter((x) => new Date(x.fecha) >= desde && x.tipo !== 'carrera');
+    if (recientes.length >= 6) {
+      const cuenta = dias.map((s) => ({ s, n: recientes.filter((x) => x.sesionId === s.id).length }));
+      const max = cuenta.reduce((a, c) => (c.n > a.n ? c : a));
+      const min = cuenta.reduce((a, c) => (c.n < a.n ? c : a));
+      if (max.n >= 3 && min.n <= 1) {
+        return { id: `flamenco-siempre-${min.s.id}-${semana}`, motivo: 'siempre', sesionId: min.s.id, texto: `En 4 semanas: «${max.s.nombre}» ${max.n} veces y «${min.s.nombre}» ${min.n === 0 ? 'ninguna' : 'una'}. Siempre cae el mismo día de pierna.` };
+      }
     }
   }
   return null;

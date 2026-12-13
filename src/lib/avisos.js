@@ -2,7 +2,7 @@
 import { app, hoyISO } from './estado.svelte.js';
 import { ej, GRUPOS, NOMBRE_GRUPO } from './catalogo.js';
 import { esMovilidad, estadoEjercicio, historialEjercicio, volumenPlanificado, banda, deltoidesPlanificado, MIN_CABEZA } from './entreno.js';
-import { sesionEsquivada, pesoEnFecha, diasSinEntrenar } from './sesiones.js';
+import { sesionEsquivada, pesoEnFecha, diasSinEntrenar, patasDeFlamenco } from './sesiones.js';
 
 export function estadosEjercicios(d = app.datos) {
   const ids = new Set(d.rutina?.sesiones.flatMap((s) => s.items.map((i) => i.ej)) ?? []);
@@ -20,8 +20,10 @@ export function avisosDeHoy() {
   const d = app.datos;
   const out = [];
   if (d.cambiosPropuestos) out.push({ id: 'cambios', tipo: 'accion', texto: d.cambiosPropuestos.compartida ? 'Tienes una rutina compartida pendiente de abrir.' : 'Tu entrenador te propone cambios.', accion: { nombre: 'cambios' } });
+  const flamenco = patasDeFlamenco(d);
+  if (flamenco) out.push({ ...flamenco, tipo: 'flamenco' });
   const esq = sesionEsquivada(d);
-  if (esq) out.push({ ...esq, tipo: 'pique' });
+  if (esq && !(esq.pierna && flamenco)) out.push({ ...esq, tipo: 'pique' });
   const dias = diasSinEntrenar(d);
   if (dias != null && dias >= 7 && d.rutina && ((d.secuencia.pendientes?.length ?? 0) > 0 || d.secuencia.siguiente)) {
     out.push({ id: `retomar-${d.sesiones.at(-1).fecha}`, tipo: 'retomar', texto: `Llevas ${dias} días sin entrenar. ¿Retomamos la rutina desde el principio?` });

@@ -87,6 +87,7 @@
       'Pésate 1-2 veces por semana, en ayunas: toca la tarjeta del peso en Hoy.',
       'Progreso → Ejercicios: si cada ejercicio progresa, está estable o estancado, con su gráfica y tus récords. También desde el propio ejercicio, con «Mi progreso».',
       'Progreso → Volumen: las series por grupo muscular de la semana, frente a la banda recomendada.',
+      'Si esquivas la pierna, en Hoy aparece el flamenco: dos días de pierna seguidos saltados, los dos últimos hechos a medias (menos del 60 % de las series de pierna) o, si tu rutina tiene dos días de pierna, uno que casi nunca haces en 4 semanas. «Hoy, pierna» te pone ese día; la × lo quita hasta que vuelva a pasar.',
       'Al anotar el peso, en «Más medidas» puedes apuntar cadera, pecho, brazo, muslo y lo que da tu báscula (grasa, músculo, visceral). Salen en Progreso → Cuerpo → Otras medidas, junto con la grasa estimada con cintura y cuello.',
       'Progreso → Cuerpo: peso, cintura y «La báscula frente a lo que comes», que compara lo que deberías estar cambiando de peso con lo que marca la báscula.',
     ]],

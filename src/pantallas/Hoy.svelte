@@ -12,6 +12,7 @@
   import Hoja from '../componentes/Hoja.svelte';
   import Icono from '../componentes/Icono.svelte';
   import AnotarMedida from '../componentes/AnotarMedida.svelte';
+  import Flamenco from '../componentes/Flamenco.svelte';
   import { encuestaPendiente, posponerEncuesta } from '../lib/adherencia.js';
 
   let d = $derived(app.datos);
@@ -64,6 +65,20 @@
   </div>
 
   {#each avisos as a (a.id)}
+    {#if a.tipo === 'flamenco'}
+    <div class="tarjeta flamenco">
+      <button class="x" onclick={() => descartar(a.id)} aria-label="Descartar aviso">×</button>
+      <span class="etiqueta acento">Patas de flamenco</span>
+      <div class="fila" style="gap:12px;align-items:center">
+        <div class="pata"><Flamenco tam={110} /></div>
+        <div class="col" style="gap:6px">
+          <p>{a.texto}</p>
+          <p class="sec peq">Así se queda uno: mucho pecho y dos alambres debajo. La pierna es la mitad de tu cuerpo y la que más gasta.</p>
+        </div>
+      </div>
+      {#if a.sesionId && !hechaHoy.length && !app.sesionActiva && d.rutina?.sesiones.some((s) => s.id === a.sesionId)}<button class="boton ancho" style="--acento: var(--entrenar)" onclick={() => { elegida = d.rutina.sesiones.findIndex((s) => s.id === a.sesionId); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Hoy, pierna</button>{/if}
+    </div>
+    {:else}
     <div class="aviso-l" class:pique={a.tipo === 'pique'}>
       <Icono n={a.tipo === 'pique' ? 'aviso' : a.tipo === 'retomar' ? 'reloj' : 'info'} tam={20} />
       <div class="col" style="gap:4px">
@@ -73,6 +88,7 @@
       </div>
       <button class="x" onclick={() => descartar(a.id)} aria-label="Descartar aviso">×</button>
     </div>
+    {/if}
   {/each}
 
   {#if !d.guiaVista && (Date.now() - Date.parse(d.creado || 0)) < 8 * 864e5}
@@ -200,6 +216,9 @@
   .grupo { background: none; border: 0; padding: 4px 0; display: flex; flex-direction: column; gap: 4px; text-align: left; cursor: pointer; }
   .pulsable { text-align: left; cursor: pointer; width: 100%; }
   .aviso-l.pique { border-color: var(--entrenar); }
+  .flamenco .pata { flex: 0 0 auto; }
+  .flamenco { position: relative; border-color: #ec7fa2; }
+  .flamenco .x { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--texto2); font-size: 20px; cursor: pointer; min-width: 32px; }
   .opcion { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; min-height: 60px; text-align: left; cursor: pointer; }
   .opcion.on { border-color: var(--acento); }
 </style>
