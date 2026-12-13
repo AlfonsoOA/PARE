@@ -46,6 +46,25 @@
     const n = propuestaDe(s, p.uid);
     if (n) Object.assign(p, n, { cargas: (n.prop.cargas?.length ? n.prop.cargas : [n.prop.carga]).map((c) => mostrar(c) ?? '') });
   }
+  // Tope a mano: «no subir de X» (p. ej., 300 kg en la prensa aunque hoy movieras 290)
+  function fijarTope(p, v) {
+    const kg = v === '' || v == null ? null : guardar(v);
+    if (!(kg > 0)) return;
+    app.datos.topes ||= {};
+    app.datos.topes[p.ej] = kg;
+    const n = propuestaDe(s, p.uid);
+    if (n) Object.assign(p, n, { cargas: (n.prop.cargas?.length ? n.prop.cargas : [n.prop.carga]).map((c) => mostrar(c) ?? '') });
+  }
+  // «Fui al límite»: la doble progresión sube al llegar al máximo de repeticiones, pero si llegaste temblando,
+  // mejor consolidar ese peso una vez más antes de subir
+  function alLimite(p) {
+    const x = deHoy(p);
+    const hechas = (x?.series ?? []).filter((z) => z.hecha);
+    if (!hechas.length) return;
+    p.cargas = hechas.map((z) => mostrar(z.carga) ?? '');
+    p.sube = false; p.limite = true;
+    p.motivo = 'Fuiste al límite: la próxima vez, los mismos pesos que hoy. Cuando salgan con 1-2 repeticiones de margen, toca subir.';
+  }
   // Al tope y sin más repeticiones que hacer: cambiar el ejercicio de la rutina por uno más duro (empieza sin peso)
   function cambiarPor(p, id) {
     const it = app.datos.rutina?.sesiones.find((y) => y.id === s.sesionId)?.items.find((y) => y.uid === p.uid);
@@ -148,8 +167,9 @@
         {/if}
         {#if p.cambiadoPor}<p class="peq cambio">En tu rutina ya está {ej(p.cambiadoPor)?.n}: la primera vez, busca un peso con el que llegues a {p.prop.repMin}-{p.prop.repMax} repeticiones. <button class="enlace" onclick={() => deshacerCambio(p)}>Deshacer</button></p>{/if}
         {#if !p.bw}
-          {#if p.sospechaTope}<p class="peq aviso">Llevas 3 sesiones con el mismo peso aunque te tocaba subir. ¿Es el máximo de la máquina?</p>{/if}
-          <label class="fila tope"><input type="checkbox" checked={p.tope != null} onchange={(ev) => cambiarTope(p, ev.currentTarget.checked)} /> <span class="peq">Es el máximo de la máquina{p.tope != null ? ` (${fmt(p.tope)})` : ''}</span></label>
+          {#if p.sospechaTope}<p class="peq aviso">Llevas 3 sesiones con el mismo peso aunque te tocaba subir. ¿Es el máximo de la máquina, o el tuyo?</p>{/if}
+          <label class="fila tope"><input type="checkbox" checked={p.tope != null} onchange={(ev) => cambiarTope(p, ev.currentTarget.checked)} /> <span class="peq">No subir de este peso (máximo de la máquina o el tuyo)</span></label>
+          {#if p.tope != null}<label class="fila tope"><span class="peq">Máximo:</span><input class="kg" type="number" inputmode="decimal" step="0.5" value={mostrar(p.tope)} onchange={(ev) => fijarTope(p, ev.currentTarget.value)} aria-label="Peso máximo" /><span class="peq">{ud()}</span></label>{/if}
         {/if}
         {#if p.hoySeries && p.hoySeries !== p.rutSeries}
           <p class="peq cambio">Hoy pusiste {p.hoySeries} series y tu rutina tenía {p.rutSeries}: {+p.prop.series === p.hoySeries ? 'se guardan las de hoy.' : `se mantienen ${p.prop.series}.`}
@@ -170,6 +190,7 @@
         <div class="fila" style="gap:8px;flex-wrap:wrap">
           <button class="chip" onclick={() => escalonTodas(p, 1)}>Me sobraba mucho: subir todas</button>
           <button class="chip" onclick={() => escalonTodas(p, -1)}>Me pasé: bajar todas</button>
+          {#if p.sube && !p.limite}<button class="chip" onclick={() => alLimite(p)}>Fui al límite: mismos pesos</button>{/if}
         </div>
       </div>
     {/each}
@@ -193,6 +214,7 @@
   .series input { text-align: center; padding: 0 6px; }
   .tope { gap: 10px; align-items: center; min-height: 40px; }
   .tope input { width: 22px; height: 22px; flex: none; }
+  .tope input.kg { width: 90px; height: 40px; text-align: center; }
   .aviso { color: var(--aviso, #e0a030); }
   .logros { border-color: #5a4a1c; }
   .pantalla { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 28px); }

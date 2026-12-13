@@ -32,8 +32,8 @@ export const FUNDAMENTOS = [
       refs: ['REF07'],
     },
     {
-      id: 'tope', t: 'Al tope de la máquina: más repeticiones en vez de más peso',
-      x: 'Si haces las series cerca del fallo, el músculo crece de forma parecida con cargas altas y con cargas bajas a más repeticiones. Por eso, cuando una máquina no tiene más peso, PARE te sube las repeticiones.',
+      id: 'tope', t: 'Al tope (de la máquina o tuyo): más repeticiones en vez de más peso',
+      x: 'Si haces las series cerca del fallo, el músculo crece de forma parecida con cargas altas y con cargas bajas a más repeticiones. Por eso, cuando una máquina no tiene más peso, o tú no quieres cargar más (por seguridad, por una articulación…), PARE te sube las repeticiones.',
       criterio: 'El techo de 20 repeticiones (15 en multiarticulares) es práctico: a partir de ahí suele parar antes el ahogo o el ardor que el músculo, y conviene una variante más dura.',
       refs: ['REF20'],
     },
