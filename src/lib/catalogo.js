@@ -41,7 +41,7 @@ export const etiqueta = (voc, cod) => cat.etiquetas[voc]?.[cod] ?? cod;
 export const imagenes = (id) => (ej(id)?.img ? [`./img/${id}_1.webp`, `./img/${id}_2.webp`] : null);
 
 /** Quita tildes y pasa a minúsculas para buscar. */
-export const normalizar = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+export const normalizar = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/pull[\s-]+over/g, 'pullover');
 // Búsqueda por palabras: «press banca declinado» encuentra «Press de banca declinado con barra».
 const VACIAS = new Set(['de', 'del', 'la', 'el', 'los', 'las', 'con', 'en', 'a', 'al', 'y', 'o', 'para', 'por', 'un', 'una']);
 const raiz = (w) => (w.length > 4 ? w.replace(/(as|os|es|s|a|o)$/, '') : w); // plural y género: declinado/declinada
