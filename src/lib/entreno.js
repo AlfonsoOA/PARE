@@ -326,8 +326,14 @@ export function estadoEjercicio(hist, nivel, faseDieta, hoy, tope = null) {
     mejor = Math.max(mejor, m);
   }
   const dias = (new Date(hoy) - new Date(ultimaMejora)) / 864e5;
-  const ultimas = hist.filter((h) => !h.fatiga).slice(-3).map((h) => mejorSerie(h.series).e1rm);
-  const bajando = ultimas.every((v) => v < mejor * 0.95);
+  // Bajando = un descenso claro y sostenido, no quedarse algo por debajo de UN día excepcional:
+  // la media de las 3 últimas sesiones cae más de un 5 % frente a la media de las 3 anteriores,
+  // y ninguna de las 3 últimas se acerca a tu mejor marca (dentro del 3 %).
+  const validas = hist.filter((h) => !h.fatiga).map((h) => mejorSerie(h.series).e1rm);
+  const ultimas = validas.slice(-3), previas = validas.slice(-6, -3);
+  const media = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  const bajando = ultimas.length === 3 && previas.length >= 2
+    && media(ultimas) < media(previas) * 0.95 && ultimas.every((v) => v < mejor * 0.97);
   if (bajando) return { estado: 'bajando', dias };
   if (alTope && dias >= 14) return { estado: 'tope', dias };
   const plazo = PLAZO_ESTANCAMIENTO[nivel] ?? 35;
