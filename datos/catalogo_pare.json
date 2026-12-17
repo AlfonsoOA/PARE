@@ -99853,6 +99853,35 @@
    "notas": "Las kcal vienen del alcohol y del azúcar (por eso no cuadran con los macros). Un chupito ≈ 100 kcal. Para el tuyo casero, usa la receta «Licor de café en frío» (1 porción = 1 chupito de 40 ml).",
    "activo": "SI",
    "id_fuente": null
+  },
+  {
+   "id_alimento": "AL0326",
+   "nombre_en": null,
+   "nombre_es": "Pechuga de pavo en filetes",
+   "tipo": "Carne",
+   "grupo": "proteina",
+   "cuenta_como": "P",
+   "estado": "crudo",
+   "kcal_100g": 114,
+   "proteina_100g": 23.7,
+   "hidratos_100g": 0.1,
+   "azucares_100g": 0,
+   "fibra_100g": 0,
+   "grasa_100g": 1.5,
+   "grasa_saturada_100g": 0.4,
+   "sal_100g": 0.15,
+   "racion_g": 150,
+   "medida_casera": "1 filete",
+   "g_medida": 120,
+   "alergenos": [],
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "fuente": "USDA FoodData Central, SR Legacy (pechuga de pavo, solo carne, cruda)",
+   "notas": "Pesar en crudo. A la plancha pierde un 25-30 % de peso: 150 g crudos se quedan en unos 105-110 g hechos.",
+   "activo": "SI",
+   "id_fuente": null
   }
  ],
  "recetas": [

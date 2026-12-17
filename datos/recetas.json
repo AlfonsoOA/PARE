@@ -7627,6 +7627,62 @@
     "sulfitos"
    ],
    "coste_porcion": 1.16
+  },
+  {
+   "id_receta": "RE266",
+   "nombre_es": "Pechuga de pavo a la plancha",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida;cena",
+   "tiempo_min": 10,
+   "estilo": "fit",
+   "peso_final_g": null,
+   "notas": "Los filetes finos se secan enseguida: mejor fuego fuerte y poco tiempo.",
+   "pasos": "Secar los filetes con papel de cocina y salpimentarlos. | Calentar bien la plancha o sartén con unas gotas de aceite. | Hacer los filetes 2-3 minutos por cada lado, sin moverlos, hasta que estén dorados y hechos por dentro. | Dejar reposar 1 minuto antes de cortar.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 216,
+   "proteina_porcion": 35.6,
+   "hidratos_porcion": 0.3,
+   "grasa_porcion": 7.3,
+   "fibra_porcion": 0.1,
+   "peso_total_g": 157,
+   "alergenos": [],
+   "coste_porcion": 0.06
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_es": "Filetes de pavo al ajillo",
+   "tipo": "plato",
+   "porciones": 1,
+   "momento": "comida;cena",
+   "tiempo_min": 15,
+   "estilo": "española",
+   "peso_final_g": null,
+   "notas": "Con guindilla queda muy bien. Sin vino, igual de rico y unas 25 kcal menos.",
+   "pasos": "Salpimentar el pavo cortado en tiras o trozos. | Dorar los ajos laminados en el aceite a fuego suave, sin que se quemen, y apartarlos. | Subir el fuego y dorar el pavo 3-4 minutos. | Volver a echar los ajos, añadir el vino blanco si se usa y dejar que se evapore 1-2 minutos. | Terminar con el perejil picado.",
+   "etiquetas": [
+    "sin_gluten",
+    "sin_lactosa"
+   ],
+   "activo": "SI",
+   "fuente": "Recetario maestro (GitHub)",
+   "cuenta_como": "Plato completo: se ajusta a las raciones de tu comida",
+   "kcal_porcion": 283,
+   "proteina_porcion": 36.4,
+   "hidratos_porcion": 3.8,
+   "grasa_porcion": 10.3,
+   "fibra_porcion": 0.5,
+   "peso_total_g": 203,
+   "alergenos": [
+    "sulfitos"
+   ],
+   "coste_porcion": 0.3
   }
  ],
  "receta_ingredientes": [
@@ -23073,6 +23129,105 @@
    "nombre_alimento": "Aceite de oliva virgen extra",
    "gramos": 55,
    "nota": "absorbido en fritura"
+  },
+  {
+   "id_receta": "RE266",
+   "nombre_receta": "Pechuga de pavo a la plancha",
+   "orden": 1,
+   "id_alimento": "AL0326",
+   "nombre_alimento": "Pechuga de pavo en filetes",
+   "gramos": 150,
+   "nota": null
+  },
+  {
+   "id_receta": "RE266",
+   "nombre_receta": "Pechuga de pavo a la plancha",
+   "orden": 2,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 5,
+   "nota": "unas gotas o 2 puffs"
+  },
+  {
+   "id_receta": "RE266",
+   "nombre_receta": "Pechuga de pavo a la plancha",
+   "orden": 3,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE266",
+   "nombre_receta": "Pechuga de pavo a la plancha",
+   "orden": 4,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 0.5,
+   "nota": null
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 1,
+   "id_alimento": "AL0326",
+   "nombre_alimento": "Pechuga de pavo en filetes",
+   "gramos": 150,
+   "nota": "en tiras o trozos"
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 2,
+   "id_alimento": "AL0141",
+   "nombre_alimento": "Ajo",
+   "gramos": 10,
+   "nota": "3 dientes, laminados"
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 3,
+   "id_alimento": "AL0156",
+   "nombre_alimento": "Aceite de oliva virgen extra",
+   "gramos": 8,
+   "nota": null
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 4,
+   "id_alimento": "AL0228",
+   "nombre_alimento": "Vino blanco seco",
+   "gramos": 30,
+   "nota": "opcional"
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 5,
+   "id_alimento": "AL0225",
+   "nombre_alimento": "Perejil o cilantro fresco",
+   "gramos": 3,
+   "nota": "picado"
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 6,
+   "id_alimento": "AL0201",
+   "nombre_alimento": "Sal",
+   "gramos": 1,
+   "nota": null
+  },
+  {
+   "id_receta": "RE267",
+   "nombre_receta": "Filetes de pavo al ajillo",
+   "orden": 7,
+   "id_alimento": "AL0229",
+   "nombre_alimento": "Pimienta negra molida",
+   "gramos": 0.5,
+   "nota": null
   }
  ]
 }
