@@ -36687,6 +36687,42 @@
    "id_fuente": null,
    "estado_revision": "revisado",
    "notas": null
+  },
+  {
+   "id_ejercicio": "EJ0948",
+   "nombre_es": "Pullover en polea con cuerda, sentado en banco inclinado",
+   "nombre_en": "Incline-Bench Seated Rope Pullover",
+   "activo": "SI",
+   "modalidad": "GYM",
+   "tipo_ejercicio": "fuerza",
+   "dominio_crossfit": null,
+   "patron_movimiento": "extension_hombro",
+   "familia_variantes": null,
+   "grupos_principales": [
+    "espalda"
+   ],
+   "grupos_secundarios": [],
+   "musculos_principales": [
+    "dorsal_ancho"
+   ],
+   "musculos_secundarios": [],
+   "tipo_carga": "externa",
+   "unidad_registro": "repeticiones",
+   "fraccion_peso_corporal": null,
+   "fuente_fraccion": null,
+   "mecanica": "aislamiento",
+   "tipo_fuerza": "traccion",
+   "lateralidad": "bilateral",
+   "nivel": "intermedio",
+   "equipamiento_principal": "polea",
+   "equipamiento_adicional": [
+    "banco"
+   ],
+   "computa_volumen_muscular": "SI",
+   "origen": "PARE",
+   "id_fuente": null,
+   "estado_revision": "revisado",
+   "notas": "Variante de Alfonso: sentado en banco inclinado, de espaldas a la polea alta."
   }
  ],
  "musculos_ejercicio": [
@@ -59977,6 +60013,14 @@
    "grupo": "espalda",
    "rol": "principal",
    "ponderacion": 0
+  },
+  {
+   "id_ejercicio": "EJ0948",
+   "nombre_es": "Pullover en polea con cuerda, sentado en banco inclinado",
+   "musculo": "dorsal_ancho",
+   "grupo": "espalda",
+   "rol": "principal",
+   "ponderacion": 1
   }
  ],
  "variantes": [
@@ -66392,6 +66436,19 @@
    ],
    "comparable_para_progresion": "REVISAR",
    "estado_revision": "propuesta_automatica"
+  },
+  {
+   "id_ejercicio": "EJ0948",
+   "nombre_es": "Pullover en polea con cuerda, sentado en banco inclinado",
+   "familia": "pullover_polea",
+   "id_referencia": "EJ0612",
+   "nombre_referencia": "Pullover en polea con cuerda",
+   "es_referencia": "NO",
+   "tipo_relacion": [
+    "variante_general"
+   ],
+   "comparable_para_progresion": "NO",
+   "estado_revision": "revisado"
   }
  ],
  "fichas_tecnicas": [
@@ -85327,6 +85384,26 @@
    "errores_en": null,
    "precauciones_es": "Si notas pinchazo en la ingle (no tirantez), reduce la apertura.",
    "precauciones_en": null,
+   "estado_ficha": "completa",
+   "instrucciones_fuente_en": null,
+   "imagen_inicio": null,
+   "imagen_final": null,
+   "estado_imagen": "sin_imagen",
+   "fuente_imagen": null,
+   "licencia_imagen": null
+  },
+  {
+   "id_ejercicio": "EJ0948",
+   "nombre_es": "Pullover en polea con cuerda, sentado en banco inclinado",
+   "nombre_en": "Incline-Bench Seated Rope Pullover",
+   "ejecucion_es": "Coloca un banco inclinado delante de una polea alta, de espaldas a ella, y siéntate con la espalda apoyada. Coge la cuerda por encima y detrás de la cabeza, con los brazos casi rectos. Lleva la cuerda en arco por delante hasta los muslos sin doblar los codos, aprieta el dorsal y vuelve despacio hasta notar el estiramiento.",
+   "ejecucion_en": "Sit on an incline bench facing away from a high pulley, back supported. Hold the rope overhead and behind you with arms nearly straight. Sweep it in an arc down to your thighs without bending the elbows, squeeze the lats and return slowly to a full stretch.",
+   "recomendaciones_es": "Al ir de espaldas a la polea, el dorsal trabaja estirado al principio del recorrido, justo donde más tira la polea. Controla la vuelta.",
+   "recomendaciones_en": "Facing away from the cable loads the lats in the stretched position. Control the return.",
+   "errores_es": "Doblar los codos y convertirlo en un press de tríceps; despegar la espalda del banco.",
+   "errores_en": "Bending the elbows into a triceps press; lifting the back off the bench.",
+   "precauciones_es": "Si notas molestia en el hombro al estirar, acorta el recorrido de arriba.",
+   "precauciones_en": "If the shoulder bothers you at the stretch, shorten the top range.",
    "estado_ficha": "completa",
    "instrucciones_fuente_en": null,
    "imagen_inicio": null,
@@ -119117,5 +119194,5 @@
    "notas": "Con leche suma además una ración de lácteo; con agua, solo la de proteína."
   }
  ],
- "ejercicios_activos": 343
+ "ejercicios_activos": 370
 }
